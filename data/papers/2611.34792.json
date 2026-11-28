@@ -1,0 +1,100 @@
+{
+ "id": "2611.34792",
+ "version": 1,
+ "title": "Monotone Crossing Lattices for Exact Binary Optimization Encodings on Rydberg Arrays",
+ "authors": [
+  {
+   "name": "Liyin Hu"
+  },
+  {
+   "name": "Shengminjie Chen"
+  },
+  {
+   "name": "Ran Miao"
+  },
+  {
+   "name": "Zhiyi Huang"
+  },
+  {
+   "name": "Xiaohan Shan"
+  },
+  {
+   "name": "Jialin Zhang"
+  },
+  {
+   "name": "Xiaoming Sun"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.DS"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-11-25T17:46:59Z",
+ "updated": "2026-11-25T17:46:59Z",
+ "abstract": "Programmable Rydberg-atom arrays realize maximum-weight independent set encoding on unit-disk graphs under the ideal blockade model, but embedding nonlocal interactions requires auxiliary atoms and limits the size of tractable instances. We introduce a four-state unit-disk crossing cell that couples directly to adjacent cells, with interfaces enforcing one-sided propagation: along occupied paths directed away from the diagonal, copy bits are nondecreasing. For the maximum-weight independent set problem, uniform cell weights guarantee that every ground state of the encoded instance decodes to an optimal solution of the original problem, even when local copies disagree. For binary quadratic objectives subject to pairwise Boolean constraints, every feasible optimum yields consistent active copies and a target weight given by an explicit constant offset minus the source objective. A rectangular variant of the architecture further encodes minimum set cover problem. Prior to constraint-induced site deletions, the full layout requires $2n^2 - n$ sites, halving the leading-order site count of a fixed complete-grid reference, while activity pruning yields an exact site count set by the propagation span. Across 18 paired benchmarks with independent ordering from a shared candidate pool, the layout reduces site counts by 12.1%-54.0%.",
+ "comment": "17 pages,6 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2611.34792",
+  "pdf": "https://arxiv.org/pdf/2611.34792",
+  "html": "https://arxiv.org/html/2611.34792"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-11-28T15:45:57.067Z",
+  "hook": "A 4-state crossing cell halves the atom count needed to encode binary optimization problems on Rydberg arrays.",
+  "tldr": [
+   "Designed a four-state unit-disk crossing cell architecture for mapping binary optimization onto Rydberg atom arrays.",
+   "Enforced one-sided nondecreasing propagation to guarantee ground states decode to global optima without site errors.",
+   "Cut baseline hardware requirements to 2n² - n sites and reduced practical benchmark site counts by 12.1% to 54.0%."
+  ],
+  "whyItMatters": "Physical qubit count is the key bottleneck in neutral-atom quantum processors; slashing layout sizes by up to 54% allows significantly larger real-world optimization problems to fit onto existing hardware.",
+  "eli5": "Rydberg quantum computers solve hard logic problems using trapped atoms, but connecting distant variables usually wastes lots of extra atoms. This method organizes atomic 'traffic' so variables cross each other neatly, using half as many atoms.",
+  "keyNumbers": [
+   {
+    "value": "2n² - n",
+    "label": "full layout site count",
+    "context": "The baseline site requirement for the architecture prior to constraint-induced deletions, halving the leading-order count of complete grids."
+   },
+   {
+    "value": "12.1%-54.0%",
+    "label": "site count reduction",
+    "context": "Observed reduction in required atomic sites across 18 paired benchmarks compared to baseline approaches."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Rydberg atom array",
+    "shortDef": "A quantum computing platform manipulating neutral atoms trapped by optical tweezers via highly excited Rydberg states.",
+    "eli5Def": "A grid of laser-trapped atoms that interact strongly when excited to giant electron orbits.",
+    "wikiTitle": "Rydberg atom"
+   },
+   {
+    "term": "Rydberg blockade",
+    "shortDef": "A mechanism preventing simultaneous excitation of nearby atoms due to strong dipole-dipole interactions.",
+    "eli5Def": "A rule where one atom getting excited stops its immediate neighbors from doing the same.",
+    "wikiTitle": "Rydberg blockade"
+   },
+   {
+    "term": "Maximum-weight independent set",
+    "shortDef": "A graph problem seeking a set of non-adjacent vertices that maximizes total vertex weight.",
+    "eli5Def": "Picking the most valuable group of dots on a graph such that no two chosen dots touch.",
+    "wikiTitle": "Independent set (graph theory)"
+   },
+   {
+    "term": "Unit-disk graph",
+    "shortDef": "An intersection graph where vertices correspond to equal disks and edges connect intersecting disks.",
+    "eli5Def": "A network formed by drawing circles of equal size and drawing lines between overlapping circles.",
+    "wikiTitle": "Unit disk graph"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 50
+ }
+}

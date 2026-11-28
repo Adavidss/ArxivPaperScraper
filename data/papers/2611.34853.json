@@ -1,0 +1,77 @@
+{
+ "id": "2611.34853",
+ "version": 1,
+ "title": "Monotonic probes of asymmetry and robustness of the quantum Mpemba effect",
+ "authors": [
+  {
+   "name": "Riccardo Travaglino"
+  },
+  {
+   "name": "Michele Mazzoni"
+  },
+  {
+   "name": "Pasquale Calabrese"
+  }
+ ],
+ "categories": [
+  "cond-mat.stat-mech",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.stat-mech",
+ "published": "2026-11-25T18:25:45Z",
+ "updated": "2026-11-25T18:25:45Z",
+ "abstract": "Entanglement asymmetry has emerged as a powerful probe of symmetry restoration and the quantum Mpemba effect. However, its conventional Rényi generalizations, defined as differences of Rényi entropies, are not monotones in the resource-theoretic sense. Here, we investigate an alternative family of asymmetry quantifiers based on sandwiched Rényi divergences, which satisfy monotonicity under symmetry-preserving quantum channels. Developing a two-parameter replica approach, we show how these quantities can be computed from charged moments and establish a remarkable correspondence with conventional Rényi asymmetries under the inversion of the Rényi index, $α\\leftrightarrow 1/α$. This relation, exact for pure states, holds at leading order in the relevant scaling limits for homogeneous quantum quenches, including interacting integrable systems, and for Haar-random states. Applying these results to quenches from tilted ferromagnetic states, we demonstrate that the quantum Mpemba effect is remarkably robust, occurring throughout the entire family of sandwiched Rényi asymmetry monotones. We identify dynamical regimes in quenches from spatially inhomogeneous initial states where conventional Rényi asymmetries and genuine monotones exhibit qualitatively different behaviours. We also investigate a solvable toy model illustrating the possible dependence of Mpemba crossings on the Rényi index. Our findings establish a connection between conventional Rényi asymmetries and quantum resource theory, explaining their effectiveness in broad classes of nonequilibrium protocols while highlighting the additional information provided by genuine asymmetry monotones.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2611.34853",
+  "pdf": "https://arxiv.org/pdf/2611.34853",
+  "html": "https://arxiv.org/html/2611.34853"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-11-28T15:45:57.067Z",
+  "hook": "The quantum Mpemba effect holds up even under rigorous, resource-theoretic monotonicity checks.",
+  "tldr": [
+   "Studied quantum asymmetry and symmetry restoration using sandwiched Rényi divergences that obey quantum resource theory.",
+   "Built a two-parameter replica method to calculate these monotones from charged moments and mapped them to conventional metrics via α ↔ 1/α.",
+   "Proved the quantum Mpemba effect is robust in homogeneous quenches, while uncovering distinct dynamics in inhomogeneous systems."
+  ],
+  "whyItMatters": "It grounds the counterintuitive quantum Mpemba effect—where a more disordered state restores symmetry faster than a less disordered one—in formal quantum resource theory.",
+  "eli5": "Imagine shaking a shaken-up soda bottle and watching it settle down faster than one that was barely disturbed. Researchers showed this bizarre quantum 'shortcut' to symmetry is genuinely real and not an artifact of how they measured the mess.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Quantum Mpemba effect",
+    "shortDef": "A phenomenon where an initially more asymmetric quantum state restores symmetry faster than a less asymmetric one.",
+    "eli5Def": "Like hot water freezing faster than cold water, but happening to symmetries in quantum particles.",
+    "wikiTitle": "Mpemba effect"
+   },
+   {
+    "term": "Sandwiched Rényi divergence",
+    "shortDef": "A measure of distinction between quantum states that monotonically decreases under physical operations.",
+    "eli5Def": "A math ruler for comparing two quantum states that never falsely increases when information is lost.",
+    "wikiTitle": "Rényi entropy"
+   },
+   {
+    "term": "Quantum quench",
+    "shortDef": "A rapid change in the parameters of a quantum system's Hamiltonian to induce nonequilibrium dynamics.",
+    "eli5Def": "Suddenly flicking the rule-switch on a group of quantum particles and watching how they react.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Resource theory",
+    "shortDef": "A framework formalizing quantum properties as valuable resources that cannot increase under free operations.",
+    "eli5Def": "A rulebook tracking what quantum properties are useful and making sure you cannot create them for free.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

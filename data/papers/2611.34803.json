@@ -1,0 +1,74 @@
+{
+ "id": "2611.34803",
+ "version": 1,
+ "title": "$\\mathsf{AC}^0 \\not\\subseteq \\mathsf{BQAC}^0/\\mathsf{qpoly}$ via Sublinear-Degree Pauli Approximation",
+ "authors": [
+  {
+   "name": "Xiaoming Sun"
+  },
+  {
+   "name": "Jingheng Wang"
+  }
+ ],
+ "categories": [
+  "cs.CC",
+  "quant-ph"
+ ],
+ "primaryCategory": "cs.CC",
+ "published": "2026-11-25T17:53:53Z",
+ "updated": "2026-11-25T17:53:53Z",
+ "abstract": "We prove $\\mathsf{AC}^0 \\not\\subseteq \\mathsf{BQAC}^0/\\mathsf{qpoly}$ in the single-copy, single-output model via an explicit $\\mathsf{P}$-uniform family of linear-size monotone depth-2 CNFs. Every $\\mathsf{QAC}^0$ circuit with arbitrary quantum advice achieves only an inverse-polynomial worst-case advantage over random guessing on this family. To prove this, we approximate the acceptance operator of any such circuit in operator norm by an advice-independent Hermitian operator of sublinear Pauli degree on a designated register alone, with degree exponent independent of width. Product-projection localization and Pauli twirling produce an auxiliary-register spectral cutoff that folds into contractions during backward peeling. The same approximation yields two stretched-exponential bounds against $\\mathsf{QAC}^0$ circuits on $m$-qubit states. First, given polynomially many copies and input-independent quantum advice, single-output circuits distinguish exact or exponentially approximate state $2$-designs from Haar-random states with advantage at most $e^{-m^α}$. Second, any state prepared from fewer than $k$ arbitrary input qubits and remaining $|0\\rangle$ inputs has spectral weight at most $2e^{-m^α}$ in a constant-energy-density band of an Anshu--Breuckmann--Nirkhe NLTS Hamiltonian encoding $k$ logical qubits. Both bounds hold for every fixed $α\\in(0,1)$.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2611.34803",
+  "pdf": "https://arxiv.org/pdf/2611.34803",
+  "html": "https://arxiv.org/html/2611.34803"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-11-28T15:45:57.067Z",
+  "hook": "Constant-depth classical circuits can solve problems that constant-depth quantum circuits with advice cannot.",
+  "tldr": [
+   "Separated classical AC⁰ from quantum BQAC⁰/qpoly using a family of linear-size monotone depth-2 CNF formulas.",
+   "Approximated circuit acceptance operators via sublinear-degree Pauli expansions using product-projection localization.",
+   "Showed QAC⁰ circuits with advice gain at most exponentially small advantage distinguishing 2-designs from Haar states."
+  ],
+  "whyItMatters": "It establishes a fundamental capability limit for shallow quantum circuits assisted by quantum advice, clarifying the precise boundary where quantum computing lacks an advantage over simple classical logic.",
+  "eli5": "Imagine a shallow puzzle that a simple, shallow classical computer can solve easily, but even a quantum computer with a magical quantum cheat-sheet cannot solve if its circuit is too shallow.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "AC⁰",
+    "shortDef": "A complexity class of constant-depth, polynomial-size circuits with unbounded fan-in AND and OR gates.",
+    "eli5Def": "The class of very fast, shallow classical computing circuits.",
+    "wikiTitle": "AC0"
+   },
+   {
+    "term": "BQAC⁰/qpoly",
+    "shortDef": "Bounded-error constant-depth quantum circuits using ancilla gates with polynomial-size quantum advice states.",
+    "eli5Def": "Shallow quantum circuits that receive a special quantum helper-note before solving a problem.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Pauli degree",
+    "shortDef": "The maximum number of non-identity Pauli operators in a multiqubit Pauli string expansion.",
+    "eli5Def": "A measure of how many qubits an operator interacts with at the same time.",
+    "wikiTitle": "Pauli matrices"
+   },
+   {
+    "term": "State 2-design",
+    "shortDef": "An ensemble of quantum states mimicking the Haar measure up to the second statistical moment.",
+    "eli5Def": "A small collection of quantum states that look genuinely random up to basic statistical tests.",
+    "wikiTitle": "Quantum t-design"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 60
+ }
+}

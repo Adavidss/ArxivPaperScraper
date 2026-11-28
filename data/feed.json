@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-27T16:55:27.327Z",
+ "generatedAt": "2026-11-28T15:45:57.067Z",
  "windowDays": 75,
  "items": [
   {
@@ -202,6 +202,57 @@
    "published": "2026-11-25",
    "difficulty": 5,
    "readSeconds": 60,
+   "source": "foryou",
+   "biteStatus": "ok",
+   "withdrawn": false
+  },
+  {
+   "id": "2611.34853",
+   "title": "Monotonic probes of asymmetry and robustness of the quantum Mpemba effect",
+   "hook": "The quantum Mpemba effect holds up even under rigorous, resource-theoretic monotonicity checks.",
+   "authorsLine": "Travaglino, Mazzoni +1",
+   "followedIds": [],
+   "matchedKeywords": [],
+   "figureUrl": null,
+   "firstSeen": "2026-11-28",
+   "primaryCategory": "cond-mat.stat-mech",
+   "published": "2026-11-25",
+   "difficulty": 4,
+   "readSeconds": 55,
+   "source": "foryou",
+   "biteStatus": "ok",
+   "withdrawn": false
+  },
+  {
+   "id": "2611.34803",
+   "title": "$\\mathsf{AC}^0 \\not\\subseteq \\mathsf{BQAC}^0/\\mathsf{qpoly}$ via Sublinear-Degree Pauli Approximation",
+   "hook": "Constant-depth classical circuits can solve problems that constant-depth quantum circuits with advice cannot.",
+   "authorsLine": "Sun, Wang",
+   "followedIds": [],
+   "matchedKeywords": [],
+   "figureUrl": null,
+   "firstSeen": "2026-11-28",
+   "primaryCategory": "cs.CC",
+   "published": "2026-11-25",
+   "difficulty": 5,
+   "readSeconds": 60,
+   "source": "foryou",
+   "biteStatus": "ok",
+   "withdrawn": false
+  },
+  {
+   "id": "2611.34792",
+   "title": "Monotone Crossing Lattices for Exact Binary Optimization Encodings on Rydberg Arrays",
+   "hook": "A 4-state crossing cell halves the atom count needed to encode binary optimization problems on Rydberg arrays.",
+   "authorsLine": "Hu, Chen +5",
+   "followedIds": [],
+   "matchedKeywords": [],
+   "figureUrl": null,
+   "firstSeen": "2026-11-28",
+   "primaryCategory": "quant-ph",
+   "published": "2026-11-25",
+   "difficulty": 3,
+   "readSeconds": 50,
    "source": "foryou",
    "biteStatus": "ok",
    "withdrawn": false
@@ -7155,25 +7206,6 @@
    "difficulty": 4,
    "readSeconds": 45,
    "source": "foryou",
-   "biteStatus": "ok",
-   "withdrawn": false
-  },
-  {
-   "id": "2609.14620",
-   "title": "Dynamical Readout of Measurement Statistics and Emergent Entanglement-Like States in Classical Networks",
-   "hook": "A classical network can mimic quantum entanglement, beating the CHSH bound with a score of |S| > 2.",
-   "authorsLine": "Xie, Dickey +2",
-   "followedIds": [],
-   "matchedKeywords": [
-    "SABRE"
-   ],
-   "figureUrl": "https://arxiv.org/html/2609.14620v1/figures/figure_1a.png",
-   "firstSeen": "2026-09-16",
-   "primaryCategory": "quant-ph",
-   "published": "2026-09-13",
-   "difficulty": 4,
-   "readSeconds": 45,
-   "source": "follow",
    "biteStatus": "ok",
    "withdrawn": false
   }

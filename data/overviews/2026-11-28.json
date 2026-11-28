@@ -1,0 +1,38 @@
+{
+ "date": "2026-11-28",
+ "generatedAt": "2026-11-28T15:45:57.067Z",
+ "model": "gemini-flash-latest",
+ "headline": "Quantum Limits, Monotone Crossings, and Mpemba",
+ "summary": "Today's papers explore boundaries and structural monotonicity across quantum physics and computation. Theoretical developments establish circuit lower bounds separating AC0 from BQAC0, optimize Rydberg hardware via monotone crossing lattices, and validate the quantum Mpemba effect under resource-theoretic probes.",
+ "themes": [
+  {
+   "title": "Quantum Circuit Complexity & Lower Bounds",
+   "body": "A new separation proves AC0 is not contained in BQAC0/qpoly using sublinear-degree Pauli approximations, establishing strict limitations on constant-depth quantum circuits with advice.",
+   "paperIds": [
+    "2611.34803"
+   ]
+  },
+  {
+   "title": "Quantum Many-Body Dynamics & Encodings",
+   "body": "Advances in quantum architectures and nonequilibrium dynamics introduce compact 4-state crossing lattices for Rydberg arrays and verify the robustness of the quantum Mpemba effect using Rényi monotones.",
+   "paperIds": [
+    "2611.34792",
+    "2611.34853"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "body": "Both papers exploit structural monotonicity—one enforcing monotone propagation to preserve ground-state decodings in Rydberg arrays, the other using resource-theoretic monotones to probe symmetry restoration.",
+   "paperIds": [
+    "2611.34792",
+    "2611.34853"
+   ]
+  }
+ ],
+ "paperIds": [
+  "2611.34853",
+  "2611.34803",
+  "2611.34792"
+ ]
+}

@@ -2108,9 +2108,9 @@
  },
  "retryQueue": [],
  "lastRun": {
-  "at": "2026-11-28T15:45:57.067Z",
-  "geminiCalls": 4,
-  "newPapers": 3,
+  "at": "2026-11-29T15:48:22.368Z",
+  "geminiCalls": 0,
+  "newPapers": 0,
   "quotaExhausted": false
  }
 }

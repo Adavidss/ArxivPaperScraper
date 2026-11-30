@@ -1,0 +1,90 @@
+{
+ "id": "2611.37930",
+ "version": 1,
+ "title": "Weight-$6$ Generalized Bicycle Codes with Growing Dimension and Minimum Distance",
+ "authors": [
+  {
+   "name": "Thamadathil Aswanth"
+  },
+  {
+   "name": "Sakshi Dang"
+  },
+  {
+   "name": "Gyanendra K. Verma"
+  },
+  {
+   "name": "Navin Kashyap"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-11-27T18:56:08Z",
+ "updated": "2026-11-27T18:56:08Z",
+ "abstract": "Generalized Bicycle (GB) codes form an important class of quantum error-correcting codes constructed within the Calderbank-Shor-Steane (CSS) framework using block-circulant matrices. In this work, we study the polynomial description of GB codes to obtain explicit characterizations of their stabilizers and logical operators, and derive a formula for the minimum distance in terms of polynomial weights. Using this framework, we prove a distance lower bound for a broader construction and prove equality in two parameter regimes. We present explicit constructions of infinite families of GB codes with weight-$6$ stabilizer generators, arising from an asymmetric $(2,4)$ split of row weights in the two circulant blocks. These constructions preserve the low-density parity-check (LDPC) property and achieve dimension and minimum distance both growing as $Θ(n^{1/3})$, where $n$ denotes the blocklength.",
+ "comment": "29 pages",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2611.37930",
+  "pdf": "https://arxiv.org/pdf/2611.37930",
+  "html": "https://arxiv.org/html/2611.37930"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-11-30T19:38:58.559Z",
+  "hook": "New weight-6 Generalized Bicycle codes achieve code dimension and minimum distance growing as Theta(n^(1/3)).",
+  "tldr": [
+   "Studied the polynomial description of Generalized Bicycle quantum error-correcting codes within the CSS framework.",
+   "Derived a formula for minimum distance and proved distance lower bounds for broader code constructions.",
+   "Presented infinite families of LDPC codes with weight-6 stabilizer generators where dimension and distance scale as Theta(n^(1/3))."
+  ],
+  "whyItMatters": "Quantum computers are extremely sensitive to noise, requiring robust error-correcting codes. Constructing scalable codes with strong scaling properties brings fault-tolerant quantum computing closer to reality.",
+  "eli5": "Quantum computers drop bits easily due to noise, so we need clever error-detecting math puzzles. This paper builds a new family of structural error-correcting blueprints that scale up efficiently as the computer gets larger.",
+  "keyNumbers": [
+   {
+    "value": "6",
+    "label": "Stabilizer generator weight",
+    "context": "The weight of the stabilizer generators arising from an asymmetric split."
+   },
+   {
+    "value": "Θ(n^1/3)",
+    "label": "Dimension and distance scaling",
+    "context": "The asymptotic growth rate for both the code dimension and minimum distance relative to blocklength n."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Generalized Bicycle codes",
+    "shortDef": "A class of quantum error-correcting codes constructed using block-circulant matrices.",
+    "eli5Def": "A structured family of error-correcting matrices built to protect quantum bits from corruption.",
+    "wikiTitle": null
+   },
+   {
+    "term": "CSS framework",
+    "shortDef": "Calderbank-Shor-Steane framework, a standard method for building quantum error-correcting codes from classical codes.",
+    "eli5Def": "A standard recipe book used to turn regular computer error-correction tricks into quantum ones.",
+    "wikiTitle": "CSS code"
+   },
+   {
+    "term": "LDPC",
+    "shortDef": "Low-density parity-check, a class of codes characterized by sparse parity-check matrices.",
+    "eli5Def": "An efficient error-checking design where each check only looks at a small number of data bits.",
+    "wikiTitle": "Low-density parity-check code"
+   },
+   {
+    "term": "Blocklength",
+    "shortDef": "The total number of physical bits or qubits comprising a code block.",
+    "eli5Def": "The total size or length of the encoded message block.",
+    "wikiTitle": "Block code"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

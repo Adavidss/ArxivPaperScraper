@@ -1,0 +1,80 @@
+{
+ "id": "2611.37934",
+ "version": 1,
+ "title": "A Quantum Duality for Grokking Transformers",
+ "authors": [
+  {
+   "name": "Yu-An Chen"
+  },
+  {
+   "name": "Henry Liao"
+  },
+  {
+   "name": "Jerry Yao-Chieh Hu"
+  }
+ ],
+ "categories": [
+  "cs.LG",
+  "cond-mat.dis-nn",
+  "cs.AI",
+  "hep-th",
+  "quant-ph"
+ ],
+ "primaryCategory": "cs.LG",
+ "published": "2026-11-27T18:56:43Z",
+ "updated": "2026-11-27T18:56:43Z",
+ "abstract": "We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state representation of bosonic quantum dynamical systems. We highlight its usefulness through a quantum-chaos-style analysis of Grokking in Transformer training dynamics. In particular, we introduce $\\underline{E}$qual-$\\underline{T}$ime-$\\underline{O}$rdered $\\underline{C}$orrelator (ETOC) to characterize the memorization-generalization transitions in Grokking. Our key insight is - ETOC predicts and locates Grokking during training, with key-key changes $\\textit{right before}$ Grokking and query-key changes $\\textit{right after}$ Grokking. This provides precise characterizations and effective detections of Grokking in real time. Numerical results on modular addition and multiplication tasks corroborate with our theory.",
+ "comment": "Code is at https://github.com/yuanchen2045/grokking_etoc",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2611.37934",
+  "pdf": "https://arxiv.org/pdf/2611.37934",
+  "html": "https://arxiv.org/html/2611.37934"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-11-30T19:38:58.559Z",
+  "hook": "An exact quantum duality predicts and locates 'grokking' in Transformer neural networks right as it happens.",
+  "tldr": [
+   "Established a quantum duality linking Transformer kernels to coherent-state representations of bosonic quantum systems.",
+   "Introduced the Equal-Time-Ordered Correlator (ETOC) to analyze memorization-generalization transitions during training.",
+   "Showed that ETOC spots key-key and query-key changes right before and after grokking occurs."
+  ],
+  "whyItMatters": "AI models often suddenly transition from merely memorizing data to actually understanding it—a mysterious phase called grokking. Using physics tools to predict this shift helps make AI training transparent.",
+  "eli5": "Imagine an AI student that crams for a test by memorizing the answers, and then suddenly has a lightbulb moment where it actually understands the concepts. Researchers found a physics-inspired math formula that sounds an alarm right when that lightbulb goes off.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Grokking",
+    "shortDef": "A phenomenon in machine learning where neural networks generalize well long after overfitting training data.",
+    "eli5Def": "When an AI abruptly transitions from rote memorization to true understanding after training for a long time.",
+    "wikiTitle": "Grokking (machine learning)"
+   },
+   {
+    "term": "Quantum duality",
+    "shortDef": "A mathematical equivalence showing two seemingly different physical or computational systems behave identically.",
+    "eli5Def": "A secret translation dictionary that proves an AI model works using the exact same math rules as quantum physics.",
+    "wikiTitle": "Duality (physics)"
+   },
+   {
+    "term": "Transformers",
+    "shortDef": "A deep learning architecture based on attention mechanisms, powering modern large language models.",
+    "eli5Def": "The modern computer brain architecture that powers advanced AI chatbots by connecting related words together.",
+    "wikiTitle": "Transformer (deep learning architecture)"
+   },
+   {
+    "term": "ETOC",
+    "shortDef": "Equal-Time-Ordered Correlator, a tool from quantum chaos used to study how information spreads.",
+    "eli5Def": "A mathematical gauge that tracks how fast information scrambles and spreads inside a complex system.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 60
+ }
+}

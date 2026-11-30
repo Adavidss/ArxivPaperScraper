@@ -1,0 +1,107 @@
+{
+ "id": "2611.37922",
+ "version": 1,
+ "title": "El Agente en acción: Closed-loop prediction of longer molecular qubit lifetimes",
+ "authors": [
+  {
+   "name": "Ignacio Gustin"
+  },
+  {
+   "name": "Kahn Shah"
+  },
+  {
+   "name": "Austin Cheng"
+  },
+  {
+   "name": "Juan B. Pérez-Sánchez"
+  },
+  {
+   "name": "Adem Chlyah"
+  },
+  {
+   "name": "Alán Aspuru-Guzik"
+  },
+  {
+   "name": "Varinia Bernales"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "physics.chem-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-11-27T18:54:23Z",
+ "updated": "2026-11-27T18:54:23Z",
+ "abstract": "Energy transfer from an electron spin to vibrations of the surrounding crystal (phonons) limits how long a molecular qubit can retain quantum information. Over five weeks, a team of supervised agents tested ways to slow this loss at room temperature. A discovery agent proposed chemical changes and predicted how each would affect spin relaxation. Specialist agents calculated crystal and electronic structures and modeled spin relaxation times. The discovery agent used their results to choose the next test. The team tested a benchmark vanadyl qubit with a measured spin-lattice relaxation time of 3.37 microseconds at 293 K in a magnetically diluted crystal. A predicted gain from adding fluorine to a neighbouring ion prompted the team to try chlorine and bromine at the same site. The spin-bearing molecule folded more in the bromine salt than in the chlorine salt, and its spin relaxed faster when the model allowed vibrations farther apart in frequency to contribute. The discovery agent chose the iodine analogue to test whether this trend extended to a heavier halogen and predicted that, under the same model, iodine would relax faster than the parent. The calculation gave that faster relaxation and, when the model favoured vibrations close in frequency, a longer lifetime for iodine. At phonon-pair broadenings of 3, 5 and 7 inverse centimetres, substituting iodine or fluorine on the counterion extended the benchmark qubit's calculated room-temperature spin lifetime by 22-53% with iodine and 21-34% with fluorine. Molecular qubits are a first application of this infrastructure. By changing the specialist calculations, the same discovery agent could explore how substitutions tune the colour of light from molecular quantum emitters, which solvents promote ion transport in battery electrolytes, or how pore chemistry controls water uptake in porous frameworks.",
+ "comment": "Main text: 17 pages, 6 figures. Supplementary information: 22 pages, 8 figures, 10 tables. Interactive figures and data: https://igustin-nv.github.io/molecular-qubit-atlas/ . Dataset: https://doi.org/10.5683/SP4/SG6QHU",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2611.37922",
+  "pdf": "https://arxiv.org/pdf/2611.37922",
+  "html": "https://arxiv.org/html/2611.37922"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2611.37922v1/01_agent_campaign.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-11-30T19:38:58.559Z",
+  "hook": "Supervised AI agents extended a molecular qubit's calculated room-temperature spin lifetime by up to 53%.",
+  "tldr": [
+   "Used a team of supervised AI agents over five weeks to propose chemical changes and model spin relaxation times.",
+   "Tested a benchmark vanadyl qubit and simulated halogen substitutions like chlorine, bromine, and iodine.",
+   "Found that substituting iodine or fluorine extended calculated room-temperature spin lifetimes by 21 to 53%."
+  ],
+  "whyItMatters": "Extending the lifespan of molecular qubits at room temperature is a major hurdle in quantum computing, and using automated agent teams could massively speed up materials discovery.",
+  "eli5": "Imagine a smart robot assistant that constantly suggests different recipes for a special crystal to help it hold onto tiny magnetic memories longer. By letting the AI test ideas and calculate results over and over, it figured out how to tweak the molecule's ingredients to make its memory last much longer.",
+  "keyNumbers": [
+   {
+    "value": "3.37 microseconds",
+    "label": "Spin-lattice relaxation time",
+    "context": "Measured for a benchmark vanadyl qubit at 293 K in a magnetically diluted crystal."
+   },
+   {
+    "value": "22-53%",
+    "label": "Lifetime extension with iodine",
+    "context": "Calculated room-temperature spin lifetime extension at specific phonon-pair broadenings."
+   },
+   {
+    "value": "21-34%",
+    "label": "Lifetime extension with fluorine",
+    "context": "Calculated room-temperature spin lifetime extension at specific phonon-pair broadenings."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Molecular qubit",
+    "shortDef": "A molecule that can store quantum information using the spin of its electrons.",
+    "eli5Def": "A tiny magnetic building block made of chemicals that can hold a piece of computer memory.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Phonons",
+    "shortDef": "Quantized vibrations propagating through a crystal lattice.",
+    "eli5Def": "The tiny atomic jiggles and sound waves humming through a solid crystal.",
+    "wikiTitle": "Phonon"
+   },
+   {
+    "term": "Spin-lattice relaxation",
+    "shortDef": "The process by which electron spins lose their orientation energy to surrounding atomic vibrations.",
+    "eli5Def": "How a spinning top gradually slows down and loses its direction because of the wobbly table it sits on.",
+    "wikiTitle": "Spin-lattice relaxation"
+   },
+   {
+    "term": "Halogen",
+    "shortDef": "Elements in group 17 of the periodic table, such as fluorine, chlorine, bromine, and iodine.",
+    "eli5Def": "A family of reactive chemical elements often used in salts and bleaches.",
+    "wikiTitle": "Halogen"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 60
+ }
+}

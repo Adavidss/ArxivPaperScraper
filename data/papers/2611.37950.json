@@ -1,0 +1,70 @@
+{
+ "id": "2611.37950",
+ "version": 1,
+ "title": "Replica-based holographic measurement schemes for Rényi entanglement entropies on classical and quantum computers",
+ "authors": [
+  {
+   "name": "Thomas Barthel"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-11-27T18:59:10Z",
+ "updated": "2026-11-27T18:59:10Z",
+ "abstract": "The multiscale entanglement renormalization ansatz (MERA) is believed to efficiently capture low-energy states of strongly correlated quantum many-body systems and can be implemented on quantum computers with a system-size independent number of qubits using tensor Trotterization. This work describes techniques for measuring bipartite Rényi entanglement entropies of MERA states on classical computers and quantum computers using the replica trick. The causal structure of MERA enables a holographic Rényi measurement, where integer-order entropies are determined by the expectation value of cyclic shift operators on renormalized sites at the edge of causal-cone tensor networks for the subsystem boundary. On quantum computers, the measurement can be implemented for any Rényi order using fermionic Fourier transforms and parity-controlled flux operators. For the Rényi-2 entropy, simple circuits of Hadamard and CNOT gates suffice, and we describe similar custom circuits for the Rényi-3 and Rényi-4 entropies. We substantiate a time-complexity advantage for the replica-based scheme over state tomography as well as classical shadows with uniform local Pauli measurements.",
+ "comment": "10 pages + 9 pages appendix, 8 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2611.37950",
+  "pdf": "https://arxiv.org/pdf/2611.37950",
+  "html": "https://arxiv.org/html/2611.37950"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-11-30T19:38:58.559Z",
+  "hook": "Measure complex quantum entanglement efficiently using holographic causal cones and simple circuits of Hadamard and CNOT gates.",
+  "tldr": [
+   "Studied techniques for measuring bipartite Rényi entanglement entropies of MERA states on classical and quantum computers.",
+   "Used the replica trick and the causal structure of MERA to enable holographic Rényi measurements via cyclic shift operators.",
+   "Demonstrated that Rényi-2 entropy uses simple Hadamard and CNOT circuits, outperforming state tomography in time complexity."
+  ],
+  "whyItMatters": "Measuring how quantum parts correlate is crucial for building better quantum computers, but it is notoriously difficult. This work offers simpler, faster measurement recipes that bypass heavy computational bottlenecks.",
+  "eli5": "Imagine trying to map out a tangled ball of yarn by only looking at the very edge threads instead of untangling every single knot. This paper shows a smart shortcut to figure out how tangled quantum states are by just measuring specific edge pieces.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Rényi entanglement entropies",
+    "shortDef": "Mathematical measures used to quantify the amount of quantum entanglement in a system.",
+    "eli5Def": "A numerical score that tells you how strongly connected different parts of a quantum system are.",
+    "wikiTitle": "Rényi entropy"
+   },
+   {
+    "term": "MERA",
+    "shortDef": "Multiscale entanglement renormalization ansatz, a network representation for quantum many-body states.",
+    "eli5Def": "A special map or blueprint used to describe complex quantum systems efficiently.",
+    "wikiTitle": "Tensor network"
+   },
+   {
+    "term": "State tomography",
+    "shortDef": "A resource-heavy process used to reconstruct the complete quantum state of a system through many measurements.",
+    "eli5Def": "Taking thousands of different photos of a secret object from every angle to finally figure out what shape it is.",
+    "wikiTitle": "Quantum tomography"
+   },
+   {
+    "term": "Hadamard and CNOT gates",
+    "shortDef": "Basic building blocks or operations used to manipulate qubits in quantum computers.",
+    "eli5Def": "The basic logic switches you flip inside a quantum computer to change and mix quantum bits.",
+    "wikiTitle": "Quantum logic gate"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

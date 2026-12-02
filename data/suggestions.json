@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-30T19:38:58.559Z",
+ "generatedAt": "2026-12-02T03:22:22.308Z",
  "suggestions": [
   {
    "name": "Sabre Kais",
    "slug": "sabre-kais",
-   "score": 14,
+   "score": 12,
    "coAuthoredWith": [],
    "viaKeywords": [
     "SABRE"
@@ -19,7 +19,7 @@
     "Machine-learned active spaces enable quantum calculations of spin-state energetics of transition-metal complexes on quantum hardware",
     "Symmetry-Controlled Quantum State Transfer in Poly-bi-[8]-annulenylene: From Heisenberg to Hubbard Dynamics"
    ],
-   "paperCount": 7
+   "paperCount": 6
   },
   {
    "name": "Li Gao",

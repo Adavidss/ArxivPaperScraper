@@ -1,45 +1,25 @@
 {
- "generatedAt": "2026-12-02T03:22:22.308Z",
+ "generatedAt": "2026-12-03T08:04:15.051Z",
  "suggestions": [
   {
-   "name": "Sabre Kais",
+   "name": "Sabre kais",
    "slug": "sabre-kais",
-   "score": 12,
+   "score": 14,
    "coAuthoredWith": [],
    "viaKeywords": [
     "SABRE"
    ],
    "viaCategories": [],
    "paperIds": [
+    "2611.39649",
     "2611.19049",
-    "2611.18457",
-    "2610.41782"
+    "2611.18457"
    ],
    "recentTitles": [
-    "Machine-learned active spaces enable quantum calculations of spin-state energetics of transition-metal complexes on quantum hardware",
-    "Symmetry-Controlled Quantum State Transfer in Poly-bi-[8]-annulenylene: From Heisenberg to Hubbard Dynamics"
+    "Physical Response and Predictive Information in Quantum Approximate Optimization",
+    "Machine-learned active spaces enable quantum calculations of spin-state energetics of transition-metal complexes on quantum hardware"
    ],
-   "paperCount": 6
-  },
-  {
-   "name": "Li Gao",
-   "slug": "li-gao",
-   "score": 5,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2610.35863",
-    "2610.28600",
-    "2610.02134"
-   ],
-   "recentTitles": [
-    "Complete entropy contraction from conditional hyperboundedness",
-    "Complete Modified Logarithmic Sobolev Inequalities for one-dimensional quantum Spin Chain"
-   ],
-   "paperCount": 5
+   "paperCount": 7
   },
   {
    "name": "Ludovico Lami",
@@ -143,6 +123,26 @@
    "paperCount": 4
   },
   {
+   "name": "Li Gao",
+   "slug": "li-gao",
+   "score": 4,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2610.35863",
+    "2610.28600",
+    "2610.02134"
+   ],
+   "recentTitles": [
+    "Complete entropy contraction from conditional hyperboundedness",
+    "Complete Modified Logarithmic Sobolev Inequalities for one-dimensional quantum Spin Chain"
+   ],
+   "paperCount": 4
+  },
+  {
    "name": "Manas Sajjan",
    "slug": "manas-sajjan",
    "score": 4,
@@ -162,6 +162,26 @@
    "paperCount": 2
   },
   {
+   "name": "Vittorio Giovannetti",
+   "slug": "vittorio-giovannetti",
+   "score": 3,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.04346",
+    "2610.22308",
+    "2610.12365"
+   ],
+   "recentTitles": [
+    "Thermodynamic uncertainty relations for a chiral three-terminal quantum machine",
+    "Classical Capacity of Single-Mode Bosonic Gaussian Channels"
+   ],
+   "paperCount": 3
+  },
+  {
    "name": "Jens Eisert",
    "slug": "jens-eisert",
    "score": 3,
@@ -178,28 +198,6 @@
    "recentTitles": [
     "Bound magic in multi-qubit systems",
     "A provable quantum advantage for approximate optimization via decoded quantum interferometry"
-   ],
-   "paperCount": 3
-  },
-  {
-   "name": "Xiaoming Sun",
-   "slug": "xiaoming-sun",
-   "score": 3,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "cs.CC",
-    "quant-ph",
-    "cs.IT"
-   ],
-   "paperIds": [
-    "2611.34803",
-    "2611.34792",
-    "2611.18476"
-   ],
-   "recentTitles": [
-    "$\\mathsf{AC}^0 \\not\\subseteq \\mathsf{BQAC}^0/\\mathsf{qpoly}$ via Sublinear-Degree Pauli Approximation",
-    "Monotone Crossing Lattices for Exact Binary Optimization Encodings on Rydberg Arrays"
    ],
    "paperCount": 3
   }

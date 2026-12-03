@@ -1,0 +1,82 @@
+{
+ "id": "2611.39649",
+ "version": 1,
+ "title": "Physical Response and Predictive Information in Quantum Approximate Optimization",
+ "authors": [
+  {
+   "name": "Myeongsu Kim"
+  },
+  {
+   "name": "Sabre kais"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-11-29T13:08:40Z",
+ "updated": "2026-11-29T13:08:40Z",
+ "abstract": "Which features of a quantum state make a compact observable useful for predicting its later response? We address this question through the quadratic response of good-solution probability to a phase intervention in the quantum approximate optimization algorithm. Exact decompositions of the response and prediction loss relate the benefit of three observable means to errors left by a strong baseline. Across independent evaluations at 10-16 qubits, the prediction changes produced by these observables track errors in direct or complementary response components; opposing alignments can limit the net gain. In Max3SAT with analytically initialized preparation and continuations centred on calibrated schedules, the summaries reduce response-prediction mean squared error by 19.20-34.56%. In Max3XOR, prediction changes from adding low-order summaries align with higher-weight response residuals, even though the summaries' own operator subspace contributes little response. Paired preparations under a shared response operator give different alignment profiles, while matched-state continuation controls show how subsequent dynamics reshape usefulness. Predictive gains also persist in high-reward preparations and with frozen predictors on fresh problems at unseen angle centres within the trained range. These results provide a physical basis for designing compact state representations around the target response and the information already available.",
+ "comment": "30 pages, 12 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2611.39649",
+  "pdf": "https://arxiv.org/pdf/2611.39649",
+  "html": "https://arxiv.org/html/2611.39649"
+ },
+ "source": "follow",
+ "matchedKeywords": [
+  "SABRE"
+ ],
+ "figure": {
+  "url": "https://arxiv.org/html/2611.39649v1/figure_S4_raw_predictions.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-03T08:04:15.051Z",
+  "hook": "Summaries reduce response-prediction mean squared error by 19.20-34.56% in Max3SAT.",
+  "tldr": [
+   "Investigated how compact observables predict the later physical response of quantum states in optimization algorithms.",
+   "Analyzed exact decompositions of response and prediction loss across independent evaluations at 10-16 qubits.",
+   "Found that state summaries reduce response-prediction error by 19.20-34.56% in Max3SAT and align with response residuals."
+  ],
+  "whyItMatters": "Quantum computers struggle with prediction and efficiency. By showing how compact data summaries can accurately predict quantum system responses, this work helps design better algorithms for complex optimization problems.",
+  "eli5": "Think of trying to predict how a giant, complicated weather system will react by only looking at three thermometer readings. These researchers proved that just a few simple summary measurements can surprisingly well predict how a complex quantum computer state will behave.",
+  "keyNumbers": [
+   {
+    "value": "10-16 qubits",
+    "label": "System Size",
+    "context": "Evaluations performed across quantum systems of this size."
+   },
+   {
+    "value": "19.20-34.56%",
+    "label": "Error Reduction",
+    "context": "Reduction in response-prediction mean squared error achieved in Max3SAT."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Qubit",
+    "shortDef": "The basic unit of quantum information, analogous to a classical computer bit.",
+    "eli5Def": "A quantum coin that can be heads, tails, or both at the same time.",
+    "wikiTitle": "Qubit"
+   },
+   {
+    "term": "Observable",
+    "shortDef": "A physical quantity that can be measured in a quantum system.",
+    "eli5Def": "A property of a system you can actually measure with a meter or sensor.",
+    "wikiTitle": "Observable (physics)"
+   },
+   {
+    "term": "Max3SAT",
+    "shortDef": "A classic computer science optimization problem involving boolean logic clauses.",
+    "eli5Def": "A giant puzzle where you try to make as many logic rules true at once as possible.",
+    "wikiTitle": "Maximum satisfiability problem"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 50
+ }
+}

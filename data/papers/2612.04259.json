@@ -1,0 +1,88 @@
+{
+ "id": "2612.04259",
+ "version": 1,
+ "title": "Error Detection versus Zero-Noise Extrapolation for Logical CCZ Magic in the [[8,3,2]] Code on Heavy-Hex and Trapped-Ion Processors",
+ "authors": [
+  {
+   "name": "Filipe Martins Vono"
+  },
+  {
+   "name": "Valéria Gonzaga Santos"
+  },
+  {
+   "name": "André Oliveira Naufel de Toledo"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-02T18:02:23Z",
+ "updated": "2026-12-02T18:02:23Z",
+ "abstract": "We establish when single-block Pauli readouts and two-copy Bell measurements certify logical non-stabilizerness (magic) of a CCZ gate in the [[8,3,2]] 3D color code, and benchmark [[8,3,2]] error detection against gate-folded zero-noise extrapolation (ZNE) across 12 hardware jobs on IBM Heron r2 (ibm_fez, ibm_kingston) and IonQ Forte Enterprise. Our central result is un-post-selected single-block certification of encoded magic on IBM Heron r2 (verbatim identical transpiled preparation circuits submitted in 4 interleaved blocks across {XXX, XZZ, ZXZ, ZZX}, 4,096 shots/context; all +/- intervals are 95% CIs). Extending our LP and nonlinear stabilizer bounds across all 32 syndrome sectors of the 8-qubit decoder (32 x 1,080 vertices), we prove that the 5/6 = 83.33% win-rate ceiling holds in every sector despite differing physical Z_L representatives. With 100% acceptance (zero post-selection), raw 8-qubit readout certifies magic at 87.92 +/- 0.58% (+15.6 SE) on ibm_fez and 87.66 +/- 0.58% (+14.6 SE) on ibm_kingston, with held-out 32-sector LP margins +0.422 +/- 0.057 and +0.532 +/- 0.080. A 9-qubit Z-hook flag configuration (89.7%/89.1% uniform acceptance, chi^2 p=0.865, 0.931) reaches 88.15 +/- 0.60% and 89.40 +/- 0.58%. Second, we construct an exact separable-stabilizer counterexample (8 three-vertex graph-state pairs) reproducing all 64 Bell outcomes of |G_CCZ>^2 (W_2 = log2(32/11) = 1.5406 bits, swap expectation 1), and prove via Holder's inequality that any factorized product of stabilizer mixtures satisfies W_2 < 0.4422 bits. Third, our fixed-layout IBM v2 ZNE benchmark (12,288 shots, exact 3.000x CZ folding) and all-to-all IonQ Forte Enterprise 32-CNOT run (63.3% acceptance, swap 0.979 +/- 0.029, W_2 = 1.678 +/- 0.291 bits) quantify noise-scaling sensitivity and routing overhead.",
+ "comment": "10 pages, 4 figures, 5 tables",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.04259",
+  "pdf": "https://arxiv.org/pdf/2612.04259",
+  "html": "https://arxiv.org/html/2612.04259"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.04259v1/figures/magic_16q_benchmark.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-03T08:04:15.051Z",
+  "hook": "Certifying logical magic in the [[8,3,2]] code without post-selection on IBM and IonQ processors.",
+  "tldr": [
+   "They established conditions for single-block Pauli readouts and Bell measurements to certify logical magic of a CCZ gate in a 3D color code.",
+   "They benchmarked error detection against zero-noise extrapolation across 12 hardware jobs on IBM and IonQ quantum processors.",
+   "They proved a 5/6 win-rate ceiling holds in every syndrome sector and successfully certified magic with 100% acceptance rates."
+  ],
+  "whyItMatters": "Fault-tolerant quantum computing requires verifying non-stabilizer resources (magic) without discarding most of your data, a crucial step for scaling up reliable quantum processors.",
+  "eli5": "To run a powerful quantum computer, you need special ingredients called magic states. These scientists proved they can verify these special ingredients on real quantum hardware without throwing away most of their data due to errors.",
+  "keyNumbers": [
+   {
+    "value": "83.33%",
+    "label": "Win-rate ceiling",
+    "context": "The performance limit holding across all 32 syndrome sectors of the decoder."
+   },
+   {
+    "value": "87.92%",
+    "label": "Raw readout magic certification",
+    "context": "Achieved on the ibm_fez processor with zero post-selection."
+   },
+   {
+    "value": "12,288",
+    "label": "Shot count",
+    "context": "Used in the fixed-layout IBM v2 zero-noise extrapolation benchmark."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Magic state",
+    "shortDef": "A resource state that, when injected into Clifford circuits, enables universal quantum computation.",
+    "eli5Def": "A special quantum ingredient that upgrades a basic quantum computer into a fully universal one.",
+    "wikiTitle": "Magic state distillation"
+   },
+   {
+    "term": "Stabilizer code",
+    "shortDef": "An error-correcting code defined by a group of operators that stabilize the code space.",
+    "eli5Def": "A safety net of mathematical rules used to catch and fix errors in quantum information without looking directly at the fragile data.",
+    "wikiTitle": "Quantum error correction"
+   },
+   {
+    "term": "Post-selection",
+    "shortDef": "Discarding experimental runs where error detection flags indicate a failure occurred.",
+    "eli5Def": "Throwing away all the game attempts where you messed up and only keeping the lucky tries.",
+    "wikiTitle": "Post-selection"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 70
+ }
+}

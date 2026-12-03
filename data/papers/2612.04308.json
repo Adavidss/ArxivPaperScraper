@@ -1,0 +1,72 @@
+{
+ "id": "2612.04308",
+ "version": 1,
+ "title": "Entanglement-enhanced multimode boson bunching",
+ "authors": [
+  {
+   "name": "Léo Pioge"
+  },
+  {
+   "name": "Nicolas J. Cerf"
+  },
+  {
+   "name": "Leonardo Novo"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-02T18:39:54Z",
+ "updated": "2026-12-02T18:39:54Z",
+ "abstract": "Boson bunching is a paradigmatic signature of quantum interference and is typically maximal when photons are indistinguishable in all internal degrees of freedom. This is exemplified by the seminal Hong-Ou-Mandel experiment, in which two identical photons always exit a balanced beam splitter in the same mode. Accordingly, in multiphoton experiments, the probability that all photons exit an interferometer within a given subset of modes has been viewed as a potential experimental witness of indistinguishability, which may be suited for validating large-scale quantum interferometry experiments. Whether such a multimode bunching probability may indeed be always maximal for a product state of fully indistinguishable photons (compared with other - separable or entangled - states) is linked to the permanent-on-top conjecture for positive-semidefinite matrices, which was disproved in 2016. As a consequence, it has since been known that there exist counterexamples of partially distinguishable photons that are entangled in their internal degrees of freedom and, yet, are more likely to bunch than fully indistinguishable photons. These counterexamples, however, rely on high-dimensional entangled states, found numerically, obscuring the physical mechanism underlying this effect. Here, we exploit a reformulation of the permanent-on-top conjecture due to Bapat and Sunder - or more precisely a weaker form due to Pate - in order to construct simple interferometric scenarios with five polarization-entangled photons exhibiting entanglement-enhanced two-mode bunching. Our setup simply consists of a Fourier interferometer followed by a beam splitter coupled to an ancillary mode. We identify the mechanism responsible for this enhancement, in particular the fact that entanglement in the input state leads to modified suppression laws in the Fourier interferometer.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.04308",
+  "pdf": "https://arxiv.org/pdf/2612.04308",
+  "html": "https://arxiv.org/html/2612.04308"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.04308v1/General_interferometer.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-03T08:04:15.051Z",
+  "hook": "Entangled photons can unexpectedly bunch together more strongly than fully identical photons.",
+  "tldr": [
+   "They investigated why certain partially distinguishable and entangled photons have higher multi-mode bunching probabilities than identical ones.",
+   "They used a reformulation of the permanent-on-top conjecture by Bapat, Sunder, and Pate to construct simple interferometric scenarios.",
+   "They designed a setup with five polarization-entangled photons demonstrating entanglement-enhanced two-mode bunching and identified its mechanism."
+  ],
+  "whyItMatters": "Understanding how photons bunch and interfere helps validate large-scale quantum computers and optical networks, challenging long-held assumptions about quantum identity.",
+  "eli5": "Normally, identical twins are the most likely people to match shirts in a crowd. But this study shows that if certain people have a special quantum secret handshake, they can actually end up paired together even more often than identical twins.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Boson bunching",
+    "shortDef": "The natural tendency of identical bosons like photons to arrive together in the same quantum state or output mode.",
+    "eli5Def": "Particles like photons are like friendly kids who naturally love to crowd together into the exact same doorway when exiting a room.",
+    "wikiTitle": "Hong–Ou–Mandel effect"
+   },
+   {
+    "term": "Interferometer",
+    "shortDef": "An optical device that merges waves to extract information based on interference patterns.",
+    "eli5Def": "A laboratory puzzle box that splits light beams into different paths and crashes them back together to measure tiny changes.",
+    "wikiTitle": "Interferometer"
+   },
+   {
+    "term": "Entanglement",
+    "shortDef": "A quantum phenomenon where particles become deeply linked so that the state of one instantly dictates the state of another.",
+    "eli5Def": "Two magical dice linked across the universe so that whenever one rolls a six, the other instantly matches it.",
+    "wikiTitle": "Quantum entanglement"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 50
+ }
+}

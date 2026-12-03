@@ -1,0 +1,76 @@
+{
+ "id": "2612.04346",
+ "version": 1,
+ "title": "Thermodynamic uncertainty relations for a chiral three-terminal quantum machine",
+ "authors": [
+  {
+   "name": "Gaetano Sammartino"
+  },
+  {
+   "name": "Antonio D'Abbruzzo"
+  },
+  {
+   "name": "Vittorio Giovannetti"
+  },
+  {
+   "name": "Vasco Cavina"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.stat-mech"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-02T18:58:18Z",
+ "updated": "2026-12-02T18:58:18Z",
+ "abstract": "We derive thermodynamic uncertainty relations for a chiral quantum machine with three terminals, the minimal number for which work extraction can coexist with refrigeration or heat pumping, using harmonic oscillators or two-level systems as the working medium. We find that the mean entropy production is not sufficient to tightly bound the relative fluctuations of the stochastic work. Resolving the work into the three pairwise transport channels of the cycle, we bound its relative fluctuations through two additional quantities. The first measures the irreversibility of the process, and we relate it to the pseudo-entropy production that controls uncertainty relations for Markov jump processes. The second quantifies how much the channel contributions to the work oppose one another, and it tightens the bound in every hybrid regime that produces work. Finally, new uncertainty relations that depend only on the mean entropy production can be obtained from our bounds. For an oscillator-based machine these relations are tighter than other inequalities found in the literature in the same setting.",
+ "comment": "15 pages, 3 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.04346",
+  "pdf": "https://arxiv.org/pdf/2612.04346",
+  "html": "https://arxiv.org/html/2612.04346"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.04346v1/fig_saturation_grid.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-03T08:04:15.051Z",
+  "hook": "We derive thermodynamic uncertainty relations for a chiral quantum machine with three terminals.",
+  "tldr": [
+   "Studied a chiral quantum machine with three terminals using harmonic oscillators or two-level systems as media.",
+   "Found that mean entropy production alone cannot tightly bound relative fluctuations of stochastic work.",
+   "Used two additional quantities—process irreversibility and channel opposition—to successfully bound fluctuations."
+  ],
+  "whyItMatters": "Understanding the fundamental thermodynamic limits of microscopic quantum machines is essential for building ultra-efficient nanoscale engines, refrigerators, and heat pumps.",
+  "eli5": "Tiny molecular engines wobble and fluctuate randomly. Just like knowing the average speed of cars on a highway doesn't tell you how erratic one car's driving is, average heat isn't enough to track quantum engine wobbles—so these scientists found new rules to account for the chaos.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Entropy production",
+    "shortDef": "A measure of irreversibility and wasted energy generated during a thermodynamic process.",
+    "eli5Def": "The amount of irreversible mess or disorder created when a machine runs.",
+    "wikiTitle": "Entropy production"
+   },
+   {
+    "term": "Chiral",
+    "shortDef": "Lacking internal symmetry such that a system differs from its mirror image.",
+    "eli5Def": "Like your left and right hands—they look similar, but you cannot twist them to match perfectly.",
+    "wikiTitle": "Chirality (physics)"
+   },
+   {
+    "term": "Harmonic oscillator",
+    "shortDef": "A system that experiences a restoring force proportional to its displacement.",
+    "eli5Def": "A weight bouncing back and forth on an ideal spring.",
+    "wikiTitle": "Harmonic oscillator"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 40
+ }
+}

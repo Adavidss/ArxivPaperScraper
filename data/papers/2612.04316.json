@@ -1,0 +1,79 @@
+{
+ "id": "2612.04316",
+ "version": 1,
+ "title": "Electromechanics based on inductive coupling in a DC-SQUID with highly transparent Josephson junctions",
+ "authors": [
+  {
+   "name": "T. Cubaynes"
+  },
+  {
+   "name": "S. Klingel"
+  },
+  {
+   "name": "T. Althuon"
+  },
+  {
+   "name": "C. Sürgers"
+  },
+  {
+   "name": "W. Wernsdorfer"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.mes-hall"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-02T18:42:53Z",
+ "updated": "2026-12-02T18:42:53Z",
+ "abstract": "Cavity optomechanical and electromechanical systems provide powerful platforms for controlling the quantum states of mechanical resonators. The preparation of arbitrary mechanical quantum states, however, requires a source of nonlinearity that enables individual mechanical energy levels to be resolved and manipulated. This is commonly achieved by coupling the resonator to an additional nonlinear element, at the cost of increased device complexity and additional dissipation. An alternative approach is to exploit the intrinsic nonlinearity of the photon-phonon interaction itself, which requires reaching the single-photon strong-coupling regime. Here, we propose an electromechanical platform using an inductive coupling between a carbon nanotube (CNT) nanomechanical resonator and a superconducting transmission-line resonator. We show that, in addition to flux-mediated coupling, an additional coupling channel emerges, characteristic of suspended superconductor-normal-superconductor (SNS) Josephson junctions. We show that the single-photon strong-coupling regime is within reach using parameter values already achieved in previous experiments. Finally, we outline how reservoir-engineering protocols for generating mechanical Schrödinger cat states can be implemented in this platform.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.04316",
+  "pdf": "https://arxiv.org/pdf/2612.04316",
+  "html": "https://arxiv.org/html/2612.04316"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.04316v1/Figures/Figure_1_reply.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-03T08:04:15.051Z",
+  "hook": "Achieving single-photon strong-coupling via carbon nanotubes to build better mechanical quantum states.",
+  "tldr": [
+   "They proposed an electromechanical platform using a carbon nanotube nanomechanical resonator coupled to a superconducting transmission-line resonator.",
+   "They analyzed an inductive coupling channel characteristic of suspended superconductor-normal-superconductor Josephson junctions.",
+   "They found that the single-photon strong-coupling regime is reachable using parameters already achieved in previous experiments."
+  ],
+  "whyItMatters": "Controlling mechanical quantum states is crucial for advanced quantum technologies, but usually requires complex extra components. This approach uses built-in properties to simplify the design.",
+  "eli5": "Imagine trying to make a tiny guitar string vibrate in exact, quantum steps instead of a smooth blur. These researchers found a clever way to link a tiny carbon tube to a superconducting circuit so they can finally pluck those individual quantum notes.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Josephson junction",
+    "shortDef": "A device made of two superconductors separated by a weak barrier that allows current to flow without resistance.",
+    "eli5Def": "A tiny electronic gate made of special materials that lets quantum currents tunnel right through it like magic.",
+    "wikiTitle": "Josephson junction"
+   },
+   {
+    "term": "Strong-coupling regime",
+    "shortDef": "A state where two systems exchange energy much faster than they lose it to their environment.",
+    "eli5Def": "When two playground swings are tied together so tightly and efficiently that they swap all their momentum back and forth before slowing down.",
+    "wikiTitle": "Strong coupling"
+   },
+   {
+    "term": "Schrödinger cat states",
+    "shortDef": "Quantum states that exist in a superposition of two macroscopically distinct conditions at once.",
+    "eli5Def": "The famous physics concept of a cat that is somehow both alive and dead at the exact same time.",
+    "wikiTitle": "Schrödinger's cat"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "id": "2611.40813",
+ "version": 1,
+ "title": "An Explicit Distributional Representation for the SABR Model via Explosive Diffusions",
+ "authors": [
+  {
+   "name": "Michał Barski"
+  },
+  {
+   "name": "Bartłomiej Polaczyk"
+  },
+  {
+   "name": "Maciej Wiśniewolski"
+  }
+ ],
+ "categories": [
+  "q-fin.MF",
+  "math.PR"
+ ],
+ "primaryCategory": "q-fin.MF",
+ "published": "2026-11-30T09:52:32Z",
+ "updated": "2026-11-30T09:52:32Z",
+ "abstract": "We develop a new probabilistic representation of the asset price distribution in the widely used SABR model. Our approach reduces the original system of stochastic differential equations to an auxiliary one-dimensional diffusion with possible explosion, which is analyzed using techniques developed by Karatzas and Ruf. We first derive explicit formulas for power transforms of the asset price and then invert them to obtain an exact representation of its distribution as an explicit functional of two independent Brownian motions. The resulting characterization leads to a Black--Scholes mixture representation for European call prices, providing both a probabilistic interpretation of the SABR model and a Rao--Blackwellized Monte Carlo method requiring simulation only of a one-dimensional diffusion. We further investigate the explosion time of the auxiliary process and characterize the associated survival probabilities, obtaining explicit formulas in the uncorrelated case. These results yield new analytical and computational insights into the probabilistic structure of the SABR model and its applications to option pricing and implied volatility analysis.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2611.40813",
+  "pdf": "https://arxiv.org/pdf/2611.40813",
+  "html": "https://arxiv.org/html/2611.40813"
+ },
+ "source": "follow",
+ "matchedKeywords": [
+  "SABRE"
+ ],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-03T08:04:15.051Z",
+  "hook": "We develop an exact distributional representation for the SABR model via explosive diffusions and Brownian motions.",
+  "tldr": [
+   "Reduced the SABR model's stochastic differential equations to an auxiliary one-dimensional diffusion with possible explosion.",
+   "Derived explicit power-transform formulas and inverted them to represent the asset price distribution using two Brownian motions.",
+   "Created a Black-Scholes mixture representation for European calls and a Rao-Blackwellized Monte Carlo simulation method."
+  ],
+  "whyItMatters": "The SABR model is widely used in finance for option pricing and volatility analysis, but its mathematical structure is notoriously tricky. This new exact representation opens up cleaner analytical tools and much simpler simulation methods.",
+  "eli5": "Imagine trying to track a wildly bouncing ball by writing down a massive, complicated set of rules. These researchers found a clever trick to simplify the math down to a single path that might blow up to infinity, letting them precisely map out where the ball will land and make better financial predictions.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "SABR model",
+    "shortDef": "A popular financial model used to estimate asset prices and volatility curves for options.",
+    "eli5Def": "A mathematical formula that bankers use to guess how much the price of a stock or option might bounce around in the future.",
+    "wikiTitle": "SABR volatility model"
+   },
+   {
+    "term": "Brownian motion",
+    "shortDef": "A mathematical model for random, jittery motion, often used to describe financial markets.",
+    "eli5Def": "The zig-zag path a dust speck takes when bouncing around in the air.",
+    "wikiTitle": "Wiener process"
+   },
+   {
+    "term": "Rao-Blackwellized Monte Carlo",
+    "shortDef": "A statistical simulation technique that reduces variance by analytically averaging out some variables.",
+    "eli5Def": "A smart way of running computer simulations that uses math shortcuts to get the right answer faster and with less guesswork.",
+    "wikiTitle": "Rao–Blackwellization"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

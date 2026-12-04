@@ -1,0 +1,92 @@
+{
+ "id": "2612.06305",
+ "version": 1,
+ "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+ "authors": [
+  {
+   "name": "Ryo Sakai"
+  },
+  {
+   "name": "Yu Yamashiro"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.LG"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:59:02Z",
+ "updated": "2026-12-03T18:59:02Z",
+ "abstract": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a prescribed Kraus rank, and the circuits are simulated by a differentiable matrix product density operator. On Google's Quantum Virtual Machine, whose true noise is known, the model trained on many circuits of 10 qubits predicts held-out counts better than every single-circuit model in every comparison, and its mean total-variation distance to the true distributions is 7--16 times smaller than theirs. The Fisher information shows which circuit families identifiability requires. With families designed from this analysis, the data determine every direction of the model but one, apart from redundancies that change no prediction. A control model trained on circuits whose outputs factorize into one- and two-qubit patches leaves the coherent errors of the $CZ$ gates almost undetermined and predicts wide entangling circuits worse, whereas the full training set, with shallow circuits that entangle all qubits, determines these errors. At 16 qubits, the multi-circuit model again wins every comparison with the single-circuit models and recovers the coherent errors of the $CZ$ gates 4--9 times more accurately than they do, but it underestimates readout errors and idle relaxation.",
+ "comment": "8 pages, 3 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06305",
+  "pdf": "https://arxiv.org/pdf/2612.06305",
+  "html": "https://arxiv.org/html/2612.06305"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.06305v1/identifiability.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-04T15:14:53.750Z",
+  "hook": "Training on diverse circuits cuts quantum device noise error by 7–16x compared to single-circuit models.",
+  "tldr": [
+   "Developed an end-to-end differentiable method to learn full-device Markovian noise models from diverse quantum circuits.",
+   "Used Fisher information analysis to pick circuit families that resolve unidentifiable error parameters like entangling gate noise.",
+   "Demonstrated 7–16x lower total variation distance on 10-qubit data and 4–9x better recovery of CZ coherent errors at 16 qubits."
+  ],
+  "whyItMatters": "Pinpointing realistic hardware noise across entire quantum chips is vital for designing practical error mitigation and achieving fault-tolerant quantum computers.",
+  "eli5": "If you test a car only by driving straight, you will never diagnose a broken steering wheel. By testing a quantum chip with many different types of circuit 'maneuvers' at once, the algorithm uncovers the exact glitches hiding in every component.",
+  "keyNumbers": [
+   {
+    "value": "7–16 times",
+    "label": "error reduction",
+    "context": "Improvement in mean total-variation distance to true distributions over single-circuit models at 10 qubits."
+   },
+   {
+    "value": "4–9 times",
+    "label": "accuracy gain",
+    "context": "Improvement in recovering coherent errors of CZ gates over single-circuit models at 16 qubits."
+   },
+   {
+    "value": "10 and 16",
+    "label": "qubits tested",
+    "context": "System sizes evaluated on Google's Quantum Virtual Machine."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Markovian noise",
+    "shortDef": "Memoryless environmental noise where errors depend only on the current state of the quantum system.",
+    "eli5Def": "Random errors that hit a system fresh at each moment, without remembering what happened earlier.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Fisher information",
+    "shortDef": "A measure of how much information an observable random variable carries about an unknown parameter.",
+    "eli5Def": "A mathematical score telling you how clearly your test measurements can reveal an unknown setting.",
+    "wikiTitle": "Fisher information"
+   },
+   {
+    "term": "Total-variation distance",
+    "shortDef": "A statistical metric quantifying the largest difference in probability assigned to the same event by two distributions.",
+    "eli5Def": "A ruler measuring how far off one probability prediction is from another.",
+    "wikiTitle": "Total variation distance of probability measures"
+   },
+   {
+    "term": "Kraus rank",
+    "shortDef": "The minimal number of Kraus operators needed to represent an open quantum operation (CPTP map).",
+    "eli5Def": "The number of distinct ways an environment can disturb or kick a quantum system.",
+    "wikiTitle": "Quantum operation"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 50
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "2612.06317",
+ "version": 1,
+ "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
+ "authors": [
+  {
+   "name": "Chan Bin Bark"
+  },
+  {
+   "name": "Yoonil Koo"
+  },
+  {
+   "name": "Kwang Jun Ahn"
+  },
+  {
+   "name": "Youngsun Han"
+  },
+  {
+   "name": "Sangmo Cheon"
+  },
+  {
+   "name": "Youngseok Kim"
+  },
+  {
+   "name": "Moon Jip Park"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.str-el"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:59:48Z",
+ "updated": "2026-12-03T18:59:48Z",
+ "abstract": "Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet it has remained an experimental challenge. Here we realize the Hubbard-Holstein model on a superconducting quantum processor. Our circuit enables simultaneous readout of electrons and phonons combined with controllable mid-circuit monitoring of the phonons. We observe the strong mobility suppression of electrons triggered by the entanglement with the phonon cloud. This phonon-induced quantum Zeno effect explains the mass renormalization of the polaron quasiparticle. Mid-circuit measurements of the phonon number act as an effective quantum eraser of the electron position recorded in the phonons and restore the electron mobility, highlighting the quantum nature of the polaron physics. Extending this protocol to half filling, we observe a nonequilibrium crossover between Mott and CDW orders. Mid-circuit phonon-number measurements then melt the CDW correlations. Our work establishes measurement-controlled quantum simulation as a versatile route to harness entanglement and decoherence in many-body fermion-boson systems.",
+ "comment": "7 pages, 5 figures + 6 Extended Data figures (4 pages) + Supplementary Material (20 pages, 9 figures)",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06317",
+  "pdf": "https://arxiv.org/pdf/2612.06317",
+  "html": "https://arxiv.org/html/2612.06317"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.06317v1/ent_L7.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-04T15:14:53.750Z",
+  "hook": "Superconducting qubits reveal how measuring phonons can 'erase' electron positions and restore lost electron mobility.",
+  "tldr": [
+   "Simulated the Hubbard-Holstein model on a superconducting quantum processor with simultaneous electron and phonon readout.",
+   "Implemented mid-circuit monitoring of phonon numbers to steer electron-phonon entanglement and observe the quantum Zeno effect.",
+   "Discovered that mid-circuit phonon measurements act as a quantum eraser, restoring electron mobility and melting charge-density-wave order."
+  ],
+  "whyItMatters": "Interactions between electrons and lattice vibrations dictate properties like superconductivity and electrical resistance; controlling these interactions with quantum measurements could lead to programmable quantum materials.",
+  "eli5": "Imagine a runner trying to sprint through a ball pit: the balls constantly bump into them and slow them down, like a heavy coat of lead. If a referee rapidly checks only how many balls are in the pit, it surprisingly shakes the balls loose, letting the runner sprint freely again.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Hubbard-Holstein model",
+    "shortDef": "A lattice Hamiltonian describing interacting fermions coupled to localized bosonic vibration modes.",
+    "eli5Def": "A rulebook predicting how electrons hop around in a crystal while shaking the atoms around them.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Polaron",
+    "shortDef": "A quasiparticle formed by an electron bound to its surrounding lattice polarization cloud.",
+    "eli5Def": "An electron moving through a solid along with the cloud of jiggling atoms it drags behind it.",
+    "wikiTitle": "Polaron"
+   },
+   {
+    "term": "Quantum Zeno effect",
+    "shortDef": "The suppression of quantum state transitions caused by frequent repeated measurement.",
+    "eli5Def": "The quantum version of 'a watched pot never boils': measuring a particle over and over freezes it in place.",
+    "wikiTitle": "Quantum Zeno effect"
+   },
+   {
+    "term": "Charge-density-wave",
+    "shortDef": "A periodic spatial modulation of electron density accompanied by a lattice distortion.",
+    "eli5Def": "A frozen, striped pattern of crowded and empty spots formed by electrons in a crystal.",
+    "wikiTitle": "Charge density wave"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

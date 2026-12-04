@@ -1,0 +1,86 @@
+{
+ "id": "2612.06299",
+ "version": 1,
+ "title": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
+ "authors": [
+  {
+   "name": "S Abel"
+  },
+  {
+   "name": "M Spannowsky"
+  },
+  {
+   "name": "S Williams"
+  }
+ ],
+ "categories": [
+  "hep-th",
+  "hep-lat",
+  "hep-ph",
+  "quant-ph"
+ ],
+ "primaryCategory": "hep-th",
+ "published": "2026-12-03T18:58:13Z",
+ "updated": "2026-12-03T18:58:13Z",
+ "abstract": "We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation theory up to four-loop order. At strong coupling we find close agreement with the Padé approximant to better than a percent level, beyond the range where the fixed-order expansion remains reliable.",
+ "comment": "11 pages, 10 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06299",
+  "pdf": "https://arxiv.org/pdf/2612.06299",
+  "html": "https://arxiv.org/html/2612.06299"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.06299v1/collision_light_excess.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-04T15:14:53.750Z",
+  "hook": "Tensor networks accurately match 4-loop calculations and surpass fixed-order perturbation theory at strong coupling.",
+  "tldr": [
+   "Tested tensor networks as an exact numerical tool for quantum field theories across both weak and strong coupling regimes.",
+   "Simulated elastic particle scattering via Hamiltonian evolution in bi-scalar theories to compute dynamical observables.",
+   "Matched perturbation theory up to four loops at weak coupling and agreed with Padé approximants to better than 1% at strong coupling."
+  ],
+  "whyItMatters": "Calculating particle interactions when forces become strongly coupled usually breaks traditional pen-and-paper math. Tensor networks offer a systematic way to simulate complex quantum fields where standard particle physics approximations fail.",
+  "eli5": "Imagine trying to predict where colliding billiard balls end up, but the math formula gets messy and breaks when they hit hard. Instead of writing endless formulas, researchers used a smart grid-like simulation to track the bounce accurately, even in the messiest collisions.",
+  "keyNumbers": [
+   {
+    "value": "4",
+    "label": "loop order",
+    "context": "Maximum perturbation theory loop order compared against the weak-coupling simulation"
+   },
+   {
+    "value": "< 1%",
+    "label": "accuracy level",
+    "context": "Agreement with Padé approximants at strong coupling beyond standard expansion limits"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "tensor networks",
+    "shortDef": "Factorizations of large quantum wavefunctions into interconnected networks of simpler numeric arrays.",
+    "eli5Def": "A mathematical compression trick that lets computers store complicated quantum wave patterns without running out of memory.",
+    "wikiTitle": "Tensor network"
+   },
+   {
+    "term": "perturbation theory",
+    "shortDef": "Approximation method starting from an exact solvable system and adding small corrective terms order by order.",
+    "eli5Def": "Guessing an answer to a hard problem by solving an easy version first, then slowly adding small corrections.",
+    "wikiTitle": "Perturbation theory"
+   },
+   {
+    "term": "Padé approximant",
+    "shortDef": "A rational function approximation of a power series that often converges beyond the series radius of convergence.",
+    "eli5Def": "A mathematical recipe using fractions to predict how a curve behaves far beyond where normal formulas fail.",
+    "wikiTitle": "Padé approximant"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

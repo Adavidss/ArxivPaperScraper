@@ -1,0 +1,82 @@
+{
+ "id": "2612.06300",
+ "version": 1,
+ "title": "Compressibility of randomized quantum measurement records reveals entanglement and criticality",
+ "authors": [
+  {
+   "name": "Zahra Farahmand"
+  },
+  {
+   "name": "Nicola Togni"
+  },
+  {
+   "name": "Anna Dawid"
+  },
+  {
+   "name": "Juan Carrasquilla"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.dis-nn"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:58:16Z",
+ "updated": "2026-12-03T18:58:16Z",
+ "abstract": "Quantum correlations underlie emergent collective phenomena in many-body systems, including quantum phase transitions. Entanglement measures are powerful tools for characterizing these phenomena, but remain challenging to evaluate in large systems. Randomized measurement protocols offer an experimentally accessible route to probing quantum correlations and entanglement measures. Here, we take a complementary perspective and investigate what classical information-theoretic properties of randomized measurement records reveal about the underlying quantum state. We focus on the Shannon entropy of randomized Pauli measurement outcomes, termed the randomized measurement entropy (RME), which is directly linked to the compressibility of the data. We show that the RME of ground states signals phase transitions in transverse-field Ising and Heisenberg XXZ Hamiltonians. We derive lower bounds relating the RME to the entanglement within a quantum state and show that, for pure states, the RME can also certify entanglement. To study the RME directly from measurement records, we propose two data-driven approaches: a proxy based on lossless data compression and an estimator based on generative neural networks, which we connect through arithmetic coding. Finally, we study the classical Fisher information of the randomized measurement records as a complementary diagnostic of phase transitions. Together, these results connect the compressibility of classical measurement records to quantum entanglement, opening new avenues for probing quantum many-body phenomena directly from randomized measurement data.",
+ "comment": "21 pages, 11 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06300",
+  "pdf": "https://arxiv.org/pdf/2612.06300",
+  "html": "https://arxiv.org/html/2612.06300"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.06300v1/Fig4.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-04T15:14:53.750Z",
+  "hook": "How well your classical data compressor zips randomized measurement records directly reveals quantum entanglement.",
+  "tldr": [
+   "Investigated classical information properties of randomized Pauli measurement records from quantum many-body systems.",
+   "Proved that randomized measurement entropy bounds and certifies entanglement, while detecting quantum phase transitions.",
+   "Demonstrated data-driven evaluation of this entropy using lossless file compression algorithms and generative neural networks."
+  ],
+  "whyItMatters": "Measuring quantum entanglement usually requires overwhelming experimental resources; bridging it to ordinary file compression lets researchers probe exotic quantum states using standard data tools.",
+  "eli5": "When you zip a file on your computer, repetitive patterns make it shrink more. It turns out that if you measure entangled quantum particles randomly, the file of results compresses in a specific way that directly tells you how entangled the particles were.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Shannon entropy",
+    "shortDef": "The average amount of information, surprise, or uncertainty inherent in the possible outcomes of a random variable.",
+    "eli5Def": "A mathematical score for how unpredictable a stream of data is.",
+    "wikiTitle": "Entropy (information theory)"
+   },
+   {
+    "term": "Randomized measurements",
+    "shortDef": "A protocol measuring quantum states along randomly chosen local measurement bases to efficiently estimate properties.",
+    "eli5Def": "Taking measurements of quantum bits in completely random directions to map out their hidden connections.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Quantum phase transition",
+    "shortDef": "A structural transformation of the quantum ground state driven entirely by quantum fluctuations at zero temperature.",
+    "eli5Def": "A sudden change in how a material behaves at absolute zero, triggered purely by quantum weirdness rather than heat.",
+    "wikiTitle": "Quantum phase transition"
+   },
+   {
+    "term": "Arithmetic coding",
+    "shortDef": "A form of lossless variable-length entropy coding that encodes an entire message into a single number in [0, 1).",
+    "eli5Def": "A clever data compression method that turns an entire file of text into one single, precise fraction.",
+    "wikiTitle": "Arithmetic coding"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 50
+ }
+}

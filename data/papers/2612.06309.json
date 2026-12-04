@@ -1,0 +1,87 @@
+{
+ "id": "2612.06309",
+ "version": 1,
+ "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+ "authors": [
+  {
+   "name": "Ryo Sakai"
+  },
+  {
+   "name": "Kohei Suzuki"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.LG"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:59:09Z",
+ "updated": "2026-12-03T18:59:09Z",
+ "abstract": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end. With the standard truncation of the singular values, which follows the singular value decomposition after each two-site gate, the TNRC with $χ\\geq 2$ is chaotic in all our tests and thus does not forget its initial condition; \\textit{i.e.} it lacks the echo-state property that a reservoir requires. We introduce a tapered truncation, which damps the kept singular values that are close to the largest discarded one, and find that, with a suitable taper exponent, it restores the echo-state property for chains of up to 64 qubits. At a fixed number of features, the memory capacity of the TNRC grows with the width of the chain, its number of qubits, as that of a delay line grows with its length. At 64 qubits, it exceeds that of an echo state network with as many nodes as the TNRC has features. Meanwhile, the state remains nearly pure, and the entanglement across each bond, which cannot exceed $\\logχ$, stays far below this bound. Together, these results indicate that the memory is provided by the width of the chain and requires little entanglement. The bond dimension still matters: both the memory capacity and the information processing capacity grow with $χ$, although the latter remains below that of the echo state network.",
+ "comment": "25 pages, 8 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06309",
+  "pdf": "https://arxiv.org/pdf/2612.06309",
+  "html": "https://arxiv.org/html/2612.06309"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.06309v1/memory.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-04T15:14:53.750Z",
+  "hook": "Tapered tensor-network reservoirs retain memory across 64 qubits using width rather than high entanglement.",
+  "tldr": [
+   "Explored simulating quantum reservoir computing via matrix product density operators at small bond dimensions.",
+   "Introduced a tapered singular value truncation to tame chaos and restore the required echo-state property.",
+   "Demonstrated that memory capacity scales with qubit chain width up to 64 qubits while keeping entanglement remarkably low."
+  ],
+  "whyItMatters": "Shows that quantum-inspired classical models can perform complex time-series memory tasks efficiently without needing expensive high entanglement or real quantum hardware.",
+  "eli5": "Think of a reservoir computer like a pond where incoming data makes ripples you can read to remember what fell in. The authors found a way to stop the waves from becoming total chaos, showing that making the pond wider stores longer memories even without messy, tangled waves.",
+  "keyNumbers": [
+   {
+    "value": "64",
+    "label": "qubits",
+    "context": "Maximum chain width where tapered truncation restored the echo-state property and memory capacity scaled."
+   },
+   {
+    "value": "χ ≥ 2",
+    "label": "bond dimension threshold",
+    "context": "Standard truncation caused chaotic behavior and lost the echo-state property for these bond dimensions."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Reservoir computing",
+    "shortDef": "A recurrent network framework where internal dynamics remain fixed and only linear readout weights are trained.",
+    "eli5Def": "A computing trick where you feed data into a wild, fixed dynamic system and just train a simple reader on the output ripples.",
+    "wikiTitle": "Reservoir computing"
+   },
+   {
+    "term": "Echo-state property",
+    "shortDef": "The condition that a reservoir asymptotically washes out the influence of initial conditions over time.",
+    "eli5Def": "The rule that a system must eventually forget its distant past so it can focus on recent inputs.",
+    "wikiTitle": "Echo state network"
+   },
+   {
+    "term": "Matrix product density operator",
+    "shortDef": "A 1D tensor network representation used to simulate mixed quantum states with bounded entanglement.",
+    "eli5Def": "A mathematical chain of small blocks used to efficiently track complex quantum mixtures on a classical computer.",
+    "wikiTitle": "Matrix product state"
+   },
+   {
+    "term": "Bond dimension",
+    "shortDef": "The maximum rank of tensors across virtual bonds in a tensor network, limiting quantum correlation capacity.",
+    "eli5Def": "A setting that controls how much quantum information a simulation is allowed to pass between neighboring sites.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

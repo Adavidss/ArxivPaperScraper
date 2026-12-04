@@ -1,0 +1,82 @@
+{
+ "id": "2612.06288",
+ "version": 1,
+ "title": "Universality of Entanglement Purification",
+ "authors": [
+  {
+   "name": "Allen Zang"
+  },
+  {
+   "name": "Xinan Chen"
+  },
+  {
+   "name": "Eric Chitambar"
+  },
+  {
+   "name": "Martin Suchara"
+  },
+  {
+   "name": "Tian Zhong"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:55:47Z",
+ "updated": "2026-12-03T18:55:47Z",
+ "abstract": "Entanglement purification protocols (EPPs) transform multiple noisy entangled states into fewer less noisy ones. EPPs are thus an essential primitive for resource state preparation in fault-tolerant quantum information processing. Although commonly assumed, identical copies of noisy input state is almost never justified in reality. The potential heterogeneity among the multiple input states poses a natural and important question: can EPPs guarantee that the successful output state always has no lower fidelity than all input states, i.e. can EPPs be universal? Despite the importance, only partial no-go results were known for EPPs of 2-qubit Bell states. Here, we completely examine all pure entangled target states defined on an arbitrary number of qudits of arbitrary local dimension, under arbitrary noise but with fidelity above an arbitrarily high threshold. We rule out nontrivial separable (SEP) universal EPPs under multiple natural operational settings characterized by different levels of available information and catalysis. Exceptions exist only when the target state has a rank-deficient one-party reduced state and the best input is known, or when a mixed catalyst only needs marginal preservation on success. We further generalize to $n$-to-$k$ EPPs and the effective successful output fidelity is given by the $k$-th root of the joint fidelity of the $k$ outputs, and $k>1$ eliminates the nontrivial exceptions for one-output EPPs. In contrast, for arbitrary pure target state and $n\\ge 2,k\\ge 1$, there always exist completely positive partial transpose-preserving (PPT) universal EPPs, as long as the input states have sufficiently high fidelity.",
+ "comment": "37 pages, no figure",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06288",
+  "pdf": "https://arxiv.org/pdf/2612.06288",
+  "html": "https://arxiv.org/html/2612.06288"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-04T15:14:53.750Z",
+  "hook": "Universal entanglement purification is impossible with separable operations, even with arbitrary qudits.",
+  "tldr": [
+   "Investigated whether entanglement purification protocols can reliably output states cleaner than all non-identical inputs.",
+   "Analyzed general multi-qudit pure target states under separable (SEP) and PPT-preserving operations with various catalysts.",
+   "Proved universal SEP purification is broadly impossible, while PPT-preserving protocols consistently exist for high-fidelity inputs."
+  ],
+  "whyItMatters": "Real-world quantum networks produce non-identical, noisy entangled pairs, making universal clean-up crucial. Knowing the strict limits of local operations guides how future quantum repeaters and fault-tolerant hardware must be engineered.",
+  "eli5": "Think of noisy entangled particles like mismatched, blurry photocopies of a secret key. The researchers proved that simple, separated cleanup tools cannot reliably make a sharper copy than the best one you put in, unless you use more advanced quantum operations.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "entanglement purification",
+    "shortDef": "Protocols that distill fewer, higher-quality entangled states from a larger collection of noisy entangled states.",
+    "eli5Def": "Combining multiple noisy quantum connections to forge a single, much cleaner quantum link.",
+    "wikiTitle": "Entanglement purification"
+   },
+   {
+    "term": "qudit",
+    "shortDef": "A d-level quantum system generalizing the two-level qubit.",
+    "eli5Def": "A quantum unit of information that can hold d possible states instead of just 0 and 1.",
+    "wikiTitle": "Qudit"
+   },
+   {
+    "term": "fidelity",
+    "shortDef": "A metric quantifying the closeness or overlap between two quantum states, ranging from 0 to 1.",
+    "eli5Def": "A score measuring how perfectly a real quantum state matches the ideal state you wanted.",
+    "wikiTitle": "Fidelity of quantum states"
+   },
+   {
+    "term": "positive partial transpose (PPT)",
+    "shortDef": "A property of quantum density matrices whose partial transpose has non-negative eigenvalues.",
+    "eli5Def": "A mathematical test on a quantum state used to check if it contains useful entanglement.",
+    "wikiTitle": "Peres–Horodecki criterion"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 65
+ }
+}

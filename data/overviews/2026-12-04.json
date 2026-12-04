@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T15:14:53.750Z",
+ "model": "gemini-flash-latest",
+ "headline": "Quantum Dynamics, Tensor Solvers, and Noise Limits",
+ "summary": "Today's papers explore the boundaries of quantum simulation, characterization, and theory. Highlights include superconducting processors steering many-body polaron dynamics via mid-circuit readout, alongside tensor networks excelling at QFT multi-loop scattering and low-entanglement reservoir computing.",
+ "themes": [
+  {
+   "title": "Quantum Simulation & Monitored Dynamics",
+   "body": "Studies leveraging hardware and measurement protocols to observe and steer complex quantum systems, from the polaron Zeno effect to detecting criticality via classical compressibility of measurement outputs.",
+   "paperIds": [
+    "2612.06317",
+    "2612.06300"
+   ]
+  },
+  {
+   "title": "Tensor Network Computations",
+   "body": "Tensor networks demonstrate broad numerical utility, matching 4-loop QFT calculations at strong coupling and scaling low-entanglement reservoir computing to 64 qubits.",
+   "paperIds": [
+    "2612.06309",
+    "2612.06299"
+   ]
+  },
+  {
+   "title": "Characterization & Entanglement Limits",
+   "body": "Fundamental and applied bounds in quantum architectures, detailing multi-circuit differentiable learning of hardware noise and establishing no-go bounds for universal entanglement purification.",
+   "paperIds": [
+    "2612.06305",
+    "2612.06288"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "body": "Both 2612.06317 and 2612.06300 explore the interplay between mid-circuit/randomized quantum measurements and underlying many-body entanglement structures.",
+   "paperIds": [
+    "2612.06317",
+    "2612.06300"
+   ]
+  }
+ ],
+ "paperIds": [
+  "2612.06317",
+  "2612.06309",
+  "2612.06305",
+  "2612.06300",
+  "2612.06299",
+  "2612.06288"
+ ]
+}

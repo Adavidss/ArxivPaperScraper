@@ -1,0 +1,77 @@
+{
+ "id": "2612.06286",
+ "version": 1,
+ "title": "Local ground-state stability under distant perturbations and weak errors in long-range quantum systems",
+ "authors": [
+  {
+   "name": "Ángela Capel"
+  },
+  {
+   "name": "Tim Möbus"
+  },
+  {
+   "name": "Kai Schmidt-Brauns"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:55:08Z",
+ "updated": "2026-12-03T18:55:08Z",
+ "abstract": "We study how local ground-state measurements respond to distant perturbations and weak errors acting throughout a quantum spin system. For frustration-free Hamiltonians with sufficiently fast power-law decay, we prove polynomial stability under quantitative invertibility, local energy control and boundary control. For positive interactions sharing a product ground state with a uniform on-site excitation gap, we obtain bounds independent of the strength and support size of strictly supported distant perturbations. These bounds hold for decay exponent $α>2D$ in dimension $D$, at arbitrary fixed background coupling, and extend to finite-depth local unitary circuit images. If the total pair coupling per site is uniformly smaller than the on-site gap in the product representation, we obtain improved distance and error exponents, including linear dependence on the weak-error strength. Matching examples show that these exponents are optimal within this class. All bounds are uniform in volume and also apply to states whose energy is close to the perturbed ground-state energy. Neither a perturbed spectral gap nor a gapped interpolation is required. Applications include polarized long-range ferromagnets and entangled cluster ground states.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06286",
+  "pdf": "https://arxiv.org/pdf/2612.06286",
+  "html": "https://arxiv.org/html/2612.06286"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-05T15:52:48.746Z",
+  "hook": "Long-range quantum spin systems stay locally stable under far-away perturbations and weak errors when decay α > 2D.",
+  "tldr": [
+   "Analyzed how local ground-state measurements respond to distant disruptions and weak distributed errors in long-range spin systems.",
+   "Proved polynomial stability bounds for frustration-free systems using quantitative invertibility and local energy controls.",
+   "Found optimal stability bounds independent of perturbation strength when decay exponent α exceeds twice the system dimension."
+  ],
+  "whyItMatters": "Understanding whether local quantum states remain stable against far-off noise is vital for building reliable quantum memories and processors with long-range interactions.",
+  "eli5": "Imagine a huge spiderweb where tugging on one corner might shake threads elsewhere. The authors proved mathematically that if vibrations die down fast enough, a pluck far away won't disrupt your corner of the web.",
+  "keyNumbers": [
+   {
+    "value": "α > 2D",
+    "label": "Decay exponent threshold",
+    "context": "Power-law decay condition relative to spatial dimension D guaranteeing perturbation-independent stability bounds."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Frustration-free Hamiltonian",
+    "shortDef": "A quantum system where the ground state minimizes every individual local interaction term simultaneously.",
+    "eli5Def": "A puzzle where every single piece fits happily in its spot without having to compromise on any piece.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Local unitary circuit",
+    "shortDef": "A quantum circuit built from gates that act only on small, neighboring clusters of qubits.",
+    "eli5Def": "A sequence of simple actions that only affect neighboring bits at each step.",
+    "wikiTitle": "Quantum circuit"
+   },
+   {
+    "term": "Spectral gap",
+    "shortDef": "The energy difference between the lowest-energy ground state and the first excited state.",
+    "eli5Def": "The energy step you have to jump up to go from resting quietly to being excited.",
+    "wikiTitle": "Spectral gap"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 70
+ }
+}

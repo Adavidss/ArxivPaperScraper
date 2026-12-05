@@ -1,0 +1,73 @@
+{
+ "id": "2612.06245",
+ "version": 1,
+ "title": "Interpretability in Quantum Machine Learning",
+ "authors": [
+  {
+   "name": "Michael Montgomery"
+  },
+  {
+   "name": "Sonika Johri"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:40:26Z",
+ "updated": "2026-12-03T18:40:26Z",
+ "abstract": "Despite the success of machine learning methods in building powerful predictive models, their interpretability can be significantly limited. In this work, we construct circuits for Fourier sampling of approximate quantum classifiers that work on data where both the input and the output are encoded as binary strings. Under a gauge invariance assumption on the distribution of trained unitaries, we show that the bias and variance of Fourier sampling probabilities across independent training runs are governed by the Hilbert space dimension of the feature register and the indecisiveness of the classifier. We then devise and efficient numerical test to check for consistency with the gauge invariance assumption and apply it to several models trained with the Red Cedar quantum machine learning framework on gene expression data using up to 14 qubits. The models satisfy interpretability alongside prediction, thereby expanding the potential uses of quantum computers in data-driven discovery.",
+ "comment": "12 pages, 2 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06245",
+  "pdf": "https://arxiv.org/pdf/2612.06245",
+  "html": "https://arxiv.org/html/2612.06245"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-05T15:52:48.746Z",
+  "hook": "Quantum classifiers up to 14 qubits achieved interpretability alongside accuracy via Fourier sampling circuits.",
+  "tldr": [
+   "Constructed quantum circuits for Fourier sampling binary-input and binary-output approximate quantum classifiers.",
+   "Demonstrated how classifier indecisiveness and Hilbert space dimension dictate the bias and variance across training runs.",
+   "Formulated a gauge invariance test and confirmed interpretability on gene expression datasets using up to 14 qubits."
+  ],
+  "whyItMatters": "Quantum machine learning models are often black boxes; providing mathematical guarantees on their decision-making makes them trustworthy for real-world scientific discovery like genomics.",
+  "eli5": "Complex AI models usually can't explain why they make a prediction. This technique analyzes a quantum AI's inner math like breaking music into musical chords, revealing exactly which input features guided its decision.",
+  "keyNumbers": [
+   {
+    "value": "up to 14",
+    "label": "Qubits utilized",
+    "context": "Quantum models trained on gene expression datasets within the Red Cedar framework."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Fourier sampling",
+    "shortDef": "A quantum technique that samples from the Fourier transform of a Boolean or group function.",
+    "eli5Def": "A quantum shortcut that listens to a complex computational pattern and picks out its loudest basic frequencies.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Hilbert space",
+    "shortDef": "A complete vector space equipped with an inner product that serves as the mathematical space for quantum states.",
+    "eli5Def": "The infinite-dimensional mathematical playground where quantum states live.",
+    "wikiTitle": "Hilbert space"
+   },
+   {
+    "term": "Gauge invariance",
+    "shortDef": "A property of a physical system whose fundamental dynamics remain unchanged under local symmetry transformations.",
+    "eli5Def": "A property where a system's true meaning does not change even if you adjust the underlying coordinate labels.",
+    "wikiTitle": "Gauge theory"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

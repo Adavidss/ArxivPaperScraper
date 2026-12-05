@@ -1,0 +1,66 @@
+{
+ "id": "2612.06224",
+ "version": 1,
+ "title": "General theory and precision limits of quasi-Hermitian quantum sensors",
+ "authors": [
+  {
+   "name": "Aritra Ghosh"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.mes-hall",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:30:06Z",
+ "updated": "2026-12-03T18:30:06Z",
+ "abstract": "Quasi-Hermitian Hamiltonians, which are self-adjoint with respect to a positive-definite metric, have been proposed for quantum sensing. In this work, we show that two laboratory realizations compatible with a given quasi-Hermitian Hamiltonian and metric operator can differ in estimation precision because their physical Hamiltonians may respond differently to changes in the unknown parameter being estimated. We demonstrate that the independent knowledge of how a suitable set of fixed laboratory observables is represented by operators in the quasi-Hermitian representation can resolve this ambiguity, instantiating the formalism with nonreciprocal two-level sensors. We then show that the sensitivity of the energy spectrum to the parameter to be estimated sets a lower bound on the optimized quantum Fisher information over laboratory realizations, in agreement with Hermitian Hamiltonian metrology, but no finite upper bound generally exists without further constraints on the laboratory realization. Comparing with Hermitian sensors at equal interrogation time, we find that a Hermitian reference sensor can attain at least the same precision when the local physical signal couples equally strongly in both the sensors.",
+ "comment": "Comments are welcome",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06224",
+  "pdf": "https://arxiv.org/pdf/2612.06224",
+  "html": "https://arxiv.org/html/2612.06224"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-05T15:52:48.746Z",
+  "hook": "Quasi-Hermitian quantum sensors offer no fundamental precision edge over conventional Hermitian ones.",
+  "tldr": [
+   "Analyzed the theoretical precision limits and laboratory ambiguities of quasi-Hermitian quantum sensors.",
+   "Modeled parameter-dependent physical Hamiltonians and mapped them to quasi-Hermitian representations using two-level systems.",
+   "Found that standard Hermitian reference sensors can always match or beat quasi-Hermitian sensors under equal signal coupling."
+  ],
+  "whyItMatters": "Exotic non-Hermitian systems are widely hyped for ultra-precise sensing, but this work sets clear physical boundaries showing they do not provide a magical quantum advantage over standard setups.",
+  "eli5": "Imagine designing a scale that uses unusual, tricky physics to measure tiny weights. This study proves that when set up fairly, a regular standard scale can measure just as accurately as the exotic one.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Quasi-Hermitian Hamiltonian",
+    "shortDef": "An operator that is self-adjoint only when measured under a non-standard positive-definite inner product metric.",
+    "eli5Def": "A mathematical rule for how a quantum system evolves that looks unusual unless you redefine how you measure distances.",
+    "wikiTitle": "Pseudo-Hermitian quantum mechanics"
+   },
+   {
+    "term": "Quantum Fisher Information",
+    "shortDef": "A metric quantifying the maximum amount of information a quantum state carries about an unknown parameter.",
+    "eli5Def": "A score telling you the absolute best measurement sensitivity you could ever squeeze out of a quantum sensor.",
+    "wikiTitle": "Quantum Fisher information"
+   },
+   {
+    "term": "Quantum Metrology",
+    "shortDef": "The study of making ultra-precise physical measurements using quantum mechanics.",
+    "eli5Def": "Using tiny quantum effects like superposition to build super-sensitive rulers and clocks.",
+    "wikiTitle": "Quantum metrology"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

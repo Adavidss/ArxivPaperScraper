@@ -1,0 +1,77 @@
+{
+ "id": "2612.06277",
+ "version": 1,
+ "title": "Extracting interfacial defect densities in Si/SiGe spin-qubit structures using bias cooling",
+ "authors": [
+  {
+   "name": "Habitamu Y. Walelign"
+  },
+  {
+   "name": "Lokendra S. Dhami"
+  },
+  {
+   "name": "John M. Nichol"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.mes-hall"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:52:29Z",
+ "updated": "2026-12-03T18:52:29Z",
+ "abstract": "In Si/SiGe spin-qubit heterostructures, interface traps can shift operating voltages, generate hysteresis, and may contribute to charge noise. However, established trap-spectroscopy techniques are difficult to apply directly to undoped accumulation-mode heterostructures at cryogenic temperatures. Here, we introduce an in situ method for determining the energy-dependent interface-trap density in Si/SiGe spin-qubit structures based on measuring shifts in the quantum-well turn-on voltage after cooling under different gate biases. We validate our protocol both in simulation and by measuring the difference in interface defect density of a Si/SiGe field-effect transistor before and after annealing.",
+ "comment": "5 pages, 4 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06277",
+  "pdf": "https://arxiv.org/pdf/2612.06277",
+  "html": "https://arxiv.org/html/2612.06277"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-05T15:52:48.746Z",
+  "hook": "Cooling silicon spin-qubit chips under varying gate voltages reveals hidden interface defect densities in situ.",
+  "tldr": [
+   "Developed a protocol to measure energy-dependent interface-trap densities directly inside Si/SiGe spin-qubit structures.",
+   "Tracked turn-on voltage shifts in quantum wells after bias-cooling accumulation-mode field-effect transistors to cryogenic temperatures.",
+   "Validated the method via numerical simulations and experimental comparisons of defect levels before and after annealing."
+  ],
+  "whyItMatters": "Defects at semiconductor interfaces cause noise and voltage drift that ruin spin qubits; diagnosing them in situ helps engineers fabricate cleaner, more reliable quantum processors.",
+  "eli5": "Tiny chemical flaws hidden inside computer chips trap electric charges and disrupt qubits. The researchers discovered they can count these flaws simply by cooling the chip while applying different battery voltages and seeing when current starts flowing.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Spin qubit",
+    "shortDef": "A quantum bit whose computational states are represented by the spin state of an electron or hole.",
+    "eli5Def": "A tiny quantum computer bit stored in the magnetic spin direction of an electron.",
+    "wikiTitle": "Spin qubit"
+   },
+   {
+    "term": "Heterostructure",
+    "shortDef": "A solid-state device composed of layered, dissimilar semiconductor materials.",
+    "eli5Def": "A microchip sandwich made of different semiconductor materials layered together.",
+    "wikiTitle": "Heterojunction"
+   },
+   {
+    "term": "Interface traps",
+    "shortDef": "Electronic defects located at the boundary between two materials that can trap charge carriers.",
+    "eli5Def": "Rough patches or defects at a material boundary that accidentally capture electrons.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Annealing",
+    "shortDef": "A heat treatment process that alters material microstructure to reduce defects and internal strain.",
+    "eli5Def": "Baking a material at high heat and cooling it slowly to repair internal flaws.",
+    "wikiTitle": "Annealing (materials science)"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 55
+ }
+}

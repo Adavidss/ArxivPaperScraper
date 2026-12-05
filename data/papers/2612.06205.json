@@ -1,0 +1,126 @@
+{
+ "id": "2612.06205",
+ "version": 1,
+ "title": "Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons",
+ "authors": [
+  {
+   "name": "Sridhar Prabhu"
+  },
+  {
+   "name": "Saeed A. Khan"
+  },
+  {
+   "name": "Mandar M. Sohoni"
+  },
+  {
+   "name": "Ishaan Kannan"
+  },
+  {
+   "name": "Xingrui Song"
+  },
+  {
+   "name": "Mathieu Ouellet"
+  },
+  {
+   "name": "Ryotatsu Yanagimoto"
+  },
+  {
+   "name": "Saswata Roy"
+  },
+  {
+   "name": "Alen Senanian"
+  },
+  {
+   "name": "Jordan Cotler"
+  },
+  {
+   "name": "Valla Fatemi"
+  },
+  {
+   "name": "Peter L. McMahon"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:18:23Z",
+ "updated": "2026-12-03T18:18:23Z",
+ "abstract": "At thermal equilibrium, a bosonic mode coupled to a bath is in a mixed thermal state whose average photon number $n_{\\rm th}$ is determined by the bath temperature. Even at cryogenic temperatures, $n_{\\rm th}$ can be large for low-frequency modes, posing a fundamental challenge for many quantum sensing protocols that assume the sensor is initialized in a pure state and is not coupled to a thermal bath during sensing. In this work, we consider a family of quantum sensing protocols that address this challenge by using a single ancilla qubit initialized in its ground state. We report experimental demonstrations of these protocols, in which we sensed coherent displacements of a thermal bosonic mode in a superconducting microwave cavity coupled to a bath, with a transmon serving as the ancilla qubit. Our protocols are robust to the initial thermal state of the bosonic sensing mode and remained effective in experiment for $n_{\\rm th}$ up to approximately $1400$, corresponding to a noise temperature larger than $300$ K, while the bosonic mode was continuously coupled to a bath. We demonstrated three distinct displacement-sensing tasks; for each, our protocol achieves a substantial advantage over a conventional baseline protocol. First, for single-quadrature estimation, we achieved a sensitivity equivalent to that of ideal homodyne measurement that has access to $130$ times more sensing rounds. Second, for intensity estimation, we achieved a sensitivity equivalent to that of ideal heterodyne measurement that has access to $200$ times more sensing rounds. Finally, for single-shot intensity threshold detection, we achieved an accuracy equivalent to that of ideal heterodyne measurement but at a signal strength $5$ times weaker. Our work provides a path for quantum displacement sensing to be performed in settings where isolating the sensor from thermal baths is impractical or even infeasible.",
+ "comment": "13 pages, 4 figures (main text); 43 pages, 12 figures (Supplementary Material)",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06205",
+  "pdf": "https://arxiv.org/pdf/2612.06205",
+  "html": "https://arxiv.org/html/2612.06205"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.06205v1/fig1.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-05T15:52:48.746Z",
+  "hook": "Quantum sensor detects tiny displacements in a cavity flooded with over 1,000 thermal photons.",
+  "tldr": [
+   "Demonstrated quantum displacement sensing in a hot, noisy bosonic cavity continuously coupled to a thermal bath.",
+   "Coupled a cold ground-state transmon qubit to a superconducting cavity containing up to ~1400 thermal photons.",
+   "Beat conventional homodyne/heterodyne baselines by over 100x in measurement rounds and detected signals 5x weaker."
+  ],
+  "whyItMatters": "Most quantum sensors break down unless chilled to near absolute zero in total isolation. This enables quantum-level sensing even when bathed in high thermal noise equivalent to room temperature.",
+  "eli5": "Listening for a tiny whisper inside a roaring sports stadium normally requires quieting the entire crowd first. Here, researchers used a single calm helper qubit to pick out the whisper even while the room stayed blazingly loud.",
+  "keyNumbers": [
+   {
+    "value": "~1400",
+    "label": "Thermal photon count",
+    "context": "Average thermal photon number where sensing remained effective"
+   },
+   {
+    "value": ">300 K",
+    "label": "Noise temperature",
+    "context": "Equivalent thermal bath noise temperature tolerated during sensing"
+   },
+   {
+    "value": "130x",
+    "label": "Rounds advantage (single-quadrature)",
+    "context": "Sensitivity matched ideal homodyne with 130 times fewer rounds"
+   },
+   {
+    "value": "5x",
+    "label": "Signal strength reduction",
+    "context": "Matched ideal heterodyne accuracy at 5 times weaker signal strength"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Bosonic mode",
+    "shortDef": "A quantum harmonic oscillator state that can contain multiple identical bosons, such as photons.",
+    "eli5Def": "A specific frequency channel where light particles can gather and oscillate together.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Transmon",
+    "shortDef": "A type of superconducting charge qubit designed to have reduced sensitivity to charge noise.",
+    "eli5Def": "A microscopic artificial atom made of superconducting circuits used as a quantum bit.",
+    "wikiTitle": "Transmon"
+   },
+   {
+    "term": "Homodyne measurement",
+    "shortDef": "A detection method that measures one specific field quadrature by mixing the signal with a strong reference laser.",
+    "eli5Def": "A technique to measure a wave's specific shape by comparing it against a known reference wave.",
+    "wikiTitle": "Homodyne detection"
+   },
+   {
+    "term": "Ancilla qubit",
+    "shortDef": "An extra, auxiliary qubit utilized to assist in quantum logic, error detection, or measurement.",
+    "eli5Def": "A helper quantum bit used behind the scenes to run tests or capture data without disturbing the main system directly.",
+    "wikiTitle": "Ancilla bit"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 60
+ }
+}

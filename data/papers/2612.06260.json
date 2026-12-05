@@ -1,0 +1,96 @@
+{
+ "id": "2612.06260",
+ "version": 1,
+ "title": "Sampling from Pauli Representations of Quantum States",
+ "authors": [
+  {
+   "name": "Michele Minervini"
+  },
+  {
+   "name": "Josh Goldman"
+  },
+  {
+   "name": "Mark M. Wilde"
+  },
+  {
+   "name": "Zoë Holmes"
+  },
+  {
+   "name": "Manuel S. Rudolph"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "physics.comp-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:47:42Z",
+ "updated": "2026-12-03T18:47:42Z",
+ "abstract": "Sampling the results of quantum-mechanical experiments comes naturally to quantum computers and is believed to be hard for classical computers, making it a popular route toward quantum advantage. This raises the question of when a simplified classical representation of the quantum state can still produce accurate samples. Here we present an autoregressive algorithm that samples from the Pauli expectation values of a quantum state, with locally normalized probabilities that remain valid for approximate states. In particular, we prove that accurate representations of reduced states yield globally accurate samples, without needing a globally accurate state, whenever the conditional mutual information (CMI) between measurement outcomes decays quickly. Using Patchwork Pauli Propagation to evolve such reduced states, we simulate and sample quantum states from three prominent works. First, we sample from warm-started QAOA circuits of depth 6 on random 3-regular graphs with up to 100000 qubits. Second, on near-symmetric Max-SAT problems proposed for an exponential speedup with one-layer QAOA, we find the planted solution in a time linear in the number of gates and with asymptotically a constant factor more samples than the noiseless QAOA. Finally, we simulate a recent sample-based Krylov quantum diagonalization experiment, generating millions of samples per second and reaching the exact ground-state energy with fewer samples than the quantum device.",
+ "comment": "13 + 19 pages, 4 + 6 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06260",
+  "pdf": "https://arxiv.org/pdf/2612.06260",
+  "html": "https://arxiv.org/html/2612.06260"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.06260v1/mnist_contexts.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-05T15:52:48.746Z",
+  "hook": "A classical autoregressive algorithm simulated 100,000-qubit QAOA circuits by sampling Pauli expectation values.",
+  "tldr": [
+   "Created an autoregressive classical algorithm that samples from local Pauli representations of quantum states.",
+   "Proved that accurate reduced local states suffice for global sampling when conditional mutual information decays quickly.",
+   "Matched or surpassed quantum benchmarks on up to 100,000 qubits and generated millions of samples per second for Krylov diagonalization."
+  ],
+  "whyItMatters": "Sampling outputs from multi-qubit circuits is a primary test for quantum supremacy; this work proves classical computers can efficiently tackle large instances previously thought intractable.",
+  "eli5": "Quantum computers are supposed to be unbeatable at producing specific random quantum patterns. This algorithm cheats the difficulty by assembling the big picture step-by-step from small, overlapping snapshots, outperforming actual quantum hardware.",
+  "keyNumbers": [
+   {
+    "value": "100,000",
+    "label": "Qubits simulated",
+    "context": "System size of warm-started depth-6 QAOA circuits on random 3-regular graphs successfully sampled."
+   },
+   {
+    "value": "6",
+    "label": "Circuit depth",
+    "context": "Depth of the warm-started QAOA circuits sampled on 100,000-qubit graphs."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Autoregressive model",
+    "shortDef": "A model that predicts subsequent values sequentially using its own past outputs as inputs.",
+    "eli5Def": "A way of generating things one piece at a time, where each new piece depends on what came right before it.",
+    "wikiTitle": "Autoregressive model"
+   },
+   {
+    "term": "QAOA",
+    "shortDef": "Quantum Approximate Optimization Algorithm, a variational algorithm designed to solve combinatorial optimization problems.",
+    "eli5Def": "A hybrid quantum recipe aimed at finding the best solutions to hard logistical puzzles.",
+    "wikiTitle": "Quantum optimization algorithms"
+   },
+   {
+    "term": "Conditional mutual information",
+    "shortDef": "The expected value of mutual information of two random variables given the value of a third.",
+    "eli5Def": "A measure of how much learning one secret tells you about another, after you already know a third clue.",
+    "wikiTitle": "Conditional mutual information"
+   },
+   {
+    "term": "Krylov subspace",
+    "shortDef": "A linear subspace spanned by powers of an operator applied to an initial vector, used for finding eigenvalues.",
+    "eli5Def": "A mathematical technique to zoom in on the lowest energy state of a giant quantum system.",
+    "wikiTitle": "Krylov subspace"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 75
+ }
+}

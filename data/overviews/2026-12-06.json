@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T15:54:38.547Z",
+ "model": "gemini-flash-latest",
+ "headline": "Quantum Bounds, Crypto Limits, and Short Proofs",
+ "summary": "Today's papers deliver decisive theoretical milestones across quantum computing and information theory. Researchers demonstrate clear quantum separation over modular classical circuits, rule out public-key encryption from quantum random oracles via improved simulation bounds, and drastically simplify the proof of Frenkel's relative entropy formula.",
+ "themes": [
+  {
+   "title": "Quantum Circuit & Query Complexity",
+   "body": "Studies establishing hard structural limits and capabilities in quantum computation, demonstrating constant-depth quantum supremacy over AC⁰[p] circuits and proving public-key encryption cannot stem solely from quantum random oracles.",
+   "paperIds": [
+    "2612.06204",
+    "2612.06198"
+   ]
+  },
+  {
+   "title": "Quantum Information Foundations",
+   "body": "Foundational mathematical advances in quantum information, offering a streamlined half-page proof for Frenkel's integral formula for relative entropy alongside generalizations to operator layer-cake theorems.",
+   "paperIds": [
+    "2612.06196"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "body": "Both 2612.06204 and 2612.06198 sharpen structural separations between quantum and classical regimes, leveraging polynomial and algebraic techniques to prove rigorous upper and lower bounds.",
+   "paperIds": [
+    "2612.06204",
+    "2612.06198"
+   ]
+  }
+ ],
+ "paperIds": [
+  "2612.06204",
+  "2612.06198",
+  "2612.06196"
+ ]
+}

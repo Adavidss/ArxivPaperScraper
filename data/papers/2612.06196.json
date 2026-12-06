@@ -1,0 +1,69 @@
+{
+ "id": "2612.06196",
+ "version": 1,
+ "title": "A half-page proof of Frenkel's integral formula",
+ "authors": [
+  {
+   "name": "Goni Yoeli"
+  },
+  {
+   "name": "Gilad Gour"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.IT",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:15:26Z",
+ "updated": "2026-12-03T18:15:26Z",
+ "abstract": "We give an elementary, half-page proof of Frenkel's integral formula, which connects quantum relative entropy to the task of distinguishing two quantum states. The proof combines Frenkel's common-shift calculation, eigenvalue counting via Sylvester's law of inertia, and an interchange of integrals. The same approach gives a direct proof of the operator layer-cake theorem and a common-shift representation of the Hirche-Tomamichel $f$-divergences.",
+ "comment": "4+1 pages",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06196",
+  "pdf": "https://arxiv.org/pdf/2612.06196",
+  "html": "https://arxiv.org/html/2612.06196"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-06T15:54:38.547Z",
+  "hook": "Frenkel's foundational quantum relative entropy formula now fits onto half a page.",
+  "tldr": [
+   "Provided an elementary, half-page proof of Frenkel's integral formula relating quantum relative entropy to state testing.",
+   "Combined Frenkel's common-shift trick, Sylvester's law of inertia for eigenvalue counting, and integral swapping.",
+   "Extended the technique to directly prove the operator layer-cake theorem and representations of Hirche-Tomamichel divergences."
+  ],
+  "whyItMatters": "Compressing complex proofs down to fundamental linear algebra makes essential tools in quantum information theory easier to teach, adapt, and build upon.",
+  "eli5": "Scientists have a key formula for measuring how different two quantum states are. The original derivation was tough and technical, but this paper finds a clever algebraic shortcut that fits on an index card.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Quantum relative entropy",
+    "shortDef": "A non-symmetric measure of distinguishability between two quantum states.",
+    "eli5Def": "A score measuring how easy it is to tell two quantum particles or signals apart.",
+    "wikiTitle": "Quantum relative entropy"
+   },
+   {
+    "term": "Sylvester's law of inertia",
+    "shortDef": "Theorem stating that congruent real symmetric matrices share the same count of positive, negative, and zero eigenvalues.",
+    "eli5Def": "A matrix rule showing that stretching or twisting a space does not change how many dimensions curve up versus down.",
+    "wikiTitle": "Sylvester's law of inertia"
+   },
+   {
+    "term": "f-divergence",
+    "shortDef": "A generalized family of divergence measures quantifying the difference between probability distributions or states.",
+    "eli5Def": "A broad family of mathematical rulers used to measure how different two sets of probabilities are.",
+    "wikiTitle": "F-divergence"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 45
+ }
+}

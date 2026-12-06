@@ -1,0 +1,82 @@
+{
+ "id": "2612.06198",
+ "version": 1,
+ "title": "Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem",
+ "authors": [
+  {
+   "name": "Alper Cakan"
+  },
+  {
+   "name": "Dakshita Khurana"
+  },
+  {
+   "name": "Kabir Tomer"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.CR"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:16:50Z",
+ "updated": "2026-12-03T18:16:50Z",
+ "abstract": "We prove that public-key encryption (PKE) with classical keys cannot exist in the quantum-accessible random oracle model (QROM), even with imperfect correctness, even if all algorithms make quantum queries and ciphertexts are quantum. Prior barriers to PKE in the QROM either only applied to restricted settings where certain honest parties make classical queries, or only applied to schemes with perfect correctness, leaving open the possibility of realizing PKE with (even negligible) correctness errors in the QROM. We rule out this possibility. To prove this impossibility, we establish a stronger version of the Aaronson-Ambainis (AA) simulation conjecture. The AA conjecture, recently proved by Turturean (2026), implies that the acceptance probability of a $q$-query quantum algorithm can be estimated to within additive error $\\varepsilon$ on all but a $δ$ fraction of inputs, by a simulator that classically queries $\\mathsf{poly}(q,1/\\varepsilon,1/δ)$ bits of the input. We improve the simulator's query bound to $\\mathsf{poly}(q,1/\\varepsilon,\\log(1/δ))$ while preserving the same approximation guarantee. We obtain this improvement by proving the strong query-weight conjecture of Blanc, Docter, Strassle, and Tan (FOCS 2026), who showed that their conjecture implies this bound.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06198",
+  "pdf": "https://arxiv.org/pdf/2612.06198",
+  "html": "https://arxiv.org/html/2612.06198"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-06T15:54:38.547Z",
+  "hook": "Public-key encryption with classical keys is impossible in the quantum random oracle model, even with errors.",
+  "tldr": [
+   "Proved public-key encryption cannot be built purely from quantum-accessible random oracles, even allowing decryption errors.",
+   "Proved the strong query-weight conjecture, dramatically cutting simulator query bounds to logarithmic dependence on failure rate.",
+   "Established an exponential improvement in the Aaronson-Ambainis simulation conjecture from poly(1/δ) to poly(log(1/δ))."
+  ],
+  "whyItMatters": "This rules out building secure public-key cryptography from generic hash functions alone, showing structured mathematical hardness is fundamentally necessary even in a quantum world.",
+  "eli5": "If you only have a black-box scrambled phonebook (a random oracle), a quantum computer can spy on it well enough classically to decode secret messages, proving you need deeper math puzzles to hide keys.",
+  "keyNumbers": [
+   {
+    "value": "poly(q, 1/ε, log(1/δ))",
+    "label": "Simulator classical query complexity",
+    "context": "The improved query bound achieved by the authors for simulating a q-query quantum algorithm."
+   },
+   {
+    "value": "poly(q, 1/ε, 1/δ)",
+    "label": "Prior simulator query complexity",
+    "context": "The previous Aaronson-Ambainis simulation query bound proved by Turturean."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "PKE",
+    "shortDef": "Public-Key Encryption, a system using paired public and private keys.",
+    "eli5Def": "A lock system where anyone can lock a message with a public padlock, but only the key holder can unlock it.",
+    "wikiTitle": "Public-key cryptography"
+   },
+   {
+    "term": "QROM",
+    "shortDef": "Quantum-accessible Random Oracle Model, where algorithms query a truly random function in superposition.",
+    "eli5Def": "A theoretical security playground where a completely random black-box function can be queried using quantum superpositions.",
+    "wikiTitle": "Random oracle"
+   },
+   {
+    "term": "Aaronson-Ambainis conjecture",
+    "shortDef": "Conjecture stating quantum query algorithms can be approximated by classical decision trees on most inputs.",
+    "eli5Def": "The idea that what a quantum computer learns from a database can usually be learned almost as well by classical guessing.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 70
+ }
+}

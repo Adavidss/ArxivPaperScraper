@@ -1,0 +1,74 @@
+{
+ "id": "2612.06204",
+ "version": 1,
+ "title": "Shallow quantum circuits beat prime modular circuits",
+ "authors": [
+  {
+   "name": "Michael de Oliveira"
+  },
+  {
+   "name": "Min-Hsiu Hsieh"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.CC"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-03T18:18:10Z",
+ "updated": "2026-12-03T18:18:10Z",
+ "abstract": "Constant-depth quantum circuits can exhibit remarkable computational power on tasks with many output bits, despite using only a few layers of gates. This makes them both a natural model for near-term quantum hardware and a setting for studying what quantum computation can achieve with limited resources. Yet it remains open how far their advantage over classical circuits extends. Here we give a stronger separation for search problems. For every fixed prime $p$, we introduce a family of two-dimensional board games in which the solver must find a valid walk. These games admit exact $\\mathsf{QNC}^0$ solvers but are provably hard for $\\mathsf{AC}^0[p]$, the class of shallow classical circuits with unbounded-fan-in modular gates. With parallel repetition, we obtain a subexponentially small upper bound on the average success of polynomial-size randomized $\\mathsf{AC}^0[p]$ circuits under independent uniform turn symbols. Our quantum solvers use a chain of gate-teleportation gadgets to produce a winning sequence of moves without playing the game one move at a time. On the classical side, we combine Razborov-Smolensky polynomial approximation with a character-based rank argument to bound the probability that a circuit returns a valid answer. Our approach gives a lower bound directly for the search problem, without reducing it to a decision problem, and may apply to other search problems with suitable algebraic validity conditions.",
+ "comment": "41 pages, 4 figures, and 1 appendix",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.06204",
+  "pdf": "https://arxiv.org/pdf/2612.06204",
+  "html": "https://arxiv.org/html/2612.06204"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-06T15:54:38.547Z",
+  "hook": "Constant-depth quantum circuits can provably beat shallow classical circuits equipped with prime modular gates.",
+  "tldr": [
+   "Constructed 2D board-game search problems solvable by constant-depth quantum circuits but hard for classical AC⁰[p] circuits.",
+   "Built quantum solvers via gate-teleportation chains and analyzed classical hardness using Razborov-Smolensky polynomial approximations.",
+   "Proved polynomial-size classical modular circuits have a subexponentially small success chance under parallel repetition."
+  ],
+  "whyItMatters": "It establishes a strict computational separation between near-term, ultra-fast quantum processors and powerful shallow classical circuits without relying on unproven complexity conjectures.",
+  "eli5": "Imagine a giant board game where you must map out a winning route. A quantum computer can use entanglement tricks to lay out all correct steps in parallel instantly, while an ultra-fast classical chip fails because it can only process clues locally.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "QNC⁰",
+    "shortDef": "Quantum circuits with constant depth and bounded gate fan-in.",
+    "eli5Def": "A quantum circuit that runs in a fixed, tiny number of sequential steps no matter how large the input is.",
+    "wikiTitle": "NC (complexity)"
+   },
+   {
+    "term": "AC⁰[p]",
+    "shortDef": "Constant-depth classical circuits with unbounded fan-in AND, OR, NOT, and Mod-p gates.",
+    "eli5Def": "A lightning-fast classical circuit that can do basic logic and check divisibility by a prime number in fixed time.",
+    "wikiTitle": "AC0"
+   },
+   {
+    "term": "Gate teleportation",
+    "shortDef": "Technique applying quantum logic gates using entanglement and measurements.",
+    "eli5Def": "A method to apply an operation to a quantum bit from a distance using quantum entanglement.",
+    "wikiTitle": "Quantum teleportation"
+   },
+   {
+    "term": "Razborov-Smolensky method",
+    "shortDef": "A technique approximating circuit operations with low-degree polynomials over finite fields.",
+    "eli5Def": "A mathematical tool showing that certain fast circuits can only compute simple mathematical patterns.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

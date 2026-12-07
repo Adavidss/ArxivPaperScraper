@@ -1,0 +1,76 @@
+{
+ "id": "2612.07973",
+ "version": 1,
+ "title": "Integrable Landau--Zener Hamiltonians of Majorana fermions",
+ "authors": [
+  {
+   "name": "Bhavay Tyagi"
+  },
+  {
+   "name": "Nikolai A. Sinitsyn"
+  }
+ ],
+ "categories": [
+  "cond-mat.stat-mech",
+  "math-ph",
+  "nlin.SI",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.stat-mech",
+ "published": "2026-12-04T18:57:26Z",
+ "updated": "2026-12-04T18:57:26Z",
+ "abstract": "We introduce a family of $N$ explicitly time-dependent integrable multistate Landau--Zener (MLZ) Hamiltonians, $H_1,\\ldots,H_N$. Physically, they describe a Majorana fermion interacting with $N$ charged fermions, with linearly time-dependent energy levels and additional Coulomb-like interactions. The model is a many-body system that has only linear time-dependent or constant parameters in all $N$ commuting Hamiltonians.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.07973",
+  "pdf": "https://arxiv.org/pdf/2612.07973",
+  "html": "https://arxiv.org/html/2612.07973"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-07T20:05:20.020Z",
+  "hook": "We introduce a family of N explicitly time-dependent integrable multistate Landau-Zener Hamiltonians.",
+  "tldr": [
+   "Introduced a family of N explicitly time-dependent integrable multistate Landau-Zener Hamiltonians.",
+   "Described physically a Majorana fermion interacting with N charged fermions with linear energy levels and Coulomb-like interactions.",
+   "Formulated a many-body system having only linear time-dependent or constant parameters in all commuting Hamiltonians."
+  ],
+  "whyItMatters": "Exact solvable models in quantum mechanics provide fundamental insights into particle interactions and quantum computing physics without getting bogged down in messy approximations.",
+  "eli5": "Think of this like finding a master key that lets you perfectly predict the choreography of a complicated group of dancers interacting on a stage, rather than having to guess their moves.",
+  "keyNumbers": [
+   {
+    "value": "N",
+    "label": "Number of states",
+    "context": "Represents the number of charged fermions and commuting Hamiltonians in the system."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Majorana fermion",
+    "shortDef": "A fermion that is its own antiparticle.",
+    "eli5Def": "A subatomic particle that acts as its own evil twin.",
+    "wikiTitle": "Majorana fermion"
+   },
+   {
+    "term": "Hamiltonian",
+    "shortDef": "An operator corresponding to the total energy of a system in quantum mechanics.",
+    "eli5Def": "The master rulebook that tells you how the total energy of a quantum system changes over time.",
+    "wikiTitle": "Hamiltonian (quantum mechanics)"
+   },
+   {
+    "term": "Integrable system",
+    "shortDef": "A dynamical system that can be solved analytically.",
+    "eli5Def": "A puzzle that has a clean, exact mathematical solution instead of requiring a computer to approximate it.",
+    "wikiTitle": "Integrable system"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 50
+ }
+}

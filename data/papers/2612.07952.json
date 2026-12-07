@@ -1,0 +1,73 @@
+{
+ "id": "2612.07952",
+ "version": 1,
+ "title": "Efficient pretty good measurements",
+ "authors": [
+  {
+   "name": "Maxwell West"
+  },
+  {
+   "name": "Vladyslav Visnevskyi"
+  },
+  {
+   "name": "Dmitry Grinko"
+  },
+  {
+   "name": "Martin Larocca"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-04T18:47:10Z",
+ "updated": "2026-12-04T18:47:10Z",
+ "abstract": "Optimally discriminating elements of a known set of states is a central problem in quantum information theory. When the target set of states is uniformly distributed over the orbit of a compact group acting on a reference state, the so-called pretty good measurement (PGM) is sample-complexity optimal for this task. Unfortunately, it is not known how to efficiently implement the PGM in general, nor in many cases of interest. Here we develop a new approach to implementing the PGM, showing that it may be simulated via a short sequence of weak measurements, combined with some classical post-processing. As two applications of our framework we give the first efficient implementation of Keyl's measurement for mixed state tomography, and the first efficient implementation of sample-optimal pure fermionic Gaussian state tomography.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.07952",
+  "pdf": "https://arxiv.org/pdf/2612.07952",
+  "html": "https://arxiv.org/html/2612.07952"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-07T20:05:20.020Z",
+  "hook": "We develop a new approach to implementing the PGM via a short sequence of weak measurements.",
+  "tldr": [
+   "Addressed the challenge of efficiently implementing pretty good measurements for quantum state discrimination.",
+   "Simulated the pretty good measurement via a short sequence of weak measurements combined with classical post-processing.",
+   "Provided the first efficient implementations for Keyl's measurement and sample-optimal pure fermionic Gaussian state tomography."
+  ],
+  "whyItMatters": "Efficient quantum measurements are crucial for advancing quantum information processing and tomography, making quantum experiments practical to analyze.",
+  "eli5": "Figuring out what a hidden quantum object looks like usually requires destroying it or doing impossibly hard math. This method uses a series of gentle, quick checks instead of one heavy-handed measurement.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Quantum state tomography",
+    "shortDef": "The process of reconstructing the quantum state through measurements.",
+    "eli5Def": "Taking a 3D scan of an invisible quantum object by poking it from many different angles.",
+    "wikiTitle": "Quantum state tomography"
+   },
+   {
+    "term": "Pretty good measurement",
+    "shortDef": "A suboptimal yet highly effective strategy for quantum state discrimination.",
+    "eli5Def": "A handy shortcut recipe that gives you an almost-perfect guess at what quantum state you are holding.",
+    "wikiTitle": "Pretty good measurement"
+   },
+   {
+    "term": "Fermionic Gaussian state",
+    "shortDef": "A class of quantum states describing non-interacting or pairing fermions.",
+    "eli5Def": "A neat, orderly arrangement of quantum particles that behaves according to standard bell-curve statistics.",
+    "wikiTitle": "Fermionic Gaussian state"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

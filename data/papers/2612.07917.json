@@ -1,0 +1,85 @@
+{
+ "id": "2612.07917",
+ "version": 1,
+ "title": "Quantum probabilities as a race of burning fuses",
+ "authors": [
+  {
+   "name": "Massimiliano Sassoli de Bianchi"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-04T18:19:21Z",
+ "updated": "2026-12-04T18:19:21Z",
+ "abstract": "In quantum mechanics, the outcome of a measurement can in general only be predicted in probability, by means of the Born rule. We present a simple model of how such probabilities can arise. A measurement with N possible outcomes is pictured as a race between N fuses, lit at the same instant, the outcome being the one whose fuse burns out first. For a given measurement, the speeds at which the fuses burn are fixed by the state of the measured entity, and are numerically equal to the Born probabilities, whereas their lengths are state-independent random variables, reflecting the fluctuations of the interaction between the entity and the measuring apparatus. We show that if the lengths are independent and exponentially distributed, the race reproduces the Born rule exactly, and we use the picture to explain what, in a quantum measurement, depends on the state and what does not. For three or more outcomes, the exponential law is the only law of independent and identically distributed lengths with this property, whereas for two outcomes infinitely many other laws are possible, in parallel with what happens in Gleason's theorem. Requiring the probability law of the duration of the race to be independent of the state singles out the exponential law also for two outcomes. We also show that the race reproduces the conditional probabilities associated with the Lüders rule, that the fuses can be recycled after a measurement, generalizing an update rule proposed by Schrödinger, and that the picture extends to infinitely many outcomes and to continuous spectra. The race is equivalent to the outcome-selection mechanism of the extended Bloch representation of quantum mechanics, of which it also describes the infinite-outcome limit.",
+ "comment": "27 pages, 3 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.07917",
+  "pdf": "https://arxiv.org/pdf/2612.07917",
+  "html": "https://arxiv.org/html/2612.07917"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-07T20:05:20.020Z",
+  "hook": "We present a simple model of how quantum probabilities arise using a race between burning fuses.",
+  "tldr": [
+   "Presented a simple model of how quantum measurement probabilities arise using a race between burning fuses.",
+   "Showed that independent and exponentially distributed fuse lengths reproduce the Born rule exactly.",
+   "Demonstrated that the model reproduces conditional probabilities, recycled fuses, and extends to continuous spectra."
+  ],
+  "whyItMatters": "Visualizing abstract quantum probability rules through everyday physical analogies helps demystify why quantum mechanics behaves so strangely.",
+  "eli5": "Imagine a race where multiple fuses of different speeds are lit at the exact same time. Whichever fuse burns out first decides the outcome of a quantum measurement, turning abstract math into a simple footrace.",
+  "keyNumbers": [
+   {
+    "value": "N",
+    "label": "Number of outcomes",
+    "context": "Represents the number of outcomes and fuses competing in the measurement race."
+   },
+   {
+    "value": "3",
+    "label": "Minimum outcomes for uniqueness",
+    "context": "Threshold for outcomes where the exponential law is the only unique distribution law."
+   },
+   {
+    "value": "27",
+    "label": "Pages",
+    "context": "Length of the paper describing the fuse race model."
+   },
+   {
+    "value": "3",
+    "label": "Figures",
+    "context": "Number of explanatory diagrams included in the paper."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Born rule",
+    "shortDef": "The rule in quantum mechanics that predicts the probability of a measurement outcome.",
+    "eli5Def": "The mathematical formula that tells you the odds of getting a specific result when you check a quantum particle.",
+    "wikiTitle": "Born rule"
+   },
+   {
+    "term": "Gleason's theorem",
+    "shortDef": "A mathematical theorem constraining probability measures on subspaces of a Hilbert space.",
+    "eli5Def": "A strict rulebook proving that quantum probabilities have to be calculated in one very specific way.",
+    "wikiTitle": "Gleason's theorem"
+   },
+   {
+    "term": "Lüders rule",
+    "shortDef": "A quantum operation rule describing state updates after a measurement.",
+    "eli5Def": "The rule for how a quantum system instantly updates its reality after someone looks at it.",
+    "wikiTitle": "Quantum operation"
+   }
+  ],
+  "difficulty": 2,
+  "readSeconds": 50
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "id": "2612.07905",
+ "version": 1,
+ "title": "Neural Quantum States for Scalar Lattice Field Theories",
+ "authors": [
+  {
+   "name": "Daniel Knüttel"
+  },
+  {
+   "name": "Christoph Lehner"
+  },
+  {
+   "name": "Simon Pfahler"
+  },
+  {
+   "name": "Tilo Wettig"
+  }
+ ],
+ "categories": [
+  "hep-lat",
+  "cond-mat.dis-nn",
+  "quant-ph"
+ ],
+ "primaryCategory": "hep-lat",
+ "published": "2026-12-04T18:10:17Z",
+ "updated": "2026-12-04T18:10:17Z",
+ "abstract": "Lattice field theory allows for systematically improvable nonperturbative calculations in quantum field theories. However, its standard formulation as a Euclidean path integral suffers from a sign problem for real-time evolution and at nonzero baryon density. A Hamiltonian formulation with neural quantum states offers a way around this limitation, and we explore it here for a real scalar lattice field theory in $1+1$ dimensions with no, weak, and strong self-interaction. We first determine the low-lying spectrum by evolving the subspace spanned by several neural quantum states in imaginary time. The resulting energy levels, with bounds on their systematic errors, agree with exact results and with Euclidean-path-integral computations. We then evolve a superposition of the two lowest energy eigenstates in real time, where the known evolution allows us to test the a posteriori error bound of variational quantum dynamics. The bound holds but overestimates the actual error by approximately an order of magnitude, because the residual vector is largely orthogonal to the accumulated error vector.",
+ "comment": "30 pages, 6 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.07905",
+  "pdf": "https://arxiv.org/pdf/2612.07905",
+  "html": "https://arxiv.org/html/2612.07905"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-07T20:05:20.020Z",
+  "hook": "Neural quantum states successfully bypass the sign problem in lattice field theories, matching exact results in 1+1 dimensions.",
+  "tldr": [
+   "We explored neural quantum states for a real scalar lattice field theory in 1+1 dimensions with varying self-interactions.",
+   "We found low-lying spectra using imaginary-time evolution and tested real-time evolution against error bounds.",
+   "Energy levels agreed with exact results, and error bounds held true though they overestimated actual errors by an order of magnitude."
+  ],
+  "whyItMatters": "Overcoming the infamous sign problem allows physicists to simulate real-time quantum dynamics and dense matter that standard path integrals cannot reach.",
+  "eli5": "Imagine trying to calculate how a complex bouncy ball moves, but your usual math equations cancel each other out and break down. Researchers used machine learning states instead, kind of like a smart guesser, to accurately track the ball's energy and motion without hitting that math wall.",
+  "keyNumbers": [
+   {
+    "value": "1+1",
+    "label": "Dimensions",
+    "context": "The spatial and temporal dimensions used for the real scalar lattice field theory model."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Lattice field theory",
+    "shortDef": "A framework that studies quantum field theories on a discrete spacetime grid.",
+    "eli5Def": "Breaking smooth space and time down into a grid of points so a computer can solve physics equations.",
+    "wikiTitle": "Lattice field theory"
+   },
+   {
+    "term": "Sign problem",
+    "shortDef": "A computational bottleneck where oscillating terms cancel out and ruin Monte Carlo simulations.",
+    "eli5Def": "A math nightmare where positive and negative numbers cancel each other out so completely that your computer can't find the answer.",
+    "wikiTitle": "Sign problem"
+   },
+   {
+    "term": "Neural quantum states",
+    "shortDef": "Using artificial neural networks to efficiently represent complex quantum wavefunctions.",
+    "eli5Def": "Using AI pattern-recognition tools to figure out how quantum particles behave.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "id": "2611.10643",
+ "version": 2,
+ "title": "Iteration-Clock Selection for Euler Schemes of Degenerate Diffusions",
+ "authors": [
+  {
+   "name": "Akihiro Tanaka"
+  }
+ ],
+ "categories": [
+  "math.PR"
+ ],
+ "primaryCategory": "math.PR",
+ "published": "2026-11-07T10:31:19Z",
+ "updated": "2026-12-04T01:12:04Z",
+ "abstract": "We study which weak solution is selected by the Euler--Maruyama scheme for a one-dimensional driftless diffusion whose coefficient vanishes at the origin and for which weak uniqueness fails. We prove that if $h$ times the number of iterations of the map $q(Q)=-\\logσ(e^{-Q})$ needed to bring the initial logarithmic depth below a fixed level converges, its limit determines the holding time at the origin. This extends the result for power coefficients to a class of nonhomogeneous coefficients with two indices. It gives explicit rates for generalized power laws, a formula in terms of a translation number for periodically modulated logarithmic profiles, and a sharp interval of possible delays. We construct a single coefficient and a single family of initial points for which the limit points of the Euler laws fill this whole interval. The delay is therefore determined by the coefficient-dependent iteration count, not by a power exponent. We also formulate a conjecture for a whole-line model of SABR type.",
+ "comment": "26 pages. Expanded proofs integrated into the appendices, improved exposition, and a conjecture on iteration-clock selection in SABR-type stochastic volatility models",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2611.10643",
+  "pdf": "https://arxiv.org/pdf/2611.10643",
+  "html": "https://arxiv.org/html/2611.10643"
+ },
+ "source": "follow",
+ "matchedKeywords": [
+  "SABRE"
+ ],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-07T20:05:20.020Z",
+  "hook": "We construct a single coefficient and initial points where Euler law limits fill a whole interval, proving delay.",
+  "tldr": [
+   "Studied which weak solution is selected by the Euler-Maruyama scheme for a driftless diffusion with a vanishing coefficient.",
+   "Proved that an iteration-count limit determines the holding time at the origin, extending results to nonhomogeneous coefficients.",
+   "Found explicit rates, generalized power laws, formulas for periodic profiles, and constructed cases where limits fill a whole interval."
+  ],
+  "whyItMatters": "Understanding how numerical approximation schemes behave when standard uniqueness fails is vital for modeling complex stochastic systems, such as those in financial mathematics and physics.",
+  "eli5": "Imagine trying to track a rolling ball where the friction changes in weird, unpredictable ways right at the bottom of a hill. This study figures out exactly how the mathematical rules governing the simulation decide how long the ball gets stuck at the bottom.",
+  "keyNumbers": [
+   {
+    "value": "26",
+    "label": "Pages",
+    "context": "Length of the research paper including expanded proofs in appendices."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Euler-Maruyama scheme",
+    "shortDef": "A numerical method used to approximate solutions to stochastic differential equations.",
+    "eli5Def": "A computer shortcut method used to guess and plot the path of something that moves randomly over time.",
+    "wikiTitle": "Euler-Maruyama method"
+   },
+   {
+    "term": "Diffusion",
+    "shortDef": "A mathematical process modeling random movement or spread over time.",
+    "eli5Def": "The random path a speck of dust takes as it gets bumped around by invisible air molecules.",
+    "wikiTitle": "Diffusion process"
+   },
+   {
+    "term": "Stochastic volatility",
+    "shortDef": "Financial modeling where the volatility of an asset is treated as a random process.",
+    "eli5Def": "Trying to guess how wild the stock market's mood swings will be by treating them like random weather.",
+    "wikiTitle": "Stochastic volatility"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

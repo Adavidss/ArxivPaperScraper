@@ -1,0 +1,100 @@
+{
+ "id": "2612.07899",
+ "version": 1,
+ "title": "Sub-nanosecond reset time and timing jitter in superconducting Fe(Te,Se) microbridge photodetectors above 10 K",
+ "authors": [
+  {
+   "name": "Aswini K. Pattanayak"
+  },
+  {
+   "name": "Jagi Rout"
+  },
+  {
+   "name": "Ethan G. Arnault"
+  },
+  {
+   "name": "Sathwik Bharadwaj"
+  },
+  {
+   "name": "Pankaj K. Jha"
+  }
+ ],
+ "categories": [
+  "cond-mat.supr-con",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.supr-con",
+ "published": "2026-12-04T18:04:34Z",
+ "updated": "2026-12-04T18:04:34Z",
+ "abstract": "Superconducting nanowire single-photon detectors (SNSPDs) offer near-unity system detection efficiency, nanosecond reset times, picosecond timing jitter, and ultralow dark-count rates, but their few-kelvin operation demands cryogenics that dominate system size, weight, and power. Higher-transition-temperature superconductors could relax this requirement. Here, we demonstrate fast photodetection above liquid-helium temperature in an exfoliated, hexagonal boron nitride (hBN)-encapsulated microbridge of the iron-based superconductor Fe(Te,Se). Under pulsed 531 nm illumination, the device self-resets without latching across the tested bias range, with average reset times of 206 ps at 3.7 K and 268 ps at 10.1 K. The minimum timing jitter, 115 ps at 3.7 K, rises to 370 ps at 10.1 K, qualitatively consistent with a photo-induced electrothermal-instability model. Power-dependent switching statistics show that, in its present geometry, the device is an energy-threshold switch rather than a single-photon detector. These results identify iron-based superconductors as candidates for fast photodetectors with simpler, lower-power cryocoolers.",
+ "comment": "20 Pages, 4 Figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.07899",
+  "pdf": "https://arxiv.org/pdf/2612.07899",
+  "html": "https://arxiv.org/html/2612.07899"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.07899v1/Figure1.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-07T20:05:20.020Z",
+  "hook": "An iron-based superconductor microbridge achieves sub-nanosecond reset times at temperatures above 10 K.",
+  "tldr": [
+   "Tested an exfoliated, hBN-encapsulated microbridge of Fe(Te,Se) under pulsed 531 nm laser illumination.",
+   "Measured reset times and timing jitter across temperatures from 3.7 K up to 10.1 K using pulsed light.",
+   "Demonstrated self-resetting photodetection above liquid-helium temperature with reset times of 206 ps at 3.7 K and 268 ps at 10.1 K."
+  ],
+  "whyItMatters": "Current single-photon detectors require expensive cryogenic cooling operating near absolute zero. Raising the operating temperature could make these ultra-fast detectors much cheaper and easier to deploy.",
+  "eli5": "Super-fast light sensors usually need to be chilled in extremely expensive liquid helium to work. Scientists built a new sensor out of special iron materials that works at slightly warmer temperatures while still bouncing back in less than a billionth of a second.",
+  "keyNumbers": [
+   {
+    "value": "531 nm",
+    "label": "Illumination wavelength",
+    "context": "The pulsed laser wavelength used to illuminate the superconducting microbridge."
+   },
+   {
+    "value": "206 ps",
+    "label": "Reset time at 3.7 K",
+    "context": "Average device reset time measured at a temperature of 3.7 kelvin."
+   },
+   {
+    "value": "268 ps",
+    "label": "Reset time at 10.1 K",
+    "context": "Average device reset time measured at a temperature of 10.1 kelvin."
+   },
+   {
+    "value": "370 ps",
+    "label": "Timing jitter",
+    "context": "The minimum timing jitter measured at 10.1 kelvin."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Superconductor",
+    "shortDef": "A material that can conduct electricity with zero electrical resistance.",
+    "eli5Def": "A magical wire that lets electricity flow forever without losing any energy as heat.",
+    "wikiTitle": "Superconductivity"
+   },
+   {
+    "term": "Microbridge",
+    "shortDef": "A microscopic bridge-like constriction in a thin film device used for electronic or optical testing.",
+    "eli5Def": "A tiny, narrow strip of material that channels electricity or light in an experiment.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Timing jitter",
+    "shortDef": "Statistical variation in the arrival time of repeated electronic pulses.",
+    "eli5Def": "The tiny random delay in how fast a sensor reacts every time a flash of light hits it.",
+    "wikiTitle": "Jitter"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 50
+ }
+}

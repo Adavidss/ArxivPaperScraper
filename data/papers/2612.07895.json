@@ -1,0 +1,64 @@
+{
+ "id": "2612.07895",
+ "version": 1,
+ "title": "Strong converse for visible ensemble-source quantum state redistribution",
+ "authors": [
+  {
+   "name": "Kohdai Kuroiwa"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-04T18:02:03Z",
+ "updated": "2026-12-04T18:02:03Z",
+ "abstract": "Strong converse is a remarkable phenomenon in information theory: the accuracy of an information-processing task drops abruptly to zero once one attempts to operate beyond the threshold at which faithful execution is possible. In this work, we investigate the strong converse property for visible ensemble-source quantum state redistribution. In this task, the sender attempts to transmit a quantum system to the receiver while maintaining correlations among quantum systems held by the sender, the receiver, and the referee, with the assistance of quantum and classical communication and shared entanglement between the sender and the receiver. Conventional quantum state redistribution considers identical copies of a pure state. In ensemble-source quantum state redistribution, by contrast, the target states are drawn from a quantum ensemble, so the model covers more general scenarios. In particular, we focus on the visible setting, in which the sender can use the classical label of the sampled state during encoding. Using a Rényi-entropy approach, we establish the strong converse for the entire achievable rate region of visible ensemble-source quantum state redistribution. Our results provide a new strong converse property in quantum information theory, and we believe the method may extend other information-processing tasks involving ensemble sources.",
+ "comment": "22 pages",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.07895",
+  "pdf": "https://arxiv.org/pdf/2612.07895",
+  "html": "https://arxiv.org/html/2612.07895"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-07T20:05:20.020Z",
+  "hook": "A strong converse property is established for visible ensemble-source quantum state redistribution using Rényi entropies.",
+  "tldr": [
+   "Investigated the strong converse property for visible ensemble-source quantum state redistribution in information theory.",
+   "Employed a Rényi-entropy approach to analyze transmission tasks where target states are drawn from a quantum ensemble.",
+   "Established the strong converse for the entire achievable rate region of this specific quantum communication task."
+  ],
+  "whyItMatters": "Understanding the sharp limits of quantum communication protocols ensures we know exactly where information transmission abruptly fails, guiding future quantum internet design.",
+  "eli5": "When sending secret quantum messages, there is a hard speed limit. If you try to push past it, your success rate doesn't just dip—it drops straight to zero. This paper proves exactly where that cliff is for a complex type of quantum sharing.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Strong converse",
+    "shortDef": "A theorem showing that success rates drop abruptly to zero beyond a critical information threshold.",
+    "eli5Def": "A mathematical wall that proves past a certain speed, your message fails completely instead of getting a little fuzzier.",
+    "wikiTitle": "Strong converse"
+   },
+   {
+    "term": "Quantum state redistribution",
+    "shortDef": "An information-processing task where a sender transmits parts of a multipartite quantum state to a receiver.",
+    "eli5Def": "Handing off pieces of a shared quantum puzzle to someone else while keeping everything properly synchronized.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Rényi entropy",
+    "shortDef": "A broad family of mathematical measures used to quantify diversity, uncertainty, or randomness in a system.",
+    "eli5Def": "A fancy mathematical ruler used by scientists to measure how chaotic or unpredictable quantum data is.",
+    "wikiTitle": "Rényi entropy"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 50
+ }
+}

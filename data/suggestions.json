@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T15:54:38.547Z",
+ "generatedAt": "2026-12-07T20:05:20.020Z",
  "suggestions": [
   {
    "name": "Sabre kais",
@@ -143,26 +143,6 @@
    "paperCount": 4
   },
   {
-   "name": "Li Gao",
-   "slug": "li-gao",
-   "score": 4,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2610.35863",
-    "2610.28600",
-    "2610.02134"
-   ],
-   "recentTitles": [
-    "Complete entropy contraction from conditional hyperboundedness",
-    "Complete Modified Logarithmic Sobolev Inequalities for one-dimensional quantum Spin Chain"
-   ],
-   "paperCount": 4
-  },
-  {
    "name": "Manas Sajjan",
    "slug": "manas-sajjan",
    "score": 4,
@@ -198,6 +178,26 @@
    "recentTitles": [
     "General theory and precision limits of quasi-Hermitian quantum sensors",
     "Exceptional Points as Witnesses of Non-Gaussian Noise"
+   ],
+   "paperCount": 3
+  },
+  {
+   "name": "Dakshita Khurana",
+   "slug": "dakshita-khurana",
+   "score": 3,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.06198",
+    "2610.03711",
+    "2609.30253"
+   ],
+   "recentTitles": [
+    "Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem",
+    "How to Build Pseudorandom Unitaries in Microcrypt"
    ],
    "paperCount": 3
   }

@@ -1,0 +1,66 @@
+{
+ "id": "2612.11682",
+ "version": 1,
+ "title": "Frenkel's formula without complex analysis",
+ "authors": [
+  {
+   "name": "Filippo Girardi"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.IT",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-07T18:52:40Z",
+ "updated": "2026-12-07T18:52:40Z",
+ "abstract": "In this note, we provide an elementary proof of Frenkel's formula for the Umegaki relative entropy and investigate analogous integral representations for the Belavkin-Staszewski relative entropy.",
+ "comment": "In concurrent and independent work, Yoeli and Gour (arXiv:2612.06196) obtained an elementary proof of Frenkel's formula using an approach analogous to ours",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.11682",
+  "pdf": "https://arxiv.org/pdf/2612.11682",
+  "html": "https://arxiv.org/html/2612.11682"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-08T18:57:26.947Z",
+  "hook": "Frenkel's key quantum entropy formula can now be proven using elementary tools without complex analysis.",
+  "tldr": [
+   "Provided an elementary derivation of Frenkel's formula for Umegaki relative entropy.",
+   "Replaced heavy complex analysis machinery with simpler, elementary mathematical techniques.",
+   "Extended the study to explore analogous integral representations for Belavkin-Staszewski relative entropy."
+  ],
+  "whyItMatters": "Simplifying mathematical proofs behind fundamental quantum entropy formulas makes core theoretical tools more accessible and easier to generalize across quantum information theory.",
+  "eli5": "Comparing two quantum states is like calculating how different two recipes are using a special math score. The author found a much simpler way to calculate that score without needing fancy, complicated math tricks.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Umegaki relative entropy",
+    "shortDef": "A mathematical measure of distinguishability between two quantum states.",
+    "eli5Def": "A score that tells you how different one quantum state is from another.",
+    "wikiTitle": "Quantum relative entropy"
+   },
+   {
+    "term": "Belavkin-Staszewski relative entropy",
+    "shortDef": "An alternative definition of relative entropy used in quantum information theory.",
+    "eli5Def": "Another way to measure how much two quantum recipes differ from each other.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Complex analysis",
+    "shortDef": "The study of functions of complex numbers and their calculus properties.",
+    "eli5Def": "Advanced math dealing with numbers that involve the square root of minus one.",
+    "wikiTitle": "Complex analysis"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 35
+ }
+}

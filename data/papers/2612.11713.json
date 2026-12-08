@@ -1,0 +1,79 @@
+{
+ "id": "2612.11713",
+ "version": 1,
+ "title": "Online Neural Postselection of Fault-Tolerant Quantum Resources",
+ "authors": [
+  {
+   "name": "Hongkun Chen"
+  },
+  {
+   "name": "Grace M. Sommers"
+  },
+  {
+   "name": "J. Wilson Staples"
+  },
+  {
+   "name": "Yifan F. Zhang"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-07T18:59:35Z",
+ "updated": "2026-12-07T18:59:35Z",
+ "abstract": "Postselection can suppress logical errors in quantum error-correcting codes. Applying it to resource states before use allows rejected resources to be prepared again without restarting the entire computation. However, selection must then rely on incomplete detector records, making it challenging to assess the quality of resource states. We develop a general framework for scalable online postselection in fault-tolerant quantum computation, in which a neural network is trained to assess resource-state quality using only the partial detector record available at the time of selection. When applied to surface codes, our postselector substantially suppresses logical error rates. At moderate physical error rates and modest postselection rates, postselected resource states achieve performance comparable to perfect resource states, with the residual logical error dominated by noisy teleportation. We further show that postselection gains depend crucially on the spatiotemporal range of the available detector record, and offer a physical interpretation through statistical mechanics.",
+ "comment": "17 pages, 8 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.11713",
+  "pdf": "https://arxiv.org/pdf/2612.11713",
+  "html": "https://arxiv.org/html/2612.11713"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-08T18:57:26.947Z",
+  "hook": "A neural network screens imperfect quantum resource states on the fly, drastically curbing surface-code error rates.",
+  "tldr": [
+   "Created an online neural postselection framework to discard flawed quantum resource states before use.",
+   "Trained a neural network to estimate state fidelity using partial, incomplete detector records available at runtime.",
+   "Showed postselected surface-code states match ideal states at modest filter rates, with errors dominated by teleportation."
+  ],
+  "whyItMatters": "Fault-tolerant quantum computation requires vast quantities of pristine auxiliary states. Filtering out flawed states in real time avoids catastrophic system-wide failures and prevents having to restart full computations.",
+  "eli5": "Think of an automated inspector on an assembly line: before putting a crucial part into an engine, a fast camera inspects only what it can see so far and tosses out likely duds so the final machine won't crash.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Postselection",
+    "shortDef": "Filtering experiment outcomes by only keeping samples that satisfy specific criteria.",
+    "eli5Def": "Throwing away results that look bad so you only keep the good ones.",
+    "wikiTitle": "Postselection"
+   },
+   {
+    "term": "Resource state",
+    "shortDef": "A pre-prepared quantum state consumed to perform fault-tolerant logic operations like teleportation or magic states.",
+    "eli5Def": "A specially prepared helper bit used to run complicated calculations.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Detector record",
+    "shortDef": "The measurement history tracking parity flip signatures over space and time in quantum error correction.",
+    "eli5Def": "The logs recording which error alarms went off and when.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Quantum teleportation",
+    "shortDef": "Transferring a quantum state using entanglement and classical communication without moving physical particles.",
+    "eli5Def": "Passing quantum information instantly between two connected bits using a classical message.",
+    "wikiTitle": "Quantum teleportation"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 50
+ }
+}

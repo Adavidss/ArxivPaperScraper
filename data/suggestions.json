@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T20:05:20.020Z",
+ "generatedAt": "2026-12-08T18:57:26.947Z",
  "suggestions": [
   {
    "name": "Sabre kais",
@@ -162,6 +162,26 @@
    "paperCount": 2
   },
   {
+   "name": "J. Wilson Staples",
+   "slug": "j-wilson-staples",
+   "score": 3,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.11713",
+    "2611.34891",
+    "2610.10531"
+   ],
+   "recentTitles": [
+    "Online Neural Postselection of Fault-Tolerant Quantum Resources",
+    "Neural Network Decoders For Qubit Loss"
+   ],
+   "paperCount": 3
+  },
+  {
    "name": "Aritra Ghosh",
    "slug": "aritra-ghosh",
    "score": 3,
@@ -178,26 +198,6 @@
    "recentTitles": [
     "General theory and precision limits of quasi-Hermitian quantum sensors",
     "Exceptional Points as Witnesses of Non-Gaussian Noise"
-   ],
-   "paperCount": 3
-  },
-  {
-   "name": "Dakshita Khurana",
-   "slug": "dakshita-khurana",
-   "score": 3,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2612.06198",
-    "2610.03711",
-    "2609.30253"
-   ],
-   "recentTitles": [
-    "Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem",
-    "How to Build Pseudorandom Unitaries in Microcrypt"
    ],
    "paperCount": 3
   }

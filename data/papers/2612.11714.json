@@ -1,0 +1,98 @@
+{
+ "id": "2612.11714",
+ "version": 1,
+ "title": "Low-overhead quantum memories with higher-weight stabilizers",
+ "authors": [
+  {
+   "name": "Zijian Liang"
+  },
+  {
+   "name": "Guangqi Zhao"
+  },
+  {
+   "name": "Yiqiu Han"
+  },
+  {
+   "name": "Xiaotong Ni"
+  },
+  {
+   "name": "Yu-An Chen"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-07T18:59:47Z",
+ "updated": "2026-12-07T18:59:47Z",
+ "abstract": "Bivariate bicycle codes can encode more logical qubits than the surface code. Allowing each stabilizer check to act on more qubits can improve both the encoding rate and the code distance, but measuring a larger check requires more gates and might create more faults. In this work, we investigate this tradeoff for bivariate bicycle codes with check weights from 6 to 14, combining an algebraic search for codes with exact distance verification that exploits their translation symmetry. At fixed weight $w$, several of our constructions encode more logical qubits $k$ and achieve larger code distances $d$ than previously known codes, while using no more data qubits $n$. For example, the weight-14 $[[360,64,30]]$ code has $kd^2/n=160$, compared with $kd^2/n = 1$ for a surface-code patch. Among the codes we found, $kd^2/n$ grows approximately linearly with $n$ at fixed $w$, and the slope of each line increases approximately linearly with $w$. We simulate seven codes with $120$ data qubits and check weights 6 through 12 under a circuit-level noise model. At a physical error rate of $0.3\\%$, the weight-8 $[[120,18,12]]$ code gives the largest estimated reduction in data-qubit overhead among the seven codes. We estimate that 18 rotated surface-code patches would require about $4{,}000$ to $5{,}000$ data qubits to achieve a comparable normalized logical error rate. Our circuit-level simulations suggest that the increase in block logical error rate mainly arises from the number of two-qubit gates needed to measure higher-weight checks. We also outline a neutral-atom implementation plan and show that the number of collective moves per measurement round is bounded above by a linear function of the check weight. These results support treating check weight as a design resource for quantum memories that balance logical capacity, error suppression, and measurement cost.",
+ "comment": "11+22 pages, 6 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.11714",
+  "pdf": "https://arxiv.org/pdf/2612.11714",
+  "html": "https://arxiv.org/html/2612.11714"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-08T18:57:26.947Z",
+  "hook": "A weight-14 quantum memory packs 18 logical qubits into 120 physical ones—slashing overhead relative to surface codes.",
+  "tldr": [
+   "Investigated bivariate bicycle quantum error-correcting codes with stabilizer check weights ranging from 6 to 14.",
+   "Combined algebraic code searches with exact distance verification using translation symmetry, and ran circuit-level noise simulations.",
+   "A weight-8 code with 120 data qubits achieved error rates needing roughly 4,000 to 5,000 physical qubits under standard rotated surface codes."
+  ],
+  "whyItMatters": "Scaling quantum computers is hindered by the massive hardware overhead of error correction. This study demonstrates that measuring higher-weight checks can radically decrease the physical qubit footprint required for fault tolerance.",
+  "eli5": "Imagine protecting secret messages: usually, you need thousands of backup notes to guard a handful of words. By grouping letters into larger, interconnected checks, you can guard far more words using a fraction of the paper.",
+  "keyNumbers": [
+   {
+    "value": "160",
+    "label": "kd^2/n figure of merit",
+    "context": "Achieved by a weight-14 [[360,64,30]] code, compared to 1 for a surface code patch"
+   },
+   {
+    "value": "0.3%",
+    "label": "Physical error rate",
+    "context": "Simulated noise level where the weight-8 [[120,18,12]] code achieved maximal overhead reduction"
+   },
+   {
+    "value": "4,000 to 5,000",
+    "label": "Data qubits required",
+    "context": "Estimated number of qubits 18 rotated surface patches would need to match the [[120,18,12]] code"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Bivariate bicycle codes",
+    "shortDef": "A family of LDPC quantum error-correcting codes defined over polynomial rings.",
+    "eli5Def": "A smart mathematical recipe for arranging backup checks that protects many quantum bits at the same time.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Stabilizer check",
+    "shortDef": "A multiqubit parity measurement used to identify quantum errors without collapsing quantum data.",
+    "eli5Def": "A quick sanity test on a group of bits to see if anything broke, without revealing the secret message.",
+    "wikiTitle": "Stabilizer code"
+   },
+   {
+    "term": "Check weight",
+    "shortDef": "The number of physical qubits involved in a single error-detecting parity measurement.",
+    "eli5Def": "How many qubits are inspected together in one single check.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Surface code",
+    "shortDef": "A 2D lattice quantum error-correcting code notable for requiring only nearest-neighbor low-weight checks.",
+    "eli5Def": "The standard checkerboard-like layout physicists use to catch errors in quantum hardware.",
+    "wikiTitle": "Toric code"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

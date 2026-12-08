@@ -1,0 +1,68 @@
+{
+ "id": "2612.11699",
+ "version": 1,
+ "title": "Coherent covariance-scaled quantum random walks on an adaptive mesh",
+ "authors": [
+  {
+   "name": "Amelia Fargason"
+  },
+  {
+   "name": "Rasmit Devkota"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "astro-ph.IM"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-07T18:57:17Z",
+ "updated": "2026-12-07T18:57:17Z",
+ "abstract": "A summary of the methods proposed in this work for generating covariance-scaled quantum random walks. (Left) For each step of the random walk, we pair sample parameter vectors $\\bmξ^{(a)}$ and $\\bmξ^{(b)}$ from the full history $X_N$, compute their differences, and multiply by a random sign. For our pair sum method, we sum over all pair differences; for our single random pair method, we only use a single random pair. After renormalization, this gives a single substep $\\bmΔ$, which may not necessarily have the desired distribution. Over many such steps $\\bmΔ$, however, the accumulated step distribution approaches the desired Gaussian with covariance proportional to that of the history plus a regularizer, $νI_d + γ^2 \\widehatΣ_N$. On a quantum computer, this corresponds to modular addition of parameter values encoded in multi-qubit states. (Right) Before each step of the walk, we choose for each group of histories the finest mesh spacing on which every history and every point the next step can reach still fit. The mesh keeps the same number of points and stays centered on the initial parameter vector $\\bmξ^{(0)}$, so the resolution increases around it without adding qubits to label regions which are anyway not explored. This method comes with its own overhead: a small counter register and repeated additions controlled on it.",
+ "comment": "21 pages, 30 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.11699",
+  "pdf": "https://arxiv.org/pdf/2612.11699",
+  "html": "https://arxiv.org/html/2612.11699"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-08T18:57:26.947Z",
+  "hook": "An adaptive mesh quantum random walk zooms in on explored areas without consuming extra qubits.",
+  "tldr": [
+   "Developed methods to produce covariance-scaled quantum random walks targeting a regularized Gaussian distribution.",
+   "Combined random parameter pair sampling in multi-qubit registers with an adaptive, center-focused computational mesh.",
+   "Achieved high-resolution exploration around starting parameters using a small counter register without adding qubit overhead."
+  ],
+  "whyItMatters": "Sampling complex probability distributions is fundamental for quantum optimization and physics simulations. Adaptive meshing allows quantum walks to capture fine-grained parameter spaces without blowing up qubit counts.",
+  "eli5": "If you zoom in on a digital map, you normally need a bigger screen to keep the details. This method acts like a magnifying glass that shifts its grid to stay focused on where you are without buying a bigger screen.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Quantum random walk",
+    "shortDef": "The quantum counterpart of classical random walks, propagating via coherent quantum superpositions.",
+    "eli5Def": "A quantum particle wandering through different paths all at the exact same time.",
+    "wikiTitle": "Quantum walk"
+   },
+   {
+    "term": "Covariance",
+    "shortDef": "A statistical measure of the joint variability between two or more random variables.",
+    "eli5Def": "A metric showing whether two changing numbers tend to grow or shrink together.",
+    "wikiTitle": "Covariance"
+   },
+   {
+    "term": "Adaptive mesh",
+    "shortDef": "A dynamic spatial grid that adjusts its point spacing depending on the local resolution requirements.",
+    "eli5Def": "A grid whose boxes get smaller and sharper wherever important action happens.",
+    "wikiTitle": "Adaptive mesh refinement"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 55
+ }
+}

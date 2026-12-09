@@ -1,0 +1,70 @@
+{
+ "id": "2612.13670",
+ "version": 1,
+ "title": "Time crystal based on negative moment of inertia",
+ "authors": [
+  {
+   "name": "Maxim Chernodub"
+  },
+  {
+   "name": "Frank Wilczek"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "hep-th"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-08T18:52:11Z",
+ "updated": "2026-12-08T18:52:11Z",
+ "abstract": "We discuss an idealized model in which the fluctuations of quantum fields produce a negative moment of inertia. We show that the thermodynamic ground state of this system corresponds to a spontaneously rotating time-crystalline phase that breaks continuous time-translation symmetry without external driving. Some no-go theorems and their evasion in this model are discussed briefly. A key enabling mechanism is that in quantum theory the energy density need not be positive locally.",
+ "comment": "23 pages, 7 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.13670",
+  "pdf": "https://arxiv.org/pdf/2612.13670",
+  "html": "https://arxiv.org/html/2612.13670"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.13670v1/negative_thermodynamics.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-09T21:33:24.561Z",
+  "hook": "Quantum field fluctuations can create a negative moment of inertia, driving a spontaneously rotating time crystal.",
+  "tldr": [
+   "Discussed an idealized model where quantum field fluctuations produce a negative moment of inertia.",
+   "Showed that the thermodynamic ground state corresponds to a spontaneously rotating time-crystalline phase.",
+   "Addressed no-go theorems, highlighting that quantum theory allows local energy density to be negative."
+  ],
+  "whyItMatters": "This model offers a fresh theoretical perspective on time crystals by showing how fundamental quantum quirks like negative local energy density can drive continuous time-translation symmetry breaking.",
+  "eli5": "Imagine a clock that keeps ticking on its own forever without a battery, driven purely by the strange background static of the universe.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Time crystal",
+    "shortDef": "A quantum system whose lowest-energy state exhibits periodic motion in time.",
+    "eli5Def": "A strange material that naturally moves or changes in a repeating pattern forever without needing any outside power.",
+    "wikiTitle": "Time crystal"
+   },
+   {
+    "term": "Moment of inertia",
+    "shortDef": "A quantity expressing a body's tendency to resist angular acceleration.",
+    "eli5Def": "How stubborn an object is about starting or stopping spinning.",
+    "wikiTitle": "Moment of inertia"
+   },
+   {
+    "term": "Quantum field",
+    "shortDef": "An underlying foundation that spans all space and time, giving rise to particles as excitations.",
+    "eli5Def": "An invisible ocean of energy that fills the entire universe and bubbles up to create particles.",
+    "wikiTitle": "Quantum field theory"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 40
+ }
+}

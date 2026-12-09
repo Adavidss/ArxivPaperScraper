@@ -1,0 +1,97 @@
+{
+ "id": "2612.13694",
+ "version": 1,
+ "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+ "authors": [
+  {
+   "name": "Tanuj Khattar"
+  },
+  {
+   "name": "Adam Zalcman"
+  },
+  {
+   "name": "Martin Ekerå"
+  },
+  {
+   "name": "Ryan Babbush"
+  },
+  {
+   "name": "Craig Gidney"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-08T18:59:23Z",
+ "updated": "2026-12-08T18:59:23Z",
+ "abstract": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase, in which the quantum computer is primed given a description and a generator of the group, and a post-key phase that depends on the target public key. In this work, we show how to distribute the recovery of an $m$-bit private key across a sufficiently large network of primed quantum computers to reduce the post-key latency from ${\\sim}\\,m/w$ windowed group operations on a single primed machine down to just one such operation, for a window size of $w$ qubits. Using classical networking alone, this latency may be reached for moderate $m$ via Ekerå's multi-run tradeoffs, but this requires a large fleet in which each machine independently executes the pre-key phase, and the lattice-based post-processing limits the scaling in $m$ for fixed $w$. For arbitrary $m$, the fleet size can be reduced by using a quantum network to entangle ${\\sim}\\,m/w$ machines prior to priming. Once this initial entanglement is established, no further quantum communication is needed. The computation reduces to a single-machine run split across the fleet, and the pre-key phase executes almost as quickly as the post-key phase. In both cases, once the machines have been primed, the primed state may be re-used to target many distinct private keys one at a time at the cost of executing only the post-key phase for each target. We estimate that at most 13 quantumly networked machines or at most 37 classically networked machines are sufficient to cut the private-key recovery time down to ${\\sim}\\,21$ seconds on a fast-clock superconducting architecture for the secp256k1 elliptic curve group used by major cryptocurrencies. This increases the success probability of on-spend attacks in Bitcoin from ${\\sim}\\,61\\%$ to ${\\sim}\\,96\\%$ and, for the first time, brings the specter of on-spend attacks to Ethereum.",
+ "comment": "21 pages, 4 figures, 2 tables",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.13694",
+  "pdf": "https://arxiv.org/pdf/2612.13694",
+  "html": "https://arxiv.org/html/2612.13694"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-09T21:33:24.561Z",
+  "hook": "Just 13 to 37 networked quantum computers can cut elliptic curve private-key recovery down to roughly 21 seconds.",
+  "tldr": [
+   "Distributed Shor's algorithm across a network of quantum computers to drastically reduce private-key recovery time.",
+   "Used Ekerå's multi-run tradeoffs via classical networking or prior quantum entanglement to eliminate post-key latency.",
+   "Found that 13 quantumly or 37 classically networked machines can break secp256k1 in 21 seconds, raising Bitcoin attack odds to 96%."
+  ],
+  "whyItMatters": "This research shows that real-time quantum attacks on major cryptocurrencies like Bitcoin and Ethereum might require far fewer machines and less time than previously thought, changing timelines for post-quantum cryptography adoption.",
+  "eli5": "Imagine trying to guess a super-complex digital combination lock. Instead of having one person work on it for a very long time, this paper shows how a team of computers can team up instantly so they can crack the lock in just 21 seconds.",
+  "keyNumbers": [
+   {
+    "value": "13",
+    "label": "Max networked quantum machines",
+    "context": "Sufficient to cut key recovery time to 21 seconds using a quantum network."
+   },
+   {
+    "value": "37",
+    "label": "Max classically networked machines",
+    "context": "Sufficient to cut key recovery time to 21 seconds using classical networking."
+   },
+   {
+    "value": "21 seconds",
+    "label": "Private-key recovery time",
+    "context": "Achieved on a fast-clock superconducting architecture for the secp256k1 curve."
+   },
+   {
+    "value": "96%",
+    "label": "Bitcoin on-spend attack success rate",
+    "context": "Increased from approximately 61% using the new distributed attack method."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Shor's algorithm",
+    "shortDef": "A quantum algorithm capable of finding the prime factors of an integer in polynomial time.",
+    "eli5Def": "A special math recipe for quantum computers that lets them break standard internet security very fast.",
+    "wikiTitle": "Shor's algorithm"
+   },
+   {
+    "term": "secp256k1",
+    "shortDef": "The specific elliptic curve parameters used by Bitcoin and Ethereum for public-key cryptography.",
+    "eli5Def": "The specific mathematical blueprint used to lock up and secure cryptocurrency wallets.",
+    "wikiTitle": "Secp256k1"
+   },
+   {
+    "term": "elliptic curve cryptography",
+    "shortDef": "Public-key cryptography based on the algebraic structure of elliptic curves over finite fields.",
+    "eli5Def": "A way to make secure digital keys using the math of curved lines.",
+    "wikiTitle": "Elliptic-curve cryptography"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

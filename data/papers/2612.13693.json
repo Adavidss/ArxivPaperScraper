@@ -1,0 +1,89 @@
+{
+ "id": "2612.13693",
+ "version": 1,
+ "title": "Belief Propagation for Tensor Networks: A Free Energy Perspective",
+ "authors": [
+  {
+   "name": "Joseph Tindall"
+  },
+  {
+   "name": "Johnnie Gray"
+  },
+  {
+   "name": "Siddhant Midha"
+  },
+  {
+   "name": "Matthew T. Fishman"
+  },
+  {
+   "name": "Michael P. Zaletel"
+  },
+  {
+   "name": "Dmitry A. Abanin"
+  },
+  {
+   "name": "Garnet Kin-Lic Chan"
+  },
+  {
+   "name": "E. Miles Stoudenmire"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.stat-mech",
+  "cond-mat.str-el"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-08T18:59:02Z",
+ "updated": "2026-12-08T18:59:02Z",
+ "abstract": "Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for contracting and optimizing tensor networks. In this Perspective we present tensor network BP and its extensions from a single viewpoint: the region-based approximation of the free energy $F = -\\log Z$ associated with a tensor network. BP makes the simplest such approximation, the Bethe free energy, stationary. Its stationary point then provides the environments, gauges and gate updates at the heart of many practical tensor network algorithms used for quantum simulation. Building the free energy from larger regions opens up two routes beyond the Bethe approximation. One makes the corresponding enlarged free energy stationary, giving generalized message passing procedures within which algorithms such as CTMRG can be formulated. The other route evaluates the larger-region free energy at the BP messages, giving loop and cluster corrections whose convergence can, under suitable conditions, be rigorously established. We survey applications to quantum dynamics and to the equilibrium physics of challenging quantum models, and close with our outlook on the open problems and opportunities in the fields of many-body physics, quantum computation, error correction and statistical physics.",
+ "comment": "15 pages + references, 6 figures + 1 table",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.13693",
+  "pdf": "https://arxiv.org/pdf/2612.13693",
+  "html": "https://arxiv.org/html/2612.13693"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.13693v1/figures/loop-series-vs-cluster.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-09T21:33:24.561Z",
+  "hook": "Unifying tensor network algorithms through a free energy perspective opens new paths for quantum simulation.",
+  "tldr": [
+   "Presented tensor network belief propagation and its extensions from a single region-based free energy perspective.",
+   "Built free energies from larger regions to create generalized message passing and loop/cluster correction routes.",
+   "Surveyed applications to quantum dynamics and equilibrium physics, outlining open problems across many-body physics."
+  ],
+  "whyItMatters": "Connecting belief propagation to free energy approximations provides a powerful blueprint to simulate complex quantum systems and solve tricky physics and error correction problems.",
+  "eli5": "Think of calculating the behavior of a massive quantum system like solving a giant jigsaw puzzle where pieces affect each other. This paper provides a master blueprint for how to approximate the overall picture without having to look at every single piece at once.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Tensor network",
+    "shortDef": "A graph of tensors used to represent and efficiently manipulate many-body quantum states.",
+    "eli5Def": "A network of interconnected mathematical blocks used to simplify insanely complex quantum physics problems.",
+    "wikiTitle": "Tensor network"
+   },
+   {
+    "term": "Belief propagation",
+    "shortDef": "A message-passing algorithm for performing inference on graphical models.",
+    "eli5Def": "A method where neighboring variables pass notes back and forth until they all agree on the most likely answer.",
+    "wikiTitle": "Belief propagation"
+   },
+   {
+    "term": "Free energy",
+    "shortDef": "A thermodynamic potential that measures the work obtainable from a thermodynamic system at constant temperature.",
+    "eli5Def": "The amount of useful energy available in a system to do work.",
+    "wikiTitle": "Thermodynamic free energy"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 40
+ }
+}

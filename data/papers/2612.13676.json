@@ -1,0 +1,70 @@
+{
+ "id": "2612.13676",
+ "version": 1,
+ "title": "All Gates in the Two-Qutrit Dual-Unitary Hierarchy",
+ "authors": [
+  {
+   "name": "Mateo Cárdenes Wuttig"
+  },
+  {
+   "name": "John Sous"
+  },
+  {
+   "name": "Grace M. Sommers"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-08T18:54:30Z",
+ "updated": "2026-12-08T18:54:30Z",
+ "abstract": "Dual-unitary circuits, which remain unitary when space and time are exchanged, are exactly solvable minimal models of quantum chaos. A complete parametrization of their gates is only known for qubits, which lack the perfect two-site gates that maximally scramble local quantum information. Here we obtain one for qutrits, proving that, up to local rotations, every two-qutrit dual-unitary gate falls into one or more of three classes: perfect, a SWAP composed with an embedded controlled gate, or self-dual. We also find every gate in the hierarchy of generalized dual unitarity, which ends at the fifth level for qutrits and at the third for qubits. These parametrizations constrain the dynamics of the corresponding circuits: they determine sufficient conditions for mixing and bound how fast operators spread.",
+ "comment": "4.5 pages, 2 figures + 34 pages, 3 figures. Comments welcome",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.13676",
+  "pdf": "https://arxiv.org/pdf/2612.13676",
+  "html": "https://arxiv.org/html/2612.13676"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-09T21:33:24.561Z",
+  "hook": "A complete parameterization reveals that every two-qutrit dual-unitary gate falls into one of three distinct classes.",
+  "tldr": [
+   "Obtained a complete parameterization of dual-unitary gates for qutrits instead of standard qubits.",
+   "Proved every two-qutrit dual-unitary gate is perfect, a SWAP with a controlled gate, or self-dual.",
+   "Found every gate in the generalized dual unitarity hierarchy, which ends at the fifth level for qutrits."
+  ],
+  "whyItMatters": "Classifying these gates helps physicists understand how quantum information scrambles and how quantum chaos behaves in systems beyond standard qubits.",
+  "eli5": "Normal computers use bits that are 0 or 1, but quantum computers can use qutrits that have three options. This paper figures out all the possible rules for how two qutrits can interact while keeping things perfectly reversible.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Qutrit",
+    "shortDef": "A quantum unit of information that exists in a superposition of three states.",
+    "eli5Def": "A quantum version of a coin that can land on heads, tails, or even edge-on in a mix of all three.",
+    "wikiTitle": "Qutrit"
+   },
+   {
+    "term": "Dual-unitary circuit",
+    "shortDef": "Quantum circuits that remain unitary when space and time coordinates are swapped.",
+    "eli5Def": "A quantum circuit that still works correctly even if you run the movie of it sideways.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Quantum chaos",
+    "shortDef": "The study of how chaotic systems manifest in quantum mechanics.",
+    "eli5Def": "The study of how total randomness and unpredictability show up in the subatomic quantum world.",
+    "wikiTitle": "Quantum chaos"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 45
+ }
+}

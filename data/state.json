@@ -1,80 +1,5 @@
 {
  "processed": {
-  "2609.30268": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-25"
-  },
-  "2609.30256": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-25"
-  },
-  "2609.30253": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-25"
-  },
-  "2609.30248": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-25"
-  },
-  "2609.30246": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-25"
-  },
-  "2609.30225": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-25"
-  },
-  "2609.30195": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-26"
-  },
-  "2609.30175": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-26"
-  },
-  "2609.30171": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-26"
-  },
-  "2609.30159": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-26"
-  },
-  "2609.30157": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-26"
-  },
-  "2609.30149": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-26"
-  },
-  "2609.30148": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-27"
-  },
-  "2609.30142": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-27"
-  },
-  "2609.30141": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-27"
-  },
   "2609.31609": {
    "version": 1,
    "summarizedVersion": 1,
@@ -2049,12 +1974,42 @@
    "version": 1,
    "summarizedVersion": 1,
    "firstSeen": "2026-12-08"
+  },
+  "2612.13694": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-09"
+  },
+  "2612.13693": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-09"
+  },
+  "2612.13676": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-09"
+  },
+  "2612.13670": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-09"
+  },
+  "2612.13664": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-09"
+  },
+  "2612.13659": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-09"
   }
  },
  "retryQueue": [],
  "lastRun": {
-  "at": "2026-12-08T18:57:26.947Z",
-  "geminiCalls": 6,
+  "at": "2026-12-09T21:33:24.561Z",
+  "geminiCalls": 9,
   "newPapers": 6,
   "quotaExhausted": false
  }

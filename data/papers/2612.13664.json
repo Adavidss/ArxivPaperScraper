@@ -1,0 +1,91 @@
+{
+ "id": "2612.13664",
+ "version": 1,
+ "title": "A Decoder Exploiting Lift Structure in Binary Quantum LDPC Codes",
+ "authors": [
+  {
+   "name": "Yoji Uchiyama"
+  },
+  {
+   "name": "Kenta Kasai"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.IT"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-08T18:45:48Z",
+ "updated": "2026-12-08T18:45:48Z",
+ "abstract": "We propose a decoder that exploits the lift structure of binary quantum low-density parity-check (LDPC) codes to decode a measured binary syndrome. In a suitable basis, each sparse binary block in the second lift represents multiplication by a finite-field element. The decoder uses this correspondence to group binary checks into symbol checks and estimate error-pattern probabilities by nonbinary belief propagation (BP). It then uses the bit marginals to obtain a binary correction consistent with the measured syndrome. Each check contains six blocks with at most two ones per row and column, so each physical check acts on at most 12 qubits. All four rate-$1/3$ examples attain this bound for both $X$ and $Z$ checks. On the $[[1458,486,14]]$ code over a depolarizing channel with perfect syndrome measurements, the observed frame error rate at depolarizing probability $0.050$ was $4.07\\times10^{-4}$ for the binary decoder and $1.07\\times10^{-6}$ for the proposed decoder, about $1/380$ of the binary decoder's rate.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.13664",
+  "pdf": "https://arxiv.org/pdf/2612.13664",
+  "html": "https://arxiv.org/html/2612.13664"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.13664v1/stage1-symbol-checks-p27.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-09T21:33:24.561Z",
+  "hook": "A new decoder drops the frame error rate by a factor of about 380 on a quantum LDPC code.",
+  "tldr": [
+   "They proposed a new decoder that exploits the lift structure of binary quantum low-density parity-check codes to decode measured binary syndromes.",
+   "The decoder groups binary checks into symbol checks and estimates error probabilities using nonbinary belief propagation.",
+   "On a specific code, the new decoder achieved a frame error rate of 1.07 times 10 to the minus 6, compared to 4.07 times 10 to the minus 4 for the binary decoder."
+  ],
+  "whyItMatters": "Reducing error rates in quantum codes is a vital step toward building reliable, fault-tolerant quantum computers.",
+  "eli5": "Imagine trying to spot and fix static on a fuzzy television screen by translating the scrambled pixels into a different language where patterns are much easier to see. This new decoder translates complicated quantum errors into a format that is much simpler to analyze, letting it catch mistakes that old methods miss.",
+  "keyNumbers": [
+   {
+    "value": "1/3",
+    "label": "Rate",
+    "context": "All four rate-1/3 examples attain the bound for both X and Z checks."
+   },
+   {
+    "value": "1458,486,14",
+    "label": "Code parameters",
+    "context": "Tested on the [[1458,486,14]] code over a depolarizing channel."
+   },
+   {
+    "value": "0.050",
+    "label": "Depolarizing probability",
+    "context": "Observed frame error rate at depolarizing probability 0.050."
+   },
+   {
+    "value": "4.07\\times10^{-4}",
+    "label": "Binary error rate",
+    "context": "Observed frame error rate for the standard binary decoder."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Quantum LDPC code",
+    "shortDef": "A type of quantum error-correcting code designed with sparse parity-check matrices.",
+    "eli5Def": "A clever way of spreading out quantum information so that if a few parts break, you can still figure out what they originally were.",
+    "wikiTitle": "Low-density parity-check code"
+   },
+   {
+    "term": "Belief propagation",
+    "shortDef": "An algorithm that calculates probabilities by passing messages through a graphical network.",
+    "eli5Def": "Like a group of friends sharing clues back and forth until everyone agrees on the most likely answer.",
+    "wikiTitle": "Belief propagation"
+   },
+   {
+    "term": "Depolarizing channel",
+    "shortDef": "A standard quantum noise model where qubits randomly experience bit flips, phase flips, or both.",
+    "eli5Def": "A noisy environment that randomly scrambles quantum information just a little bit over time.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

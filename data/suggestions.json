@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T18:57:26.947Z",
+ "generatedAt": "2026-12-09T21:33:24.561Z",
  "suggestions": [
   {
    "name": "Sabre kais",
@@ -20,26 +20,6 @@
     "Machine-learned active spaces enable quantum calculations of spin-state energetics of transition-metal complexes on quantum hardware"
    ],
    "paperCount": 7
-  },
-  {
-   "name": "Ludovico Lami",
-   "slug": "ludovico-lami",
-   "score": 5,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2610.22308",
-    "2610.12454",
-    "2610.12365"
-   ],
-   "recentTitles": [
-    "Classical Capacity of Single-Mode Bosonic Gaussian Channels",
-    "On PPT entanglement distillation"
-   ],
-   "paperCount": 5
   },
   {
    "name": "Stephen J. DeVience",
@@ -143,6 +123,26 @@
    "paperCount": 4
   },
   {
+   "name": "Ludovico Lami",
+   "slug": "ludovico-lami",
+   "score": 4,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2610.22308",
+    "2610.12454",
+    "2610.12365"
+   ],
+   "recentTitles": [
+    "Classical Capacity of Single-Mode Bosonic Gaussian Channels",
+    "On PPT entanglement distillation"
+   ],
+   "paperCount": 4
+  },
+  {
    "name": "Manas Sajjan",
    "slug": "manas-sajjan",
    "score": 4,
@@ -162,8 +162,8 @@
    "paperCount": 2
   },
   {
-   "name": "J. Wilson Staples",
-   "slug": "j-wilson-staples",
+   "name": "Tanuj Khattar",
+   "slug": "tanuj-khattar",
    "score": 3,
    "coAuthoredWith": [],
    "viaKeywords": [],
@@ -171,19 +171,19 @@
     "quant-ph"
    ],
    "paperIds": [
-    "2612.11713",
-    "2611.34891",
-    "2610.10531"
+    "2612.13694",
+    "2611.21578",
+    "2610.23832"
    ],
    "recentTitles": [
-    "Online Neural Postselection of Fault-Tolerant Quantum Resources",
-    "Neural Network Decoders For Qubit Loss"
+    "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+    "Resolving and Suppressing Temporally Correlated Noise in Quantum Error Correction"
    ],
    "paperCount": 3
   },
   {
-   "name": "Aritra Ghosh",
-   "slug": "aritra-ghosh",
+   "name": "Ryan Babbush",
+   "slug": "ryan-babbush",
    "score": 3,
    "coAuthoredWith": [],
    "viaKeywords": [],
@@ -191,13 +191,13 @@
     "quant-ph"
    ],
    "paperIds": [
-    "2612.06224",
-    "2610.40612",
-    "2610.37660"
+    "2612.13694",
+    "2611.21578",
+    "2610.23832"
    ],
    "recentTitles": [
-    "General theory and precision limits of quasi-Hermitian quantum sensors",
-    "Exceptional Points as Witnesses of Non-Gaussian Noise"
+    "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+    "Resolving and Suppressing Temporally Correlated Noise in Quantum Error Correction"
    ],
    "paperCount": 3
   }

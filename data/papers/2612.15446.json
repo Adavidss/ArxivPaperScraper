@@ -1,0 +1,80 @@
+{
+ "id": "2612.15446",
+ "version": 1,
+ "title": "Classical algorithms for quantum many-body systems in equilibrium",
+ "authors": [
+  {
+   "name": "Naixu Guo"
+  },
+  {
+   "name": "Bin Cheng"
+  },
+  {
+   "name": "Patrick Rebentrost"
+  },
+  {
+   "name": "Feng Pan"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.str-el"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-09T18:41:27Z",
+ "updated": "2026-12-09T18:41:27Z",
+ "abstract": "Predicting the equilibrium properties of quantum many-body systems from its microscopic interactions is a fundamental problem. However, the best previous classical algorithms for general local Hamiltonians took exponential time to estimate the ground-state energy or the partition function. Here, we introduce a unified algorithm framework that can solve both problems in sub-exponential time and polynomial space. Our method tanslates them to trace of paired operators, which can be computed via linear-size tensor network contractions. For systems with extensive interaction strength, we estimate the partition function to inverse-polynomial relative error and provide a compact approximation to the Gibbs state at any fixed positive temperature. At zero temperature, we estimate the ground-state energy to within an arbitrarily small constant fraction of the total interaction strength and provide a compact description of a low-energy pure state, which refutes the quantum gap exponential-time hypothesis. Our framework also extends to a wide range of other physical tasks. Together, these results reshape our understanding of the classical simulability of quantum many-body systems.",
+ "comment": "55 pages, 7 figures, Comments are welcome!",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.15446",
+  "pdf": "https://arxiv.org/pdf/2612.15446",
+  "html": "https://arxiv.org/html/2612.15446"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-10T23:21:55.586Z",
+  "hook": "A classical algorithm can compute quantum ground states in sub-exponential time, refuting a key quantum complexity hypothesis.",
+  "tldr": [
+   "Researchers developed a classical framework to calculate ground-state energy and partition functions of quantum systems.",
+   "They mapped properties to traces of paired operators and evaluated them via linear-size tensor network contractions.",
+   "The method runs in sub-exponential time and polynomial space, providing evidence against the quantum gap exponential-time hypothesis."
+  ],
+  "whyItMatters": "It establishes that classical computers can simulate complex quantum matter far faster than previously believed, challenging core assumptions about quantum computing advantages.",
+  "eli5": "Imagine trying to find the lowest-energy arrangement of billions of interacting magnets. Physicists thought a normal computer would take an impossibly long exponential time to solve it, but this team found a shortcut that makes the math vastly quicker.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "local Hamiltonians",
+    "shortDef": "Mathematical operators describing total energy in quantum systems where particles interact only with near neighbors.",
+    "eli5Def": "The rulebook that calculates the total energy of a particle system based on how neighboring particles touch.",
+    "wikiTitle": "Hamiltonian (quantum mechanics)"
+   },
+   {
+    "term": "partition function",
+    "shortDef": "A statistical quantity encoding all thermodynamic properties of a physical system at thermal equilibrium.",
+    "eli5Def": "A master formula that summarizes every possible state a system can be in at a certain temperature.",
+    "wikiTitle": "Partition function (statistical mechanics)"
+   },
+   {
+    "term": "tensor network",
+    "shortDef": "A mathematical tool that decomposes high-dimensional quantum states into interconnected, smaller computational blocks.",
+    "eli5Def": "A way of breaking an impossibly huge math problem into a network of small, manageable puzzle pieces.",
+    "wikiTitle": "Tensor network"
+   },
+   {
+    "term": "Gibbs state",
+    "shortDef": "The equilibrium quantum state of a system held at a constant non-zero temperature.",
+    "eli5Def": "The natural, balanced arrangement of quantum particles when resting at a steady temperature.",
+    "wikiTitle": "Thermal state"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 60
+ }
+}

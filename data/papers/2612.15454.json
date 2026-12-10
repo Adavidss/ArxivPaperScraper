@@ -1,0 +1,76 @@
+{
+ "id": "2612.15454",
+ "version": 1,
+ "title": "Chiral tuning of the Tavis-Cummings model to protect geometric phases against dissipation",
+ "authors": [
+  {
+   "name": "Ali Martin Zynda"
+  },
+  {
+   "name": "Fernando C. Lombardo"
+  },
+  {
+   "name": "Paula I. Villar"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-09T18:46:01Z",
+ "updated": "2026-12-09T18:46:01Z",
+ "abstract": "The geometric phase of an open quantum system is usually fragile, since the environment tends to make it drift away from its unitary value. In the Jaynes-Cummings model, however, it has been observed that this does not happen when the atom and the cavity are on resonance, and the structural reason for it has remained unclear. In this work we look for that reason in a more general setting, with many identical emitters coupled to a cavity with a Kerr nonlinearity and interacting with each other through Ising and dipole-dipole terms. Each sector with a fixed number of excitations and a fixed total spin behaves like a chain, in which the bare energies depend quadratically on the number of excited emitters. Two conditions on the parameters are therefore enough to make all these energies equal, for any number of emitters, and the chain then acquires a chiral symmetry. The symmetry singles out a family of states that the dynamics never leaves, and on which the geometric phase can only be zero or $π$. We show that this remains true when the system loses energy to a zero-temperature environment. Dissipation deforms the trajectory and changes its speed, but it cannot take the state out of the protected family: it can only change when the phase jumps from one value to the other, or, for states with weight on several modes, remove some of the jumps. For states of the family built from a single pair of eigenstates with opposite energies, the jumps are only slightly shifted, and the open and closed phases are identical except in the short intervals between them. We confirm this with full master-equation simulations and work out the case of two emitters in detail, where it also becomes clear that the protection is lost for initial states outside the family.",
+ "comment": "17 pages, 5 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.15454",
+  "pdf": "https://arxiv.org/pdf/2612.15454",
+  "html": "https://arxiv.org/html/2612.15454"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-10T23:21:55.586Z",
+  "hook": "Tuning cavity parameters enforces chiral symmetry, locking geometric phases to 0 or π even against dissipation.",
+  "tldr": [
+   "Investigated geometric phase stability against open-system dissipation in generalized Tavis-Cummings models.",
+   "Enforced equal bare energies across emitter sectors to create an exact chiral symmetry chain.",
+   "Proved that zero-temperature dissipation deforms trajectory speed but confines the geometric phase to 0 or π."
+  ],
+  "whyItMatters": "Geometric phases are a promising foundation for fault-tolerant quantum computing, but environmental dissipation usually corrupts them; engineering structural symmetries protects them intrinsically.",
+  "eli5": "Think of moving a pendulum along a loop: usually, friction ruins the path and changes how it twists. By balancing the system's gears just right, the pendulum is trapped in a special track where its total twist can only ever be exactly 0 or 180 degrees.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Tavis-Cummings model",
+    "shortDef": "A model describing multiple two-level quantum emitters interacting with a single quantized cavity mode.",
+    "eli5Def": "A theoretical setup where several artificial atoms share and swap energy with a single trapped photon.",
+    "wikiTitle": "Tavis–Cummings model"
+   },
+   {
+    "term": "geometric phase",
+    "shortDef": "A phase shift acquired by a quantum state over a cyclic evolution depending solely on geometric path.",
+    "eli5Def": "An extra rotation a quantum state picks up based purely on the path it traveled, not how fast it moved.",
+    "wikiTitle": "Geometric phase"
+   },
+   {
+    "term": "chiral symmetry",
+    "shortDef": "An algebraic symmetry where a Hamiltonian anticommutes with an operator, pairing eigenvalues symmetrically.",
+    "eli5Def": "A special balance in a system's equations that guarantees every positive energy level has a negative twin.",
+    "wikiTitle": "Chiral symmetry"
+   },
+   {
+    "term": "Kerr nonlinearity",
+    "shortDef": "An optical effect where the refractive index depends quadratically on the electric field intensity.",
+    "eli5Def": "A material property where photons interact with each other instead of passing straight through.",
+    "wikiTitle": "Kerr effect"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

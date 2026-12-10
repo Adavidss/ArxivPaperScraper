@@ -1,0 +1,79 @@
+{
+ "id": "2612.15452",
+ "version": 1,
+ "title": "Unconditional quantum advantage at the Razborov-Smolensky frontier",
+ "authors": [
+  {
+   "name": "Libor Caha"
+  },
+  {
+   "name": "Xavier Coiteux-Roy"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.CC"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-09T18:45:03Z",
+ "updated": "2026-12-09T18:45:03Z",
+ "abstract": "Constant-depth quantum circuits can solve relation problems that their classical counterparts provably cannot solve. Until now, the strongest complexity-theoretic separation for $QNC^0$-circuits was against $AC^0$, the class of constant-depth, polynomial-size classical circuits composed of unbounded fan-in AND and OR gates, as well as NOT gates. The classical lower bounds in all demonstrations of that separation rely on random restrictions and switching lemmas. Here we extend these separations to $AC^0[p]$, the class obtained by augmenting $AC^0$ with unbounded fan-in $MOD_p$ gates. In a first result, we give, for each prime $p$, a relation problem that $QNC^0$-circuits over a fixed finite gate set can solve with probability at least 99/100, but that cannot be solved by $AC^0[p]$-circuits with probability at least 2/3. The validity of a proposed solution can nevertheless be checked in $AC^0[p]$. The classical hardness is proven by deriving a contradiction with the fundamental lower bound by Razborov-Smolensky that $MOD_6$ cannot be approximated by $AC^0[p]$-circuits for any prime $p$. In a second result, we apply the polynomial-approximation method behind this lower bound. Using known fault-tolerant techniques, this yields a separation between $AC^0[2]$ and noisy 2D-local $QNC^0$-circuits. Since no lower bounds comparable to those of Razborov-Smolensky are known for even slightly stronger models such as $AC^0[6]$, extending this unconditional quantum advantage to such models will require a breakthrough in classical circuit complexity.",
+ "comment": "32 pages, 2 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.15452",
+  "pdf": "https://arxiv.org/pdf/2612.15452",
+  "html": "https://arxiv.org/html/2612.15452"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-10T23:21:55.586Z",
+  "hook": "Constant-depth quantum circuits achieve unconditional separation against AC⁰[p] circuits augmented with MOD_p gates.",
+  "tldr": [
+   "Extended unconditional quantum circuit advantage beyond AC⁰ to classical circuits with MOD_p gates (AC⁰[p]).",
+   "Constructed a relation problem solvable by shallow QNC⁰ circuits with ≥99% success but <2/3 for AC⁰[p].",
+   "Applied the Razborov-Smolensky lower bound to separate AC⁰[2] from noisy 2D-local QNC⁰ circuits."
+  ],
+  "whyItMatters": "Proving quantum computers beat classical computers usually relies on unproven conjectures; this demonstrates an ironclad, unconditional quantum speedup against a significantly stronger class of classical circuits.",
+  "eli5": "Computer scientists want hard proof—not just guesses—that quantum computers can solve puzzles classical computers cannot. This paper proves shallow quantum circuits beat classical circuits that have built-in counting tricks, hitting the theoretical limit of current math.",
+  "keyNumbers": [
+   {
+    "value": "99/100",
+    "label": "Quantum success probability",
+    "context": "The minimum success probability achieved by QNC⁰ circuits solving the relation problem."
+   },
+   {
+    "value": "2/3",
+    "label": "Classical success bound",
+    "context": "The upper bound on probability for classical AC⁰[p] circuits attempting to solve the same problem."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "QNC⁰",
+    "shortDef": "The class of constant-depth quantum circuits built with quantum gates of bounded fan-in.",
+    "eli5Def": "Ultra-fast, shallow quantum circuits whose total running time does not grow even if you add more input bits.",
+    "wikiTitle": "QNC"
+   },
+   {
+    "term": "AC⁰[p]",
+    "shortDef": "Constant-depth classical circuits of unbounded fan-in AND, OR, NOT, and modulo-p counting gates.",
+    "eli5Def": "Shallow classical computer chips that can check logic gates and count in multiples of a prime number p.",
+    "wikiTitle": "AC0"
+   },
+   {
+    "term": "Razborov-Smolensky",
+    "shortDef": "A foundational theorem proving low-depth circuits with MOD_p gates cannot compute MOD_q for distinct primes.",
+    "eli5Def": "A famous mathematical proof showing that classical circuits using one prime number's counting trick cannot do another's.",
+    "wikiTitle": "Smolensky's theorem"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

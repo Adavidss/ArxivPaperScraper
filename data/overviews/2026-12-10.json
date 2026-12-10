@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T23:21:55.586Z",
+ "model": "gemini-flash-latest",
+ "headline": "Quantum Advantage Boundaries & Open System Control",
+ "summary": "Today's papers explore foundational limits and engineering frontiers in quantum science. Computational studies map the classical-quantum complexity boundary through shallow circuit separations and sub-exponential many-body algorithms, while open quantum system and photonic works target precise noise resilience, field entanglement detection, and integrated sources.",
+ "themes": [
+  {
+   "title": "Complexity Limits & Quantum Advantage",
+   "body": "Theoretical bounds are sharpened via unconditional quantum advantages against classical AC⁰[p] circuits and a sub-exponential classical framework challenging the quantum gap exponential-time hypothesis.",
+   "paperIds": [
+    "2612.15452",
+    "2612.15446"
+   ]
+  },
+  {
+   "title": "Dissipation, Symmetry & Measurement",
+   "body": "Analyses of open dynamics demonstrate how chiral symmetries protect geometric phases from dissipation, while squeezed quantum baths disrupt standard associations between photodetector clicks and underlying heat currents.",
+   "paperIds": [
+    "2612.15454",
+    "2612.15480"
+   ]
+  },
+  {
+   "title": "Quantum Optics & Analog Vacuum Protocols",
+   "body": "Photonic and fluid platforms target quantum field phenomena and interconnects, including vacuum entanglement probes in BECs and chip-integrated near-visible photon pair generation.",
+   "paperIds": [
+    "2612.15457",
+    "2612.15429"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "body": "Both papers tackle the boundary of classical simulability for quantum systems: one proves separations against classical circuit classes with MOD_p gates, while the other bounds classical hardness for equilibrium states.",
+   "paperIds": [
+    "2612.15452",
+    "2612.15446"
+   ]
+  },
+  {
+   "body": "Both investigate non-trivial open quantum system phenomena under reservoir engineering, examining how environment coupling—via chiral dissipation or squeezed baths—governs observable phases and currents.",
+   "paperIds": [
+    "2612.15454",
+    "2612.15480"
+   ]
+  }
+ ],
+ "paperIds": [
+  "2612.15480",
+  "2612.15457",
+  "2612.15454",
+  "2612.15452",
+  "2612.15446",
+  "2612.15429"
+ ]
+}

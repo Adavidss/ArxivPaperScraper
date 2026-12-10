@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T21:33:24.561Z",
+ "generatedAt": "2026-12-10T23:21:55.586Z",
  "suggestions": [
   {
    "name": "Sabre kais",
@@ -162,8 +162,8 @@
    "paperCount": 2
   },
   {
-   "name": "Tanuj Khattar",
-   "slug": "tanuj-khattar",
+   "name": "Subhashish Banerjee",
+   "slug": "subhashish-banerjee",
    "score": 3,
    "coAuthoredWith": [],
    "viaKeywords": [],
@@ -171,19 +171,19 @@
     "quant-ph"
    ],
    "paperIds": [
-    "2612.13694",
-    "2611.21578",
-    "2610.23832"
+    "2612.15480",
+    "2611.26523",
+    "2610.40612"
    ],
    "recentTitles": [
-    "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
-    "Resolving and Suppressing Temporally Correlated Noise in Quantum Error Correction"
+    "How squeezing shapes the relations between heat, spin, and photocurrents in open quantum systems",
+    "Hamiltonian Stabilization of the Two-Photon Dicke Model"
    ],
    "paperCount": 3
   },
   {
-   "name": "Ryan Babbush",
-   "slug": "ryan-babbush",
+   "name": "Fernando C. Lombardo",
+   "slug": "fernando-c-lombardo",
    "score": 3,
    "coAuthoredWith": [],
    "viaKeywords": [],
@@ -191,13 +191,13 @@
     "quant-ph"
    ],
    "paperIds": [
-    "2612.13694",
-    "2611.21578",
-    "2610.23832"
+    "2612.15454",
+    "2611.17295",
+    "2610.40624"
    ],
    "recentTitles": [
-    "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
-    "Resolving and Suppressing Temporally Correlated Noise in Quantum Error Correction"
+    "Chiral tuning of the Tavis-Cummings model to protect geometric phases against dissipation",
+    "Traces of Vacuum Squeezing: A Superconducting Transmission-Line Analogue of Cosmological Particle Creation"
    ],
    "paperCount": 3
   }

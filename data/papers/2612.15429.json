@@ -1,0 +1,109 @@
+{
+ "id": "2612.15429",
+ "version": 1,
+ "title": "Nonlinear sources of single photons at near-visible wavelengths using small cross-section silicon nitride waveguides",
+ "authors": [
+  {
+   "name": "Matteo Sanna"
+  },
+  {
+   "name": "Alessio Baldazzi"
+  },
+  {
+   "name": "Nicolò Broseghini"
+  },
+  {
+   "name": "Gioele Piccoli"
+  },
+  {
+   "name": "Elena Nieto Hernández"
+  },
+  {
+   "name": "Mher Ghulinyan"
+  },
+  {
+   "name": "Stefano Azzini"
+  },
+  {
+   "name": "Lorenzo Pavesi"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "physics.optics"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-09T18:30:00Z",
+ "updated": "2026-12-09T18:30:00Z",
+ "abstract": "We demonstrate the generation of correlated photon pairs at near-visible wavelengths around 780 nm via spontaneous four-wave mixing in 140 nm-thick silicon nitride waveguides fabricated by low-pressure chemical vapour deposition and patterned by optical lithography. We compare a spiral waveguide and a racetrack microresonator fabricated on the same chip. The microresonator, featuring a loaded quality factor of approximately $3.65 \\times 10^4$, achieves an on-chip pair generation rate of approximately 1 MHz at a coupled pump power of 8.6 mW, corresponding to a maximum coincidence-to-accidental ratio of about 2.4. At a coupled pump power of ca. 5.5 mW, we measure a heralded second-order autocorrelation function at zero delay of about $0.7$, demonstrating a clear anti-bunching regime. This work assesses near-visible generation of single photons in small cross-section silicon nitride waveguides. Under the investigated conditions, residual pump-laser emission, rather than Raman scattering in the material, is identified as the dominant limit to performance, highlighting pump spectral purity and filtering as crucial aspects for future improvements.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.15429",
+  "pdf": "https://arxiv.org/pdf/2612.15429",
+  "html": "https://arxiv.org/html/2612.15429"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.15429v1/setup3.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-10T23:21:55.586Z",
+  "hook": "Chip-scale silicon nitride microresonators produce 1 MHz photon pairs near 780 nm, key for atomic quantum memories.",
+  "tldr": [
+   "Tested 140 nm-thick silicon nitride waveguides to produce near-visible single-photon pairs via four-wave mixing.",
+   "Fabricated both spiral waveguides and racetrack microresonators using standard optical lithography on a single chip.",
+   "Achieved a 1 MHz pair generation rate and demonstrated anti-bunching with g2(0) around 0.7 at 5.5 mW pump power."
+  ],
+  "whyItMatters": "Generating single photons at 780 nm on a scalable chip is essential for interfacing integrated photonic circuits directly with rubidium-based quantum memories and atomic repeaters.",
+  "eli5": "Scientists etched microscopic racetracks on a chip to split light beams into pairs of single photons. These tiny light packets are tuned to the exact color needed to interact with atomic quantum memories.",
+  "keyNumbers": [
+   {
+    "value": "780 nm",
+    "label": "operating wavelength",
+    "context": "near-visible wavelength target for pair generation"
+   },
+   {
+    "value": "140 nm",
+    "label": "waveguide thickness",
+    "context": "thickness of the silicon nitride waveguides"
+   },
+   {
+    "value": "1 MHz",
+    "label": "pair generation rate",
+    "context": "on-chip photon pair rate at 8.6 mW pump power"
+   },
+   {
+    "value": "0.7",
+    "label": "g2(0) value",
+    "context": "heralded second-order autocorrelation at 5.5 mW pump power"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "spontaneous four-wave mixing",
+    "shortDef": "A nonlinear optical process where two pump photons annihilate to create a pair of correlated daughter photons.",
+    "eli5Def": "A quantum trick where a material destroys two identical laser photons to birth a twin pair of new photons.",
+    "wikiTitle": "Four-wave mixing"
+   },
+   {
+    "term": "microresonator",
+    "shortDef": "A tiny on-chip structure that traps and recirculates light to boost optical interactions.",
+    "eli5Def": "A miniature racetrack for light that loops beams around to make them interact more strongly.",
+    "wikiTitle": "Optical ring resonators"
+   },
+   {
+    "term": "anti-bunching",
+    "shortDef": "A quantum phenomenon where photons emit one by one rather than clumping together, measured by g2(0) < 1.",
+    "eli5Def": "Proof that light is coming out as strictly single, isolated particles rather than in clumps.",
+    "wikiTitle": "Photon antibunching"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 50
+ }
+}

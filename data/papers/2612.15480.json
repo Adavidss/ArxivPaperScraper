@@ -1,0 +1,78 @@
+{
+ "id": "2612.15480",
+ "version": 1,
+ "title": "How squeezing shapes the relations between heat, spin, and photocurrents in open quantum systems",
+ "authors": [
+  {
+   "name": "Debopriyo Ghosh"
+  },
+  {
+   "name": "Devvrat Tiwari"
+  },
+  {
+   "name": "Subhashish Banerjee"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.mes-hall",
+  "cond-mat.stat-mech"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-09T18:56:49Z",
+ "updated": "2026-12-09T18:56:49Z",
+ "abstract": "Heat and spin currents are central to quantum thermodynamics and transport, but they are expectation values of the system state, not what an experiment records. A detector monitoring the environment instead records quanta, whose statistics are given by full counting statistics (FCS). We compare heat and spin currents with the currents measured by photodetection of the bath, and derive exact relations between them. We study a driven qubit and two coupled qubits in local squeezed thermal baths, and two qubits decaying collectively into a common squeezed bath. In all models the heat current into a qubit is half its frequency times its spin current, unless a drive stores energy. In a squeezed bath, counting each emission and absorption of the qubit as a click is not physical as the no-click probability turns negative and conditional states leave the Bloch ball, although the average current looks reasonable. A consistent unraveling counts Bogoliubov quanta, which an ideal detector registers after a phase-sensitive amplifier removes the squeezing. With it we obtain the FCS, homodyne currents, and exact relations between photocurrent and spin current, valid at all times. Without squeezing the detector counts the spin current exactly; with squeezing a photocurrent persists even when no heat flows, so its sign does not reveal the direction of heat flow. For a common bath, the inter-qubit current is invisible to the detectors, and a dark pair state reduces the photocurrent below half its independent-qubit value. For a spin-boson bath with memory, heat and spin currents stay proportional, but a negative decay rate prevents a standard photocurrent.",
+ "comment": "33 pages and 12 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.15480",
+  "pdf": "https://arxiv.org/pdf/2612.15480",
+  "html": "https://arxiv.org/html/2612.15480"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-10T23:21:55.586Z",
+  "hook": "In squeezed quantum baths, standard photon clicks fail physically, masking true heat and spin currents.",
+  "tldr": [
+   "Compared theoretical heat and spin currents to actual photodetector clicks in squeezed quantum environments.",
+   "Modeled driven and coupled qubits unraveling Bogoliubov quanta via phase-sensitive amplification.",
+   "Found that squeezing preserves a photocurrent even when zero heat flows, decoupling its sign from heat direction."
+  ],
+  "whyItMatters": "Quantum heat engines rely on tracking energy flow via light detectors, but squeezing the bath distorts detector signals so severely that clicks no longer reveal which way heat is moving.",
+  "eli5": "Imagine trying to count cars passing by to measure traffic, but looking through funhouse mirrors that clone and flip them. Normal detectors get confused by quantum 'squeezing', so physicists must measure special hybrid particles instead to see real heat flow.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "squeezed thermal baths",
+    "shortDef": "Heat reservoirs where quantum noise is reduced in one observable at the expense of its partner.",
+    "eli5Def": "A heat bath where uncertainty is squished flat in one direction and stretched tall in another.",
+    "wikiTitle": "Squeezed states of light"
+   },
+   {
+    "term": "full counting statistics",
+    "shortDef": "A framework describing the complete probability distribution of transferred quantum particles.",
+    "eli5Def": "A complete tally of how often particles jump across a boundary, including all fluctuations.",
+    "wikiTitle": "Full counting statistics"
+   },
+   {
+    "term": "Bogoliubov quanta",
+    "shortDef": "Quasiparticles formed by mixing creation and annihilation operators in quantum systems.",
+    "eli5Def": "Hybrid particles that combine regular particles and anti-particles to describe complex environments simply.",
+    "wikiTitle": "Bogoliubov transformation"
+   },
+   {
+    "term": "Bloch ball",
+    "shortDef": "The geometric representation of all possible pure and mixed states of a two-level qubit.",
+    "eli5Def": "A solid 3D sphere that maps every possible state a single quantum bit can be in.",
+    "wikiTitle": "Bloch sphere"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

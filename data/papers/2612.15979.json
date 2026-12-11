@@ -1,0 +1,77 @@
+{
+ "id": "2612.15979",
+ "version": 1,
+ "title": "Exact Simulation of the SABR Model: The General Case",
+ "authors": [
+  {
+   "name": "Haodong Gao"
+  },
+  {
+   "name": "Siyi Wang"
+  }
+ ],
+ "categories": [
+  "q-fin.RM",
+  "q-fin.CP",
+  "q-fin.MF"
+ ],
+ "primaryCategory": "q-fin.RM",
+ "published": "2026-12-10T01:44:26Z",
+ "updated": "2026-12-10T01:44:26Z",
+ "abstract": "The stochastic alpha-beta-rho (SABR) model is widely used in interest rate and foreign exchange markets, where practitioners rely on Monte Carlo simulation for risk management and model calibration. The exact simulation of the SABR model has remained an open problem for over two decades since its introduction by Hagan et al. (2002). Cai et al. (2017) proposed an exact simulation method when the elasticity $β=1$ or the correlation $ρ=0$; otherwise, their method serves as an interesting approximation. In this paper, we provide a complete solution to this problem by developing an exact simulation method under general parameter settings, with either the absorbing or the reflecting boundary condition at zero. We construct a Fourier-Laplace transform of the conditional distribution function required for sampling and derive an exact formula for the resulting transform by solving a second-order linear ordinary differential equation (ODE). We quantify various sources of error that are conventionally treated as negligible in the exact simulation literature, and theoretically show that their combined effect can be easily made arbitrarily small. The numerical experiments demonstrate that our method outperforms other competing simulation methods when the exact simulation of the SABR model has previously been unavailable.",
+ "comment": "33 pages, 1 figure, 3 tables",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.15979",
+  "pdf": "https://arxiv.org/pdf/2612.15979",
+  "html": "https://arxiv.org/html/2612.15979"
+ },
+ "source": "follow",
+ "matchedKeywords": [
+  "SABRE"
+ ],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-11T23:50:57.293Z",
+  "hook": "Researchers crack the exact simulation of the widely used SABR financial model after a 20-year open problem.",
+  "tldr": [
+   "Derived an exact Monte Carlo simulation algorithm for the SABR model under general parameters and boundary conditions.",
+   "Constructed a Fourier-Laplace transform of the conditional distribution by solving a second-order linear ODE.",
+   "Demonstrated the method outperforms existing approximations while making discretization errors arbitrarily small."
+  ],
+  "whyItMatters": "The SABR model underpins trillions of dollars in interest-rate and foreign-exchange options; eliminating simulation bias directly improves financial risk management.",
+  "eli5": "Imagine trying to predict where a bouncing ball lands, but earlier tools had to take rough guesses that drifted off over time. The researchers found the exact mathematical formula for the bounces, letting computers simulate the path without any time-stepping drift.",
+  "keyNumbers": [
+   {
+    "value": "20 years",
+    "label": "Open problem duration",
+    "context": "Exact simulation of the SABR model remained unsolved since Hagan et al. introduced it in 2002."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "SABR model",
+    "shortDef": "A stochastic volatility model widely used to price financial derivatives in interest rate and FX markets.",
+    "eli5Def": "A standard financial math model that tracks how prices wiggle and how the wiggles themselves change over time.",
+    "wikiTitle": "SABR volatility model"
+   },
+   {
+    "term": "Exact simulation",
+    "shortDef": "Sampling from a continuous-time process at target dates without time-discretization errors.",
+    "eli5Def": "Simulating a future value directly in one leap without having to approximate small steps along the way.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Fourier-Laplace transform",
+    "shortDef": "An integral transform combining Fourier and Laplace methods to solve differential equations.",
+    "eli5Def": "A mathematical lens that turns hard calculus equations into simpler algebraic problems.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

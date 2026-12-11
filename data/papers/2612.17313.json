@@ -1,0 +1,148 @@
+{
+ "id": "2612.17313",
+ "version": 1,
+ "title": "Three-dimensional coherent transport of neutral-atom qubit arrays",
+ "authors": [
+  {
+   "name": "Yu-Cheng Duan"
+  },
+  {
+   "name": "Huai-Fei Liang"
+  },
+  {
+   "name": "Zi-Feng Li"
+  },
+  {
+   "name": "Hao-Nan Lin"
+  },
+  {
+   "name": "Zhou-Chen Deng"
+  },
+  {
+   "name": "Qi Zhang"
+  },
+  {
+   "name": "Xiang-Can Cheng"
+  },
+  {
+   "name": "You Li"
+  },
+  {
+   "name": "Tai-Ran Hu"
+  },
+  {
+   "name": "Le-Tian Zheng"
+  },
+  {
+   "name": "Yi-Chen Zhu"
+  },
+  {
+   "name": "Tian-Cheng Zhang"
+  },
+  {
+   "name": "Qian Tan"
+  },
+  {
+   "name": "Jun Rui"
+  },
+  {
+   "name": "Rui Lin"
+  },
+  {
+   "name": "Ming-Cheng Chen"
+  },
+  {
+   "name": "Yu-Hao Deng"
+  },
+  {
+   "name": "Chao-Yang Lu"
+  },
+  {
+   "name": "Jian-Wei Pan"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "physics.atom-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-10T18:56:29Z",
+ "updated": "2026-12-10T18:56:29Z",
+ "abstract": "The ability to physically move qubits while preserving their quantum states is a defining feature of neutral-atom quantum processors, enabling dynamically reconfigurable quantum interactions and circuits. Yet coherent transport has so far been confined to a single focal plane, where routing congestion and a finite field of view limit scaling. Here we demonstrate coherent out-of-plane qubit transport and programmable, parallel three-dimensional reconfiguration of neutral-atom arrays. These capabilities are enabled by a new hologram generation framework that reduces target-phase errors by a factor of 44 relative to existing phase-controlled methods while synthesizing holograms in realtime. We demonstrate the versatility of this approach across both alkali and alkaline-earth atomic platforms. In 87Rb arrays trapped in non-magic-wavelength tweezers, we establish coherent axial transport of the qubits and retain 98.5% of the echo contrast over a cumulative distance of 30 μm. In 88Sr arrays, we demonstrate dense three-dimensional structure assembly, parallel interlayer block permutations with per-atom retention probabilities above 99.8%, and layer-selective state manipulation with success probabilities above 95%. Together, these results lay the groundwork for neutral-atom array experiments beyond planar architectures.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.17313",
+  "pdf": "https://arxiv.org/pdf/2612.17313",
+  "html": "https://arxiv.org/html/2612.17313"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.17313v1/main-fig1-final-20261209.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-11T23:50:57.293Z",
+  "hook": "Neutral-atom qubits stepped into the third dimension, moving 30 μm axially while retaining 98.5% of quantum coherence.",
+  "tldr": [
+   "Achieved coherent out-of-plane transport and 3D parallel reconfiguration of neutral-atom qubit arrays.",
+   "Developed a real-time hologram generation method that cut phase errors 44-fold across Rb and Sr platforms.",
+   "Demonstrated 99.8% atom retention across 3D interlayer moves and over 95% layer-selective manipulation fidelity."
+  ],
+  "whyItMatters": "Neutral-atom quantum computers have long been trapped in 2D sheets, limiting how many qubits can interact without gridlock. Breaking into 3D unlocks massive scaling and flexible qubit routing without destroying fragile quantum states.",
+  "eli5": "Neutral-atom computers usually line up atoms on a flat table, which gets crowded fast. Scientists used ultrafast laser holograms to lift, move, and stack atoms like a multi-story building without disturbing their delicate quantum data.",
+  "keyNumbers": [
+   {
+    "value": "44x",
+    "label": "phase error reduction",
+    "context": "Target-phase error improvement relative to existing methods using the new hologram generation framework."
+   },
+   {
+    "value": "98.5%",
+    "label": "echo contrast retention",
+    "context": "Quantum coherence preserved in 87Rb arrays over a 30-micrometer cumulative vertical move."
+   },
+   {
+    "value": ">99.8%",
+    "label": "per-atom retention",
+    "context": "Probability of keeping an 88Sr atom during parallel interlayer block permutations."
+   },
+   {
+    "value": ">95%",
+    "label": "layer-selective success rate",
+    "context": "State manipulation accuracy targeting specific 3D layers in 88Sr arrays."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "neutral-atom qubit",
+    "shortDef": "A quantum bit encoded in the internal energy states of an uncharged atom held by light.",
+    "eli5Def": "A single atom without an electric charge, held still by laser beams to store quantum bits.",
+    "wikiTitle": "Neutral atom quantum computer"
+   },
+   {
+    "term": "optical tweezers",
+    "shortDef": "Tightly focused laser beams that trap and move microscopic neutral particles.",
+    "eli5Def": "Tractor beams of light that can hold and move individual atoms.",
+    "wikiTitle": "Optical tweezers"
+   },
+   {
+    "term": "coherent transport",
+    "shortDef": "Moving physical qubits without destroying their delicate quantum superpositions.",
+    "eli5Def": "Moving a quantum particle from point A to point B without spilling its fragile quantum information.",
+    "wikiTitle": null
+   },
+   {
+    "term": "echo contrast",
+    "shortDef": "A measure of how well a quantum state survives noise after a reversal sequence.",
+    "eli5Def": "A test score showing how pure and undisturbed a quantum memory remains over time.",
+    "wikiTitle": "Spin echo"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 55
+ }
+}

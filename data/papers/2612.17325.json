@@ -1,0 +1,86 @@
+{
+ "id": "2612.17325",
+ "version": 1,
+ "title": "An efficient quantum Fourier transform over the symmetric group",
+ "authors": [
+  {
+   "name": "Joel Rajakumar"
+  },
+  {
+   "name": "Dikshant Rathore"
+  },
+  {
+   "name": "Leo Zhou"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-10T18:58:45Z",
+ "updated": "2026-12-10T18:58:45Z",
+ "abstract": "We construct an explicit circuit implementation of the quantum Fourier transform (QFT) over the symmetric group $S_n$ using $\\widetilde{O}(n^{5/2})$ one- and two-qubit gates and $\\widetilde{O}(n)$ qubits. This improves upon the prior state of the art using $\\widetilde{O}(n^{3})$ gates by Bruinsma, Grinko, and Ozols (2026) via the inductive construction of Beals (STOC 1997). Our reduction in gate complexity is achieved via replacing the $O(n)$-step inner loop in the Beals-type construction that uncomputes an ancilla register by an $O(n^{1/2})$-step oblivious amplitude amplification protocol. To facilitate future implementation and improvement, we compute logical resource estimates for the QFT over $S_n$ at arbitrary $n$ in an open-source repository, and we identify the dominant constant factor costs.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.17325",
+  "pdf": "https://arxiv.org/pdf/2612.17325",
+  "html": "https://arxiv.org/html/2612.17325"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-11T23:50:57.293Z",
+  "hook": "A new quantum Fourier transform over the symmetric group cuts gate complexity from O~(n³) down to O~(n^2.5).",
+  "tldr": [
+   "Designed an explicit circuit for the quantum Fourier transform over the symmetric group S_n.",
+   "Replaced an O(n)-step inner uncomputation loop with O(n^(1/2))-step oblivious amplitude amplification.",
+   "Achieved O~(n^(5/2)) gates using O~(n) qubits and published open-source logical resource estimates."
+  ],
+  "whyItMatters": "Efficient group-theoretic quantum Fourier transforms are central subroutines for tackling non-Abelian hidden subgroup problems like graph isomorphism.",
+  "eli5": "Sorting and reshuffling items into every possible arrangement gets astronomically hard as item counts grow. This work speeds up a quantum computer's way of analyzing all permutations by shaving a full square-root factor off an inner bottleneck step.",
+  "keyNumbers": [
+   {
+    "value": "O~(n^(5/2))",
+    "label": "Gate complexity",
+    "context": "The new gate complexity achieved for the QFT over the symmetric group S_n."
+   },
+   {
+    "value": "O~(n^3)",
+    "label": "Previous gate complexity",
+    "context": "The prior state-of-the-art gate count established by Bruinsma, Grinko, and Ozols."
+   },
+   {
+    "value": "O~(n)",
+    "label": "Qubit count",
+    "context": "The qubit requirement for the proposed circuit."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Symmetric group",
+    "shortDef": "The group whose elements are all permutations of n elements, denoted S_n.",
+    "eli5Def": "The math collection of all possible ways to shuffle a deck of n cards.",
+    "wikiTitle": "Symmetric group"
+   },
+   {
+    "term": "Quantum Fourier transform",
+    "shortDef": "The quantum analogue of the discrete Fourier transform operating over quantum state amplitudes.",
+    "eli5Def": "A quantum algorithm that exposes hidden repeating patterns inside a quantum state.",
+    "wikiTitle": "Quantum Fourier transform"
+   },
+   {
+    "term": "Oblivious amplitude amplification",
+    "shortDef": "A quantum technique that amplifies the success probability of a sub-circuit without knowing the target state.",
+    "eli5Def": "A quantum trick that boosts the likelihood of success for a step without needing to measure what is inside.",
+    "wikiTitle": "Amplitude amplification"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 50
+ }
+}

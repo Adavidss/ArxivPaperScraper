@@ -1,0 +1,99 @@
+{
+ "id": "2612.17341",
+ "version": 1,
+ "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
+ "authors": [
+  {
+   "name": "Lille Børresen"
+  },
+  {
+   "name": "Zhenyao Jiang"
+  },
+  {
+   "name": "Rowena Davies"
+  },
+  {
+   "name": "Shijie Zhu"
+  },
+  {
+   "name": "Ishaan Lohia"
+  },
+  {
+   "name": "Caterina Ducati"
+  },
+  {
+   "name": "Jeremy J. Baumberg"
+  },
+  {
+   "name": "Rakesh Arul"
+  }
+ ],
+ "categories": [
+  "cond-mat.mes-hall",
+  "cond-mat.mtrl-sci",
+  "physics.optics",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.mes-hall",
+ "published": "2026-12-10T18:59:51Z",
+ "updated": "2026-12-10T18:59:51Z",
+ "abstract": "Anti-Stokes photoluminescence (asPL) from colloidal semiconductor quantum dots (QDs), where light appears at higher photon energy than an optical pump, has application in upconversion light harvesting, optical cooling, and sub-bandgap LED pumping. This phenomenon is important for both technological applications and fundamental understanding of QD defect states and photophysics. Plasmonic nanocavities elicit unconventional optical behaviours from QDs, due to their extreme optical field confinement. Here, CdSe/CdS core/shell QDs embedded in plasmonic nanocavities display asPL for pump photons detuned up to 400 meV below the QD exciton. Such large anti-Stokes shifts are rarely observed. A narrow excitation resonance at 360 meV below the exciton, a linear power dependence, and a shorter prompt decay than Stokes PL (sPL) support a surface-state-assisted pathway to emissive trion-like configurations. Bright and dim asPL populations have comparable mean photon delays, indicating that fluctuations primarily modulate access to the emitting state. We propose a cycle in which charge priming enables sub-gap absorption and near-band-edge recombination, while non-equilibrium interfacial processes supply the energy required for repeated emission. Exciton-polariton signatures and correlated enhancement of asPL and ligand Raman scattering further reveal the influence of the local nanocavity environment. These results provide a route to probe individual sub-gap pathways and explore selective optical access to charged QD states for quantum technologies and optoelectronics.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.17341",
+  "pdf": "https://arxiv.org/pdf/2612.17341",
+  "html": "https://arxiv.org/html/2612.17341"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-11T23:50:57.293Z",
+  "hook": "Quantum dots inside plasmonic nanocavities emit higher-energy light when pumped up to 400 meV below their bandgap.",
+  "tldr": [
+   "Demonstrated large anti-Stokes photoluminescence from colloidal quantum dots inside plasmonic nanocavities.",
+   "Identified a narrow 360 meV resonance and linear power dependence pointing to surface-state-assisted trion formation.",
+   "Showed that nanocavity field confinement and interface dynamics supply energy for repeated sub-bandgap photon emission."
+  ],
+  "whyItMatters": "Converting low-energy photons into higher-energy light without high optical powers enables more efficient solar harvesting, nanoscale optical cooling, and better quantum emitters.",
+  "eli5": "Normally, glowing objects only spit out light with less energy than what you shone on them. Here, tiny metal traps help nanocrystals absorb low-energy light and shoot out higher-energy light by borrowing energy from surface states.",
+  "keyNumbers": [
+   {
+    "value": "400 meV",
+    "label": "Max anti-Stokes detuning",
+    "context": "Pump photons were tuned up to 400 meV below the quantum dot exciton energy."
+   },
+   {
+    "value": "360 meV",
+    "label": "Excitation resonance",
+    "context": "A sharp resonance observed 360 meV below the exciton energy linked to trion-like states."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Anti-Stokes photoluminescence",
+    "shortDef": "Light emission where emitted photons have higher energy than the absorbed excitation photons.",
+    "eli5Def": "A rare process where a material absorbs dim, low-energy light and shines back higher-energy light.",
+    "wikiTitle": "Photoluminescence"
+   },
+   {
+    "term": "Trion",
+    "shortDef": "A localized quasiparticle composed of three charged carriers: two electrons and a hole, or vice versa.",
+    "eli5Def": "A trio of electric charges bound together inside a semiconductor.",
+    "wikiTitle": "Trion (physics)"
+   },
+   {
+    "term": "Plasmonic nanocavity",
+    "shortDef": "A nanoscale metallic structure that confines optical electromagnetic fields beyond the diffraction limit.",
+    "eli5Def": "A microscopic metal chamber that squeezes light into ultra-tight spaces to boost interactions with matter.",
+    "wikiTitle": "Plasmonics"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

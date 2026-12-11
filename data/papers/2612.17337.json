@@ -1,0 +1,80 @@
+{
+ "id": "2612.17337",
+ "version": 1,
+ "title": "Quantum dynamics of repeated Gutzwiller projection",
+ "authors": [
+  {
+   "name": "Rui Wang"
+  },
+  {
+   "name": "Elio J. König"
+  },
+  {
+   "name": "Wen-Han Kao"
+  }
+ ],
+ "categories": [
+  "cond-mat.str-el",
+  "cond-mat.stat-mech",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.str-el",
+ "published": "2026-12-10T18:59:38Z",
+ "updated": "2026-12-10T18:59:38Z",
+ "abstract": "Local occupancy constraints play a central role in strongly correlated electron systems, where they are conventionally enforced energetically by interactions. Here we introduce a Floquet circuit of spinful fermions in which the same constraint is enforced by Gutzwiller projection onto single occupancy after each period of brickwork hopping. The resulting nonunitary dynamics couples singlet filtering to spin exchange, selecting a Dicke state as the unique nondecaying state in each conserved magnetization sector. An exact solution of the one-magnon spectrum reveals mode-dependent exceptional points separating purely relaxational and damped oscillatory modes. Global SU(2) symmetry extends these exact modes across magnetization sectors, and analytical arguments near both unitary limits identify the slowest nonstationary modes within the descendant multiplets. Many-body numerical simulations further characterize the crossover from diffusive relaxation to damped oscillatory dynamics through the evolution of Dicke fidelity, spin correlations, and entanglement entropy. These results establish stroboscopically enforced occupancy constraints as a route to nonunitary dynamics of strongly entangled quantum many-body states, revealing the interplay of singlet filtering, diffusive relaxation, and SWAP-driven state recurrence and oscillations.",
+ "comment": "27 pages, 13 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.17337",
+  "pdf": "https://arxiv.org/pdf/2612.17337",
+  "html": "https://arxiv.org/html/2612.17337"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.17337v1/Fig_phase_diagram.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-11T23:50:57.293Z",
+  "hook": "Stroboscopic Gutzwiller projections selectively drive interacting quantum spins into stable, entangled Dicke states.",
+  "tldr": [
+   "Studied a Floquet circuit of spinful fermions subjected to periodic single-occupancy Gutzwiller projections.",
+   "Solved the one-magnon spectrum analytically, finding exceptional points that separate decay from damped oscillations.",
+   "Discovered the nonunitary dynamics act as a filter that preserves Dicke states as the sole nondecaying states."
+  ],
+  "whyItMatters": "Nonunitary measurement-like projections offer an engineered route to stabilize strongly entangled quantum states, bypassing traditional cooling or unitary circuit depth limitations.",
+  "eli5": "Imagine a room of dancers who are periodically checked: anyone dancing in pairs on the same spot is kicked out. Over time, this repeated filtering cleans out chaotic motion until only a synchronized, perfectly shared pattern remains.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Gutzwiller projection",
+    "shortDef": "An operator that removes configurations with double electron occupancy on any lattice site.",
+    "eli5Def": "A rule that forbids two particles from occupying the exact same spot at once.",
+    "wikiTitle": "Gutzwiller approximation"
+   },
+   {
+    "term": "Floquet circuit",
+    "shortDef": "A quantum circuit driven by periodic, time-dependent unitary operations or measurements.",
+    "eli5Def": "A quantum system whose operations repeat like a metronome.",
+    "wikiTitle": "Floquet theory"
+   },
+   {
+    "term": "Dicke state",
+    "shortDef": "An entangled quantum state of multiple two-level systems with fixed total excitation and permutation symmetry.",
+    "eli5Def": "A state where a group of quantum particles evenly and collectively share an excitation.",
+    "wikiTitle": "Dicke model"
+   },
+   {
+    "term": "Exceptional point",
+    "shortDef": "A spectral singularity in non-Hermitian systems where eigenvalues and eigenvectors coalesce.",
+    "eli5Def": "A tipping point in lossy physics where two different decay paths merge into one.",
+    "wikiTitle": "Exceptional point"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 60
+ }
+}

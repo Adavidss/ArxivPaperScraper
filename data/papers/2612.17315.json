@@ -1,0 +1,96 @@
+{
+ "id": "2612.17315",
+ "version": 1,
+ "title": "Optimal Verification of Graph States with Minimal Measurement Settings",
+ "authors": [
+  {
+   "name": "Chaoxu Li"
+  },
+  {
+   "name": "Yiwen Wu"
+  },
+  {
+   "name": "Zihao Li"
+  },
+  {
+   "name": "Huangjun Zhu"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-10T18:56:55Z",
+ "updated": "2026-12-10T18:56:55Z",
+ "abstract": "Efficient verification of graph states is crucial for quantum computation and networks. Two key figures of merit in verification are the number of copies and the number of measurement settings. The former scales inversely with the spectral gap, which cannot exceed $2/3$ for entangled graph states under separable measurements. We show that nonadaptive Pauli measurements attain this bound for every entangled graph state, and the bound $1/2$ with only $X$ and $Z$ measurements. This resolves two conjectures. At the maximum gap $2/3$, the minimum number of Pauli settings for entangled $n$-qubit graph states ranges from three to \\mbox{$2^{n-1}+1$}. Up to local Clifford transformations, the extremes are attained precisely by self-dual Calderbank--Shor--Steane states on the nonisolated qubits and Greenberger--Horne--Zeilinger states. For typical graph states, the minimum scales as $\\sqrt n$ with a sharp coefficient. Sacrificing a small fixed amount of gap, however, reduces the worst-case setting cost from exponential to linear. We also give polynomial-time algorithms for constructing linear-setting protocols, attaining the maximum gap for typical graph states and gap at least $1/3$ for all graph states.",
+ "comment": "8+33 pages and 3 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.17315",
+  "pdf": "https://arxiv.org/pdf/2612.17315",
+  "html": "https://arxiv.org/html/2612.17315"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-11T23:50:57.293Z",
+  "hook": "Mathematicians proved that simple Pauli measurements achieve the absolute speed limit for checking quantum graph states.",
+  "tldr": [
+   "Studied how to efficiently verify quantum graph states using minimal measurement settings and copies.",
+   "Proved bounds for separable Pauli measurements and analyzed extreme cases like CSS and GHZ states.",
+   "Showed the theoretical maximum spectral gap of 2/3 is always reachable, settling two open conjectures."
+  ],
+  "whyItMatters": "Validating multi-qubit entangled states quickly is a major bottleneck in quantum computing. Showing that simple, non-adaptive measurements achieve optimal efficiency dramatically cuts the testing overhead for quantum processors and networks.",
+  "eli5": "Imagine checking if a complex Lego build is assembled correctly without taking it all apart. Instead of trying every possible test, researchers proved you only need a handful of very simple, standardized checks to guarantee the structure is right.",
+  "keyNumbers": [
+   {
+    "value": "2/3",
+    "label": "maximum spectral gap",
+    "context": "The theoretical upper limit on verification efficiency achieved for every entangled graph state using nonadaptive Pauli measurements."
+   },
+   {
+    "value": "1/2",
+    "label": "two-basis spectral gap bound",
+    "context": "The optimal verification gap bound achieved using only Pauli X and Z measurements."
+   },
+   {
+    "value": "3 to 2^(n-1)+1",
+    "label": "measurement settings range",
+    "context": "The range of minimum Pauli measurement settings needed for n-qubit entangled graph states at maximum gap."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "graph state",
+    "shortDef": "A multi-qubit entangled quantum state represented by a mathematical network graph.",
+    "eli5Def": "A web of connected quantum particles where the connections describe how their information is tangled together.",
+    "wikiTitle": "Graph state"
+   },
+   {
+    "term": "spectral gap",
+    "shortDef": "Energy difference between ground and first excited state, determining verification speed.",
+    "eli5Def": "A score for how easily a test can spot the difference between the correct quantum state and an incorrect one.",
+    "wikiTitle": "Spectral gap"
+   },
+   {
+    "term": "Pauli measurements",
+    "shortDef": "Standard quantum measurements along the three primary spatial axes (X, Y, Z).",
+    "eli5Def": "The most basic, everyday measurements quantum physicists can perform on a qubit.",
+    "wikiTitle": "Pauli matrices"
+   },
+   {
+    "term": "GHZ state",
+    "shortDef": "A maximally entangled quantum state involving three or more subsystems.",
+    "eli5Def": "A group of particles linked so tightly that checking one instantly tells you the state of all the others.",
+    "wikiTitle": "Greenberger–Horne–Zeilinger state"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

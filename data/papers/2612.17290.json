@@ -1,0 +1,97 @@
+{
+ "id": "2612.17290",
+ "version": 1,
+ "title": "Edge-mediated quantum state transfer in Su-Schrieffer-Heeger chains: Resonance, scalability, and disorder compensation",
+ "authors": [
+  {
+   "name": "João V. Cordeiro"
+  },
+  {
+   "name": "Rafael Vieira"
+  },
+  {
+   "name": "Patrick J. de L. Barbosa"
+  },
+  {
+   "name": "Edgard P. M. Amorim"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-10T18:49:32Z",
+ "updated": "2026-12-10T18:49:32Z",
+ "abstract": "We investigate autonomous quantum state transfer between two external qubits coupled to a finite Su-Schrieffer-Heeger channel. From the exact finite-size spectrum, we derive an effective four-state Hamiltonian and establish conditions for perfect and pretty good state transfer. The fundamental resonance realizes a four-site perfect-state-transfer chain in the projected subspace. Along this resonance, an asymptotically length-independent transfer time at fixed dimerization requires exponentially increasing internal couplings. At fixed channel length, we derive an asymptotic upper bound of order $O(v^{-2-4/N})$ on the full-chain infidelity, where $N$ is the number of internal sites and $v=J_v/J_0$ is the ratio of the strong internal coupling to the reference external coupling. Reflection-correlated bond disorder can enhance fluctuations of the edge-mode splitting and degrade transfer more strongly than independent disorder despite edge-subspace stability. A realization-dependent static calibration of the external couplings restores the effective resonance without modifying internal bonds. For representative ensembles with $5$\\% internal-bond disorder, unconstrained calibration reduces mean population-transfer infidelity by more than three orders of magnitude relative to retiming alone, yielding ensemble-averaged qubit fidelities exceeding $0.999996$ with a fixed phase correction determined solely by channel length. We quantify control requirements and sensitivity to calibration errors, distinguishing active static compensation from passive topological protection.",
+ "comment": "Two columns, 24 pages, 8 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.17290",
+  "pdf": "https://arxiv.org/pdf/2612.17290",
+  "html": "https://arxiv.org/html/2612.17290"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.17290v1/Fig1.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-12T22:37:30.236Z",
+  "hook": "Static external calibration cuts quantum state transfer infidelity by over 1,000x across disordered Su-Schrieffer-Heeger chains.",
+  "tldr": [
+   "Analyzed autonomous state transfer between two qubits coupled via a finite Su-Schrieffer-Heeger topological chain.",
+   "Derived an effective four-state Hamiltonian and established resonance conditions for perfect and pretty good state transfer.",
+   "Demonstrated that static tuning of external couplings overcomes 5% internal disorder, yielding fidelities above 0.999996."
+  ],
+  "whyItMatters": "Connecting quantum processors across a chip requires clean communication channels that resist manufacturing imperfections. This work demonstrates near-perfect quantum state transfer without needing dynamic real-time controls.",
+  "eli5": "Sending a quantum message across a bumpy bridge usually scrambles it. By simply tuning the ramps at the bridge's entrances—without fixing the broken planks in the middle—the message crosses cleanly with 99.9996% accuracy.",
+  "keyNumbers": [
+   {
+    "value": "5%",
+    "label": "Internal-bond disorder",
+    "context": "Level of disorder simulated across the SSH chain couplings."
+   },
+   {
+    "value": "> 0.999996",
+    "label": "Ensemble-averaged fidelity",
+    "context": "Average qubit transfer fidelity achieved with static calibration and a fixed phase correction."
+   },
+   {
+    "value": "> 1000x",
+    "label": "Infidelity reduction",
+    "context": "Reduction in mean population-transfer infidelity compared to retiming alone."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Su-Schrieffer-Heeger",
+    "shortDef": "A 1D tight-binding lattice model with alternating hopping amplitudes exhibiting topological edge states.",
+    "eli5Def": "A line of atoms with alternating strong and weak bonds that can protect special states at its ends.",
+    "wikiTitle": "Su–Schrieffer–Heeger model"
+   },
+   {
+    "term": "quantum state transfer",
+    "shortDef": "The transmission of an arbitrary quantum state from one physical location to another across a network.",
+    "eli5Def": "Beaming a fragile quantum message intact from point A to point B through a chain of particles.",
+    "wikiTitle": null
+   },
+   {
+    "term": "infidelity",
+    "shortDef": "A measure of the error or discrepancy between an ideal quantum state and an actual quantum state.",
+    "eli5Def": "A score describing how much a transmitted quantum state was altered or corrupted.",
+    "wikiTitle": "Fidelity of quantum states"
+   },
+   {
+    "term": "dimerization",
+    "shortDef": "The alternation of strong and weak bond strengths along a periodic one-dimensional chain.",
+    "eli5Def": "Arranging connections in repeating strong-weak-strong-weak pairs along a line.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 55
+ }
+}

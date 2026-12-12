@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T22:37:30.236Z",
+ "model": "gemini-flash-latest",
+ "headline": "Advances in Quantum LDPC, Stability, and Simulation",
+ "summary": "Today's papers emphasize breakthroughs in fault-tolerant architecture, spanning statistical-mechanics decoders and physical spin-qubit shuttling for quantum LDPC codes. Concurrently, theoretical proofs establish robust thermal quantum phases, while novel classical algorithms drastically push the boundaries of simulating complex many-body dynamics.",
+ "themes": [
+  {
+   "title": "Quantum LDPC Codes: From Theory to Silicon",
+   "body": "Novel approaches bring qLDPC codes closer to viability, featuring a universal O(n) local inference decoder and realistic architectural blueprints for shuttling spin-qubit chips under correlated noise.",
+   "paperIds": [
+    "2612.17305",
+    "2612.17296"
+   ]
+  },
+  {
+   "title": "Topological and Thermal Robustness",
+   "body": "Rigorous demonstrations of quantum stability, showing that select qLDPC and 4D toric models survive non-zero temperatures, while SSH chains enable disorder-resilient state transfer.",
+   "paperIds": [
+    "2612.17294",
+    "2612.17290"
+   ]
+  },
+  {
+   "title": "Efficient Classical Many-Body Simulation",
+   "body": "Classical algorithms outmaneuver traditional limits, combining neural quantum states with Pauli propagation for 2D magnets and using coherent cores to model 95-qubit Willow circuits on a laptop.",
+   "paperIds": [
+    "2612.17286",
+    "2612.17283"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "body": "Both 2612.17305 and 2612.17294 bridge statistical physics and quantum error correction, using energy landscape dynamics and spacetime cluster expansions to address qLDPC stability and decoding.",
+   "paperIds": [
+    "2612.17305",
+    "2612.17294"
+   ]
+  }
+ ],
+ "paperIds": [
+  "2612.17305",
+  "2612.17296",
+  "2612.17294",
+  "2612.17290",
+  "2612.17286",
+  "2612.17283"
+ ]
+}

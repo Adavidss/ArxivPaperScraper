@@ -1,0 +1,88 @@
+{
+ "id": "2612.17283",
+ "version": 1,
+ "title": "Coherent-core simulation of out-of-time-order correlators",
+ "authors": [
+  {
+   "name": "Pablo Bermejo"
+  },
+  {
+   "name": "M. Cerezo"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-10T18:46:24Z",
+ "updated": "2026-12-10T18:46:24Z",
+ "abstract": "Here we use our recently introduced coherent-core simulation (CCS) framework to calculate first- and second-order out-of-time-order correlators (OTOCs) for the two-dimensional quantum circuits implemented on Google's Willow quantum processor [Nature 646, 825 (2025)]. Our approach is based on retaining quantum coherence within a subset of qubits selected according to their relevance to the correlator, while accounting for the influence of the remaining qubits through correlated stochastic fields. For the $40$-qubit first-order OTOCs, we achieve a signal-to-noise ratio (SNR) of $13.93$, outperforming Willow and previously reported classical simulations while reducing the reported classical runtime by a factor of $3000$ using only four CPU threads and $1.33$ GiB of memory. For the off-diagonal second-order OTOCs, we achieve an SNR of $8.20$, compared to $1.1$ and $3.9$ for the reported classical simulations and Willow, respectively. Furthermore, we reproduce the fluctuations of the $65$-qubit off-diagonal second-order OTOCs with an SNR of $2.24$ against the experimental data, in a regime for which a practical quantum advantage was claimed, despite the limitations of the original benchmarking protocol relying on finite Pauli averages. For the $95$-qubit Pauli-averaged first-order OTOCs, CCS achieves an SNR of $11.16$ against conventional Monte Carlo, compared with the reported experimental one of $3.5$, and $20.62$ against a statistically more precise reference. Our results challenge previous estimates of the computational cost of simulating higher-order OTOCs and motivate a reassessment of their use in establishing quantum advantage.",
+ "comment": "13+9 pages, 8+8 figures, 1+6 tables",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.17283",
+  "pdf": "https://arxiv.org/pdf/2612.17283",
+  "html": "https://arxiv.org/html/2612.17283"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-12T22:37:30.236Z",
+  "hook": "A classical laptop-level simulation beats Google Willow's SNR on 40-qubit OTOCs while running 3,000× faster.",
+  "tldr": [
+   "Simulated 1st- and 2nd-order out-of-time-order correlators for Google Willow 2D quantum circuits using coherent-core simulation.",
+   "Tracked quantum coherence only in core qubits while treating the remaining environment qubits as correlated random fields.",
+   "Surpassed Google Willow's experimental signal-to-noise ratio across 40 to 95 qubits, using just 4 CPU threads and 1.33 GiB RAM."
+  ],
+  "whyItMatters": "Claims of quantum advantage rely on quantum processors performing tasks that classical computers cannot tractably match. By beating hardware measurements on ordinary consumer hardware, this work pushes the frontier of classical capabilities and challenges whether these benchmarks truly prove quantum supremacy.",
+  "eli5": "When a quantum computer calculates information scrambling, it tracks every single particle completely. This team realized you only need full quantum rules for the key players in the center, while treating the background crowd with smart statistical noise, letting a normal laptop beat a massive quantum machine.",
+  "keyNumbers": [
+   {
+    "value": "3000x",
+    "label": "runtime reduction",
+    "context": "Classical speedup achieved for 40-qubit first-order OTOCs compared to prior classical runs."
+   },
+   {
+    "value": "1.33 GiB",
+    "label": "memory usage",
+    "context": "Memory footprint required on four CPU threads to simulate 40-qubit circuits."
+   },
+   {
+    "value": "13.93",
+    "label": "achieved SNR",
+    "context": "Signal-to-noise ratio reached for 40-qubit OTOCs, outperforming Willow's experimental data."
+   },
+   {
+    "value": "95",
+    "label": "qubits",
+    "context": "Scale of circuits simulated with an SNR of 11.16 vs 3.5 measured experimentally."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Out-of-Time-Order Correlator (OTOC)",
+    "shortDef": "A theoretical measure of quantum chaos and how fast quantum information scrambles.",
+    "eli5Def": "A mathematical test to see how quickly a tiny disturbance spreads out and jumbles across an entire quantum system.",
+    "wikiTitle": "Out-of-time-ordered correlator"
+   },
+   {
+    "term": "Quantum Advantage",
+    "shortDef": "Demonstrating that a programmable quantum device can solve a problem no classical computer can feasibly match.",
+    "eli5Def": "The milestone where a quantum computer definitively beats every classical supercomputer at a specific task.",
+    "wikiTitle": "Quantum supremacy"
+   },
+   {
+    "term": "Signal-to-Noise Ratio (SNR)",
+    "shortDef": "A measure comparing the level of a desired signal to the background noise.",
+    "eli5Def": "A score for how clear and trustworthy a measurement is compared to random static.",
+    "wikiTitle": "Signal-to-noise ratio"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 55
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "id": "2612.17294",
+ "version": 1,
+ "title": "Provably stable quantum thermal phases of matter",
+ "authors": [
+  {
+   "name": "Chao Yin"
+  },
+  {
+   "name": "Yaodong Li"
+  },
+  {
+   "name": "Vedika Khemani"
+  },
+  {
+   "name": "Tibor Rakovszky"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.stat-mech",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-10T18:50:59Z",
+ "updated": "2026-12-10T18:50:59Z",
+ "abstract": "We prove the stability of ground-state order to both nonzero temperature and arbitrary weak local Hamiltonian perturbations for a class of quantum stabilizer Hamiltonians that includes the four-dimensional toric code and certain quantum LDPC codes. We identify sufficient conditions for such stability that build on two local-topological-order-type conditions familiar from ground-state stability --- local indistinguishability of ground states, and consistency between local and global ground spaces --- supplemented by a third condition requiring that small connected components of excitations be removable by operators acting locally in their vicinity. These conditions yield a convergent series expansion for the quantum partition function, which establishes three complementary manifestations of phase stability: analyticity of the free energy, robustness of bottlenecks in Hilbert space giving rise to long-lived passive memories, and, in finite spatial dimensions, equivalence of thermal states via two-way local quantum channel circuits. Our proof extends classical cluster-expansion methods to quantum systems via a spacetime path-integral representation of the partition function, an approach that also furnishes an alternative proof of ground-state stability. Our results provide a unified framework for understanding the robustness of low-temperature quantum phases of matter and passive quantum memories.",
+ "comment": "75 pages, 12 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.17294",
+  "pdf": "https://arxiv.org/pdf/2612.17294",
+  "html": "https://arxiv.org/html/2612.17294"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-12T22:37:30.236Z",
+  "hook": "Researchers proved that 4D toric codes and select qLDPC codes maintain stable quantum order even at non-zero temperatures.",
+  "tldr": [
+   "Formulated sufficient conditions for quantum thermal phase stability under weak local Hamiltonian perturbations.",
+   "Constructed a convergent spacetime path-integral cluster expansion for the quantum partition function.",
+   "Proved free energy analyticity, robust Hilbert space bottlenecks, and stability for passive quantum memories."
+  ],
+  "whyItMatters": "Standard quantum states unravel easily when exposed to thermal noise. Proving rigorous thermal stability mathematically establishes the existence of robust passive quantum memories that store information without active error correction.",
+  "eli5": "Normally, heat melts delicate quantum patterns like an ice cube in the sun. This proof shows that certain special 4D and network-like quantum systems act like heat-resistant ice that naturally protects its shape from melting.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "toric code",
+    "shortDef": "A topological quantum error-correcting code defined on a 2D or higher-dimensional torus lattice.",
+    "eli5Def": "A grid-like arrangement of qubits where quantum information is safeguarded by topological loops.",
+    "wikiTitle": "Toric code"
+   },
+   {
+    "term": "cluster expansion",
+    "shortDef": "A series expansion method in statistical mechanics used to prove convergence and analyticity of free energy.",
+    "eli5Def": "A math technique that calculates properties of large systems by adding up small, weakly interacting pieces.",
+    "wikiTitle": "Cluster expansion"
+   },
+   {
+    "term": "passive quantum memory",
+    "shortDef": "A quantum system whose intrinsic physical dynamics protect stored information without active syndrome measurements.",
+    "eli5Def": "A quantum hard drive that holds its memory naturally on its own, without requiring constant external repairs.",
+    "wikiTitle": null
+   },
+   {
+    "term": "partition function",
+    "shortDef": "A mathematical function encoding the statistical properties of a system in thermodynamic equilibrium.",
+    "eli5Def": "A master formula that tallies up all possible thermal states of a system and their probabilities.",
+    "wikiTitle": "Partition function (statistical mechanics)"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 60
+ }
+}

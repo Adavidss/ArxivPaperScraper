@@ -1,0 +1,107 @@
+{
+ "id": "2612.17286",
+ "version": 1,
+ "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",
+ "authors": [
+  {
+   "name": "Arnab Bachhar"
+  },
+  {
+   "name": "Tushar Kumar Jain"
+  },
+  {
+   "name": "Raghav G. Jha"
+  },
+  {
+   "name": "Alexander F. Kemper"
+  },
+  {
+   "name": "Nicholas J. Mayhall"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.str-el",
+  "hep-lat"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-10T18:47:06Z",
+ "updated": "2026-12-10T18:47:06Z",
+ "abstract": "The excitation spectrum of a quantum magnet, which neutron scattering measures, follows from its real-time ground-state spin correlations. Computing these correlations in 2D is hard because it requires both an accurate correlated ground state and its time evolution. Quantum Monte Carlo (QMC) has a sign problem for frustrated magnets and yields only imaginary-time data, while matrix-product states (MPS) are limited by entanglement across the lattice width. Neural quantum states (NQS) describe frustrated ground states well but accumulate errors when evolved in time. We introduce PP-NQS, which splits the problem: Pauli propagation (PP), developed for quantum-circuit simulation, evolves the spin operator, while an NQS represents the ground state and is never evolved. The two are joined by a Monte Carlo average that needs only ratios of NQS amplitudes. Because Pauli strings that flip the same spins share one ratio, the network is evaluated once per group of strings rather than once per string, reducing the number of evaluations significantly. For the exact operator, the per-sample variance of this estimator is at most one at all times, however many strings the operator contains. Because the NQS is exactly translation invariant, one propagated operator yields every momentum. For sign-problem-free models (lattices of up to 900 spins for critical transverse field Ising model), PP-NQS follows published QMC and neural-network results, including the few-percent zone-boundary dip of the square Heisenberg lattice. For the frustrated J1-J2 model at J2/J1 = 0.5, it follows the exact real-time signal of the 6x6 lattice and recovers the known gap at M on 10x10 lattice beyond the reach of exact diagonalization and QMC.",
+ "comment": "36 pages, 12 figures, 6 tables (13 pages main text and references, 23 pages appendices); 26-page Supplemental Material included as an ancillary file",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.17286",
+  "pdf": "https://arxiv.org/pdf/2612.17286",
+  "html": "https://arxiv.org/html/2612.17286"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.17286v1/fig_bands_signfree_strips.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-12T22:37:30.236Z",
+  "hook": "New PP-NQS method models real-time dynamics of frustrated 2D magnets up to 10×10 lattices, beating QMC and ED limits.",
+  "tldr": [
+   "Modeled real-time spin correlations and excitation spectra in 2D quantum magnets without standard time-evolution errors.",
+   "Combined neural quantum states for stationary ground states with Pauli propagation to evolve measurement operators.",
+   "Matched benchmark results up to 900 spins and calculated the excitation gap on a frustrated 10×10 lattice beyond exact methods."
+  ],
+  "whyItMatters": "Predicting how frustrated quantum magnets behave in real time is a core bottleneck in condensed matter physics and material design. By evading the quantum Monte Carlo sign problem and entanglement limits, this hybrid classical algorithm opens a path to directly simulate neutron scattering experiments.",
+  "eli5": "Imagine tracking a ripple across a vibrating net of magnets. Usually, simulating the entire moving net creates a chaotic mathematical mess. Instead of trying to update the whole net over time, the researchers keep the net static and track only how the measuring device changes over time, making calculations dramatically simpler.",
+  "keyNumbers": [
+   {
+    "value": "900",
+    "label": "spins",
+    "context": "Maximum lattice size tested on the critical transverse field Ising model."
+   },
+   {
+    "value": "0.5",
+    "label": "J2/J1 ratio",
+    "context": "Frustration parameter used for the J1-J2 model simulations."
+   },
+   {
+    "value": "10x10",
+    "label": "lattice size",
+    "context": "System size where the method recovered the gap at M beyond exact diagonalization limits."
+   },
+   {
+    "value": "≤ 1",
+    "label": "per-sample variance",
+    "context": "Theoretical bound on the estimator's variance at all times for the exact operator."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Neural Quantum States (NQS)",
+    "shortDef": "Representations of quantum wavefunctions parameterized by artificial neural networks.",
+    "eli5Def": "Using an AI neural network as a compact shorthand to store the complicated quantum state of many particles.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Quantum Monte Carlo (QMC)",
+    "shortDef": "Stochastic methods for computing the properties of quantum many-body systems.",
+    "eli5Def": "A computer method that uses random dice rolls to estimate how a group of quantum particles will behave.",
+    "wikiTitle": "Quantum Monte Carlo"
+   },
+   {
+    "term": "Sign Problem",
+    "shortDef": "A numerical issue in Monte Carlo where negative or complex weights cause near-canceling terms.",
+    "eli5Def": "A math headache where positive and negative probabilities nearly cancel out, making simulations need billions of times more samples.",
+    "wikiTitle": "Numerical sign problem"
+   },
+   {
+    "term": "Frustrated Magnet",
+    "shortDef": "A magnetic system where competing interactions prevent all neighbor bonds from being simultaneously satisfied.",
+    "eli5Def": "A grid of magnetic compasses arranged so they cannot all point in directions that make their neighbors happy at the same time.",
+    "wikiTitle": "Geometrical frustration"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:50:57.293Z",
+ "generatedAt": "2026-12-12T22:37:30.236Z",
  "suggestions": [
   {
    "name": "Sabre kais",
@@ -60,6 +60,26 @@
     "Low-Field J-Coupling Spectroscopy Measured with a Diamond Nitrogen Vacancy Spectrometer"
    ],
    "paperCount": 1
+  },
+  {
+   "name": "Siddhant Midha",
+   "slug": "siddhant-midha",
+   "score": 4,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.17305",
+    "2612.13693",
+    "2611.03624"
+   ],
+   "recentTitles": [
+    "Universal local decoders for confined quantum LDPC codes",
+    "Belief Propagation for Tensor Networks: A Free Energy Perspective"
+   ],
+   "paperCount": 4
   },
   {
    "name": "Mark M. Wilde",
@@ -178,26 +198,6 @@
    "recentTitles": [
     "Optimal Verification of Graph States with Minimal Measurement Settings",
     "ConQEC: Concolic Testing for Quantum Error-Correcting Code Implementations"
-   ],
-   "paperCount": 3
-  },
-  {
-   "name": "Huangjun Zhu",
-   "slug": "huangjun-zhu",
-   "score": 3,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2612.17315",
-    "2611.17288",
-    "2611.17281"
-   ],
-   "recentTitles": [
-    "Optimal Verification of Graph States with Minimal Measurement Settings",
-    "Sharp Uniform Fisher Information Bounds from Projective Designs"
    ],
    "paperCount": 3
   }

@@ -1,0 +1,111 @@
+{
+ "id": "2612.17296",
+ "version": 1,
+ "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
+ "authors": [
+  {
+   "name": "Xinru Tang"
+  },
+  {
+   "name": "Omprakash Chandra"
+  },
+  {
+   "name": "Abhikbrata Sarkar"
+  },
+  {
+   "name": "Ji Zou"
+  },
+  {
+   "name": "Jelena Klinovaja"
+  },
+  {
+   "name": "Gavin K. Brennen"
+  },
+  {
+   "name": "Daniel Loss"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-10T18:51:29Z",
+ "updated": "2026-12-10T18:51:29Z",
+ "abstract": "High-rate quantum low-density parity-check (qLDPC) codes can reduce the spacetime overhead of large-scale fault-tolerant quantum computing compared with surface codes, but their nonlocal checks are difficult to realize in planar spin-qubit arrays. We develop an optimization protocol to map stabilizer codes onto $2\\times N$ and $3\\times N$ quantum dot arrays equipped with conveyor mode shuttling. In order to take into account realistic device disorder, we develop a device-specific circuit-level noise model, which captures the coherent and spatiotemporally correlated nature of the noise. On a $54$-dot spin qubit device, we map various small qLDPC codes, including color codes, surface codes, a quantum Reed-Muller code, etc. Circuit-level memory simulations of these codes are done under the developed noise model including dynamical decoupling pulse sequences, while SPAM errors are treated as stochastic Pauli errors. We find that coherent correlated errors produce higher logical failure rates (LFR) than their Pauli-twirled counterparts for $[[7,1,3]], [[12,2,3]]_{\\text{BB}} \\text{ and } [[12,3,3]]$. We investigate the threshold device parameters for break-even performance of all codes, which suggests that shuttling faster than 2 m/s, CZ gates shorter than 260 ns, pulse errors below $3\\times10^{-3}$ are required, while readouts as long as 30 $μ$s remain tolerable. Finally, we discuss logical Bell state preparation between two logical qubits of $[[12,2,3]]_{\\text{BB}}$ code, which fits within the same device architecture, pointing to fault-tolerant logic on near-term spin-qubit devices.",
+ "comment": "23 pages, 10 figures, 5 tables",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.17296",
+  "pdf": "https://arxiv.org/pdf/2612.17296",
+  "html": "https://arxiv.org/html/2612.17296"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.17296v1/fig1_device.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-12T22:37:30.236Z",
+  "hook": "Shuttling spin-qubit chips can hit break-even fault tolerance if qubits move faster than 2 m/s with sub-260 ns CZ gates.",
+  "tldr": [
+   "Mapped small qLDPC codes onto 2xN and 3xN conveyor-mode spin-qubit arrays to bypass planar wiring limits.",
+   "Conducted circuit-level memory simulations using a device noise model capturing coherent, spatiotemporally correlated errors.",
+   "Identified break-even thresholds: shuttling speeds > 2 m/s, CZ gates < 260 ns, and pulse errors < 0.003 on a 54-dot device."
+  ],
+  "whyItMatters": "Silicon spin qubits are tiny and scalable, but long-range connections are notoriously difficult. Physically shuttling spins offers a practical blueprint for high-efficiency quantum error correction on near-term hardware.",
+  "eli5": "Instead of building a massive highway network for stationary qubits to talk, researchers put tiny electron qubits on moving conveyor belts to perform high-grade quantum error correction.",
+  "keyNumbers": [
+   {
+    "value": "2 m/s",
+    "label": "Minimum shuttling speed",
+    "context": "Required qubit transport speed to reach break-even performance across codes."
+   },
+   {
+    "value": "260 ns",
+    "label": "Maximum CZ gate duration",
+    "context": "Upper limit for two-qubit entangling gate times to achieve break-even performance."
+   },
+   {
+    "value": "3x10^-3",
+    "label": "Maximum pulse error rate",
+    "context": "Target threshold for control pulse errors."
+   },
+   {
+    "value": "54",
+    "label": "Quantum dot count",
+    "context": "Size of the simulated spin-qubit array device."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "spin-qubit",
+    "shortDef": "A quantum bit encoded in the spin state of an electron or hole confined in a semiconductor quantum dot.",
+    "eli5Def": "A quantum computer bit built by trapping a single electron and reading its spin direction.",
+    "wikiTitle": "Spin qubit quantum computer"
+   },
+   {
+    "term": "conveyor mode shuttling",
+    "shortDef": "Coherent physical transport of electron spins across an array using moving potential wells.",
+    "eli5Def": "Moving electron qubits smoothly along a semiconductor chip like items on an invisible microscopic conveyor belt.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Pauli-twirled",
+    "shortDef": "Approximating arbitrary quantum noise channels into simple stochastic Pauli errors using random gates.",
+    "eli5Def": "A mathematical trick that averages out messy, wavy quantum noise into simple random flips.",
+    "wikiTitle": null
+   },
+   {
+    "term": "SPAM errors",
+    "shortDef": "State Preparation and Measurement errors occurring at the start or readout of a quantum circuit.",
+    "eli5Def": "Mistakes made right when setting up a qubit or reading its final answer.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 65
+ }
+}

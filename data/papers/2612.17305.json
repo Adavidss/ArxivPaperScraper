@@ -1,0 +1,78 @@
+{
+ "id": "2612.17305",
+ "version": 1,
+ "title": "Universal local decoders for confined quantum LDPC codes",
+ "authors": [
+  {
+   "name": "Siddhant Midha"
+  },
+  {
+   "name": "Sarang Gopalakrishnan"
+  },
+  {
+   "name": "Dmitry A. Abanin"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-10T18:54:26Z",
+ "updated": "2026-12-10T18:54:26Z",
+ "abstract": "The landscape of qLDPC decoding suffers from a gap between the empirical success of code-generic algorithms and the largely code-specific nature of existing theoretical guarantees. To address this, we develop a universal \\emph{local inference} decoder, inspired by the statistical mechanics of cooling, whose computational efficiency follows directly from the energy landscape of the code. The universality is as follows: given any CSS qLDPC code family with linear confinement, local inference provides a non-zero threshold against local stochastic errors with average decoding time $\\mathbb{E}[t_{\\mathrm{dec}}] = O(n)$. In addition, the algorithm is ``single-shot,'' and is robust to measurement errors. By introducing the concept of \\emph{bounded local descent}, we establish a hierarchy on energy landscapes of qLDPC codes governing decoding complexity, obtaining worst-case $O(n)$ decoding with both adversarial and threshold guarantees. The local inference framework unifies the decoding of several families of good qLDPC codes. Beyond asymptotic guarantees, we demonstrate the flexibility of local inference via an efficient numerical implementation, achieving improved thresholds over small-set-flip on quantum expander codes. See github.com/siddhant-midha/universal-local-inference for finite-size numerical experiments on various code families, including Bivariate Bicycle and Mitten codes.",
+ "comment": "13 pages main text, 1 figure; 81 pages overall",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.17305",
+  "pdf": "https://arxiv.org/pdf/2612.17305",
+  "html": "https://arxiv.org/html/2612.17305"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.17305v1/linear_confinement.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-12T22:37:30.236Z",
+  "hook": "A physics-inspired decoder corrects errors across quantum LDPC codes in linear average time with single-shot checks.",
+  "tldr": [
+   "Introduced a universal local inference decoder for CSS qLDPC codes inspired by cooling in statistical mechanics.",
+   "Mapped the decoding complexity directly to the code's energy landscape and introduced a bounded local descent criterion.",
+   "Proved a non-zero threshold with linear average decoding time O(n) and achieved higher thresholds than small-set-flip."
+  ],
+  "whyItMatters": "Scaling quantum computers requires fast, reliable error decoding that does not choke as qubit counts grow. This framework guarantees linear-time, robust decoding across multiple quantum code families.",
+  "eli5": "Fixing errors in a huge quantum memory is like finding your way down a foggy mountain. Instead of checking a full map of the world, this method just takes careful downhill steps locally to safely reach the bottom.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "qLDPC codes",
+    "shortDef": "Quantum low-density parity-check error-correcting codes with sparse parity check matrices.",
+    "eli5Def": "Codes that protect fragile quantum data where each check only inspects a few qubits at a time.",
+    "wikiTitle": "Quantum low-density parity-check codes"
+   },
+   {
+    "term": "single-shot",
+    "shortDef": "Decoding method robust to measurement errors without needing rounds of repeated syndromes.",
+    "eli5Def": "A way to spot and fix errors accurately in just one quick snapshot, even if the camera itself is slightly blurry.",
+    "wikiTitle": null
+   },
+   {
+    "term": "linear confinement",
+    "shortDef": "A code property where the energy penalty scales proportionally with the size of an error cluster.",
+    "eli5Def": "A rule ensuring that bigger errors cost proportionally more energy, making them easier to spot and corral.",
+    "wikiTitle": null
+   },
+   {
+    "term": "small-set-flip",
+    "shortDef": "A standard local decoding algorithm that iteratively flips small clusters of qubits to fix errors.",
+    "eli5Def": "A basic repair routine that flips small groups of qubits back and forth until errors disappear.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

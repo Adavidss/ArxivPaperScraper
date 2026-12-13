@@ -1,0 +1,89 @@
+{
+ "id": "2612.17273",
+ "version": 1,
+ "title": "Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking",
+ "authors": [
+  {
+   "name": "Paulo F. Bedaque"
+  },
+  {
+   "name": "Hersh Kumar"
+  },
+  {
+   "name": "Suryansh Rajawat"
+  },
+  {
+   "name": "Gregory W. Ridgway"
+  }
+ ],
+ "categories": [
+  "hep-lat",
+  "hep-ph",
+  "quant-ph"
+ ],
+ "primaryCategory": "hep-lat",
+ "published": "2026-12-10T18:42:11Z",
+ "updated": "2026-12-10T18:42:11Z",
+ "abstract": "We use Variational Monte Carlo with Neural Quantum States (NQS) to study real scalar $φ^4$ theory in $1+1$ dimensions with a lattice regulator and take its continuum limit. In the continuum limit, divergent short-wavelength contributions to the energy eclipse long-wavelength contributions, which is one of the key challenges of the variational method in continuum quantum field theories. We overcome this obstacle by developing a coarse-graining procedure for the NQS that enables more efficient optimization of the variational wavefunction at long wavelengths. With this new ansatz, we are able to compute continuum observables in the symmetric and broken phases, locate the continuum critical point separating the two phases, and determine critical exponents.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.17273",
+  "pdf": "https://arxiv.org/pdf/2612.17273",
+  "html": "https://arxiv.org/html/2612.17273"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.17273v1/param_ladder.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-13T22:06:18.158Z",
+  "hook": "Coarse-grained neural quantum states overcome energy divergence to capture continuum symmetry breaking in quantum fields.",
+  "tldr": [
+   "Studied 1+1D real scalar φ⁴ field theory across its continuum limit using Variational Monte Carlo with neural wavefunctions.",
+   "Built a coarse-graining method for Neural Quantum States to stop short-wavelength noise from eclipsing long-wavelength physics.",
+   "Accurately extracted continuum observables, pinned down the critical point between phases, and derived critical exponents."
+  ],
+  "whyItMatters": "Variational methods using machine learning often fail in quantum field theories because microscopic ultraviolet fluctuations drown out the large-scale physics. Solving this opens up powerful neural network techniques to simulate fundamental particles and critical phenomena.",
+  "eli5": "Imagine trying to hear a deep bass drum at a concert, but a swarm of mosquitos right next to your ear is buzzing too loudly. The authors built a special filter to ignore the high-pitched mosquito buzz so their computer model could focus on the drumbeat of quantum fields.",
+  "keyNumbers": [
+   {
+    "value": "1+1",
+    "label": "dimensions",
+    "context": "Spacetime dimensions of the real scalar φ⁴ theory studied"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Neural Quantum States (NQS)",
+    "shortDef": "Representing a many-body quantum wavefunction using an artificial neural network.",
+    "eli5Def": "A machine learning model trained to act like a blueprint of a complex quantum system.",
+    "wikiTitle": "Neural network quantum states"
+   },
+   {
+    "term": "Spontaneous Symmetry Breaking",
+    "shortDef": "When the underlying laws of a system possess a symmetry that its lowest-energy ground state lacks.",
+    "eli5Def": "Like a pencil balanced on its tip: the setup is perfectly symmetric in all directions, but it has to fall in one specific direction.",
+    "wikiTitle": "Spontaneous symmetry breaking"
+   },
+   {
+    "term": "Continuum Limit",
+    "shortDef": "Taking the spacing of a computational lattice to zero to recover continuous spacetime.",
+    "eli5Def": "Zooming in on a digital screen until the individual square pixels become infinitely tiny, smooth pictures.",
+    "wikiTitle": "Continuum limit"
+   },
+   {
+    "term": "Variational Monte Carlo",
+    "shortDef": "A numerical algorithm using random sampling to optimize parameters of a trial wavefunction.",
+    "eli5Def": "A clever guessing game that tweaks a math formula over and over to find the lowest possible energy state.",
+    "wikiTitle": "Variational Monte Carlo"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

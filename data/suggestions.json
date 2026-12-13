@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-12T22:37:30.236Z",
+ "generatedAt": "2026-12-13T22:06:18.158Z",
  "suggestions": [
   {
    "name": "Sabre kais",
    "slug": "sabre-kais",
-   "score": 14,
+   "score": 12,
    "coAuthoredWith": [],
    "viaKeywords": [
     "SABRE"
@@ -19,7 +19,7 @@
     "Physical Response and Predictive Information in Quantum Approximate Optimization",
     "Machine-learned active spaces enable quantum calculations of spin-state energetics of transition-metal complexes on quantum hardware"
    ],
-   "paperCount": 7
+   "paperCount": 6
   },
   {
    "name": "Stephen J. DeVience",
@@ -163,25 +163,6 @@
    "paperCount": 4
   },
   {
-   "name": "Manas Sajjan",
-   "slug": "manas-sajjan",
-   "score": 4,
-   "coAuthoredWith": [],
-   "viaKeywords": [
-    "SABRE"
-   ],
-   "viaCategories": [],
-   "paperIds": [
-    "2610.41782",
-    "2609.33617"
-   ],
-   "recentTitles": [
-    "Chiral Torsional Double Wells: Tunneling and Polarizability",
-    "Accelerating Quantum Simulations of Materials Through Parameter and Ansatz Transfer Strategies"
-   ],
-   "paperCount": 2
-  },
-  {
    "name": "Zihao Li",
    "slug": "zihao-li",
    "score": 3,
@@ -198,6 +179,26 @@
    "recentTitles": [
     "Optimal Verification of Graph States with Minimal Measurement Settings",
     "ConQEC: Concolic Testing for Quantum Error-Correcting Code Implementations"
+   ],
+   "paperCount": 3
+  },
+  {
+   "name": "Huangjun Zhu",
+   "slug": "huangjun-zhu",
+   "score": 3,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.17315",
+    "2611.17288",
+    "2611.17281"
+   ],
+   "recentTitles": [
+    "Optimal Verification of Graph States with Minimal Measurement Settings",
+    "Sharp Uniform Fisher Information Bounds from Projective Designs"
    ],
    "paperCount": 3
   }

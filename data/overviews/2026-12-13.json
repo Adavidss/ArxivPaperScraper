@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T22:06:18.158Z",
+ "model": "gemini-flash-latest",
+ "headline": "Quantum Limits: Error Correction, QFT, and Channel Masking",
+ "summary": "Today's papers explore theoretical and practical boundaries across quantum systems. Contributions span high-fidelity magic state injection into qLDPC codes, coarse-grained neural quantum states resolving field theory phase transitions, and dimension-dependent constraints on channel masking.",
+ "themes": [
+  {
+   "title": "Quantum Information & Error Correction",
+   "body": "Advances in quantum protocols address both fault-tolerant architecture via parallel magic state escape into qLDPC codes and foundational constraints on masking channels in arbitrary dimensions.",
+   "paperIds": [
+    "2612.17257",
+    "2612.17255"
+   ]
+  },
+  {
+   "title": "Neural Quantum Field Theory",
+   "body": "Neural quantum states with tailored coarse-graining overcome ultraviolet divergences in 1+1D scalar field theory to pinpoint phase boundaries and critical exponents.",
+   "paperIds": [
+    "2612.17273"
+   ]
+  }
+ ],
+ "connections": [],
+ "paperIds": [
+  "2612.17273",
+  "2612.17257",
+  "2612.17255"
+ ]
+}

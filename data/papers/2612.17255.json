@@ -1,0 +1,84 @@
+{
+ "id": "2612.17255",
+ "version": 1,
+ "title": "Masking of quantum channels in arbitrary dimension",
+ "authors": [
+  {
+   "name": "Mallika Mondal"
+  },
+  {
+   "name": "Indu Bala"
+  },
+  {
+   "name": "Debanjan Dey Sarkar"
+  },
+  {
+   "name": "Swapan Rana"
+  },
+  {
+   "name": "Preeti Parashar"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-10T18:32:07Z",
+ "updated": "2026-12-10T18:32:07Z",
+ "abstract": "Recently, Honeycutt \\emph{et al.} [Phys. Rev. A \\textbf{113}, 042457 (2026)] have extended the concept of quantum state masking to the channel level. They obtained the necessary and sufficient condition for masking a qubit channel with the identity channel: the channel must be unital and have a pure-state fixed point, and asked if it characterizes maskability beyond qubits. In this work, we explore these conditions for higher-dimensional channels and find that the unital property remains necessary, as in the qubit case. However, we provide an explicit counterexample showing that the unital property of a channel and the presence of a pure-state fixed point are no longer sufficient in higher dimensions. The commutation property of the channel's Kraus operators is shown to be a sufficient condition, which nonetheless also becomes necessary in the qubit case. Finally, we establish a general necessary and sufficient condition for masking an arbitrary dimensional channel with the identity channel. It turns out that only Schur channels are maskable with the identity channel.",
+ "comment": "6 pages, 1 figure; comments/suggestions are most welcome!",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.17255",
+  "pdf": "https://arxiv.org/pdf/2612.17255",
+  "html": "https://arxiv.org/html/2612.17255"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.17255v1/DM.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-13T22:06:18.158Z",
+  "hook": "Masking quantum channels with identity in higher dimensions requires Schur channels; qubit rules no longer suffice.",
+  "tldr": [
+   "Investigated whether qubit-channel masking conditions generalize to higher-dimensional quantum channels.",
+   "Demonstrated with a counterexample that unitality and pure-state fixed points fail to guarantee maskability beyond qubits.",
+   "Proved that only Schur channels provide the necessary and sufficient conditions to be masked by the identity channel in any dimension."
+  ],
+  "whyItMatters": "Quantum information masking hides information by spreading it across correlations rather than local states. Uncovering the exact mathematical boundaries for masking channels in arbitrary dimensions clarifies what forms of quantum encryption and error prevention are physically possible.",
+  "eli5": "Quantum masking is like locking a secret so that neither of two observers can see it unless they pool their clues together. Scientists thought rules that worked for two-sided coins worked for multi-sided dice, but this study shows you need much stricter rules for dice.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Quantum State Masking",
+    "shortDef": "Encoding quantum information into bipartite states such that individual subsystems reveal zero information.",
+    "eli5Def": "Hiding a secret across two entangled particles so neither particle reveals anything on its own.",
+    "wikiTitle": "Quantum information masking"
+   },
+   {
+    "term": "Unital Channel",
+    "shortDef": "A quantum operation that leaves the maximally mixed state unchanged.",
+    "eli5Def": "A process that, when given complete static or random noise, keeps it as completely random noise.",
+    "wikiTitle": "Unital map"
+   },
+   {
+    "term": "Kraus Operators",
+    "shortDef": "Operators used to represent open quantum system dynamics and quantum operations mathematically.",
+    "eli5Def": "Mathematical tools that describe all the different things that can randomly happen to a quantum particle.",
+    "wikiTitle": "Kraus operators"
+   },
+   {
+    "term": "Schur Channel",
+    "shortDef": "A channel whose action on a density matrix corresponds to an entrywise (Hadamard-Schur) product.",
+    "eli5Def": "A specific type of quantum operation that scales each entry of a matrix directly by fixed values.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 50
+ }
+}

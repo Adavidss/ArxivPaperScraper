@@ -1,12 +1,13 @@
 {
  "schemaVersion": 1,
- "lastUpdated": "2026-12-12T22:37:30.236Z",
- "buildId": "20261212T223730Z",
+ "lastUpdated": "2026-12-13T22:06:18.158Z",
+ "buildId": "20261213T220618Z",
  "lastRunStatus": "ok",
- "paperCount": 413,
+ "paperCount": 410,
  "pendingBites": 0,
- "latestOverview": "2026-12-12",
+ "latestOverview": "2026-12-13",
  "overviewDates": [
+  "2026-12-13",
   "2026-12-12",
   "2026-12-11",
   "2026-12-10",

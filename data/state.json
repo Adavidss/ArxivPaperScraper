@@ -1,35 +1,5 @@
 {
  "processed": {
-  "2609.35722": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-29"
-  },
-  "2609.35702": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-29"
-  },
-  "2609.35687": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-29"
-  },
-  "2609.35668": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-29"
-  },
-  "2609.35660": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-29"
-  },
-  "2609.35656": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-09-29"
-  },
   "2609.37741": {
    "version": 2,
    "summarizedVersion": 2,
@@ -2064,13 +2034,28 @@
    "version": 1,
    "summarizedVersion": 1,
    "firstSeen": "2026-12-12"
+  },
+  "2612.17273": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-13"
+  },
+  "2612.17257": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-13"
+  },
+  "2612.17255": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-13"
   }
  },
  "retryQueue": [],
  "lastRun": {
-  "at": "2026-12-12T22:37:30.236Z",
-  "geminiCalls": 3,
-  "newPapers": 6,
+  "at": "2026-12-13T22:06:18.158Z",
+  "geminiCalls": 2,
+  "newPapers": 3,
   "quotaExhausted": false
  }
 }

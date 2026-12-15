@@ -1,0 +1,75 @@
+{
+ "id": "2612.19687",
+ "version": 1,
+ "title": "Spatiotemporal dynamics and chiral wavefront of local out-of-time-ordered correlators in discrete-time quantum walks",
+ "authors": [
+  {
+   "name": "Kaiyuan Cao"
+  },
+  {
+   "name": "Jian Wang"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-12T06:09:27Z",
+ "updated": "2026-12-12T06:09:27Z",
+ "abstract": "We study the spatiotemporal dynamics of out-of-time-ordered correlators (OTOCs) in one-dimensional discrete-time quantum walks (DTQWs). Focusing on a local phase-flip perturbation, we show that the four-point correlator can be evaluated exactly from forward-evolved single-particle probabilities without backward time evolution. Inside the ballistic light cone, the genuine four point interference decays as $\\sim t^{-2}$, leaving an $\\sim t^{-1}$ bulk decay governed by single-particle dispersion. At the light-cone boundary, the signal forms an Airy caustic that broadens as $t^{1/3}$ and decays as $t^{-2/3}$. In addition, an initial coin state with transverse polarization breaks spatial reflection symmetry, yielding a chiral wavefront with an asymmetry ratio $(1+\\sinθ)/(1-\\sinθ)$. Beyond providing an exact spatiotemporal benchmark to distinguish genuine scrambling from coherent dispersion, our findings eliminate the long-standing need for backward time evolution, making out-of-time-ordered dynamics directly accessible in contemporary quantum-walk platforms.",
+ "comment": "12 pages, 5 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.19687",
+  "pdf": "https://arxiv.org/pdf/2612.19687",
+  "html": "https://arxiv.org/html/2612.19687"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.19687v1/fig1_otoc_lightcone.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-15T02:29:23.349Z",
+  "hook": "Quantum scrambling signals in discrete-time walks can now be measured purely from forward time evolution.",
+  "tldr": [
+   "Demonstrated that out-of-time-ordered correlators (OTOCs) in 1D discrete-time quantum walks require no time reversal.",
+   "Calculated OTOC dynamics exactly using forward-evolved single-particle probabilities after a local phase flip.",
+   "Identified a t⁻² interference decay inside the light cone and an asymmetric chiral wavefront at the edge."
+  ],
+  "whyItMatters": "Studying how quantum information scrambles usually demands running experiments backward in time, an extreme barrier in labs that this protocol removes.",
+  "eli5": "Watching how information spreads and gets scrambled in quantum systems normally requires playing time backward like a movie tape. This study shows you can measure the exact same scrambling by just letting the particle walk forward normally.",
+  "keyNumbers": [
+   {
+    "value": "(1+sinθ)/(1-sinθ)",
+    "label": "asymmetry ratio",
+    "context": "Wavefront asymmetry ratio caused by a transversely polarized initial coin state."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Out-of-time-ordered correlator",
+    "shortDef": "A quantum correlation function used to quantify information scrambling and quantum chaos.",
+    "eli5Def": "A mathematical meter that detects how quickly a tiny disturbance spreads through a quantum system.",
+    "wikiTitle": "Out-of-time-ordered correlator"
+   },
+   {
+    "term": "Quantum walk",
+    "shortDef": "A quantum analog of classical random walks, exhibiting ballistic spread through quantum interference.",
+    "eli5Def": "A quantum version of flipping a coin to take steps left or right, where paths can cancel out or amplify.",
+    "wikiTitle": "Quantum walk"
+   },
+   {
+    "term": "Airy caustic",
+    "shortDef": "A bright boundary envelope formed by concentrated wave rays, described by the Airy function.",
+    "eli5Def": "A focused crest of light or probability wave that bunches up at the very edge of where the wave can travel.",
+    "wikiTitle": "Caustic (optics)"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 50
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "id": "2612.19689",
+ "version": 1,
+ "title": "Kerr quasinormal modes and excitation factors from complex scaling",
+ "authors": [
+  {
+   "name": "Shoya Ogawa"
+  },
+  {
+   "name": "Takuya Hirose"
+  },
+  {
+   "name": "Okuto Morikawa"
+  }
+ ],
+ "categories": [
+  "gr-qc",
+  "hep-th",
+  "physics.comp-ph",
+  "quant-ph"
+ ],
+ "primaryCategory": "gr-qc",
+ "published": "2026-12-12T06:15:42Z",
+ "updated": "2026-12-12T06:15:42Z",
+ "abstract": "In this paper, by using the complex scaling method, we compute quasinormal modes (QNMs) of Kerr black holes as eigenvalues of a finite-dimensional matrix problem. We expand the Teukolsky variable in spin-weighted spherical harmonics, which do not depend on the frequency; then, the rotation couples neighboring angular channels, and the radial problem becomes quadratic in the frequency. After the complex scaling of the tortoise coordinate and the expansion in shifted Gaussians, the QNM condition becomes a quadratic eigenvalue problem, which we solve by linearization. For gravitational perturbations, the frequencies agree with Leaver's method to about $10^{-10}M^{-1}$ at moderate spins and to better than $4\\times10^{-8}M^{-1}$ up to $a/M=0.99$ for the fundamental $l=2$ and $3$ modes with $m=2$, and to $2\\times10^{-10}$ in $2Mω$ for $l=2$, $m=0$ and $\\pm1$ up to $a/M=0.9998$. A single diagonalization yields modes with several multipole and overtone numbers at once. Since the separation of variables is not assumed, the method applies without change to non-separable equations, as we demonstrate for a model perturbation that depends on both the radial and the polar coordinates. Then, we normalize the eigenvectors by the bilinear form of the complex-scaled problem, which gives the residues of the Green function without regularization. By using them, we compute QNM excitation factors, which are consistent with published data within relative differences of $10^{-8}$ to $10^{-6}$ for well-exposed modes, and the first-order frequency shifts, which are consistent with those of the model problem.",
+ "comment": "47 pages, 3 figures, 12 tables",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.19689",
+  "pdf": "https://arxiv.org/pdf/2612.19689",
+  "html": "https://arxiv.org/html/2612.19689"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-15T02:29:23.349Z",
+  "hook": "Complex scaling extracts rotating black hole quasinormal modes and excitation factors as a standard matrix problem.",
+  "tldr": [
+   "Formulated Kerr black hole quasinormal modes as a quadratic matrix eigenvalue problem using complex scaling.",
+   "Expanded the radial coordinate into shifted Gaussians and the angular Teukolsky variable in spin-weighted spherical harmonics.",
+   "Matched Leaver benchmark frequencies up to 10⁻¹⁰M⁻¹ and obtained excitation factors without regularization."
+  ],
+  "whyItMatters": "Simplifies the calculation of black hole 'ringing' frequencies in gravitational waves, opening a direct door to analyze systems where variables cannot be neatly separated.",
+  "eli5": "When black holes collide, the leftover black hole rings like a struck bell. This paper turns the hard differential equations of those ringing tones into a standard grid of numbers that a regular computer can solve in one go.",
+  "keyNumbers": [
+   {
+    "value": "10⁻¹⁰M⁻¹",
+    "label": "frequency agreement",
+    "context": "Agreement with Leaver's method for gravitational perturbation frequencies at moderate spins."
+   },
+   {
+    "value": "0.9998",
+    "label": "spin parameter a/M",
+    "context": "Near-extremal spin reached while keeping accuracy within 2×10⁻¹⁰ in 2Mω."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Quasinormal modes",
+    "shortDef": "Damped resonant vibrational modes of a perturbed black hole or open physical system.",
+    "eli5Def": "The distinct ringing sounds and decay rates a black hole makes after being disturbed.",
+    "wikiTitle": "Quasinormal mode"
+   },
+   {
+    "term": "Kerr black hole",
+    "shortDef": "An exact vacuum solution of Einstein's field equations describing a stationary, rotating black hole.",
+    "eli5Def": "A spinning black hole in general relativity.",
+    "wikiTitle": "Kerr metric"
+   },
+   {
+    "term": "Complex scaling",
+    "shortDef": "A coordinate rotation into the complex plane that makes outgoing, divergent wavefunctions square-integrable.",
+    "eli5Def": "A mathematical trick that rotates coordinates into complex numbers to tame wild, blowing-up waves into well-behaved curves.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Green function",
+    "shortDef": "An integral kernel used to solve inhomogeneous linear differential equations given boundary conditions.",
+    "eli5Def": "A master formula that tells you how a system responds to a sharp poke at an exact spot.",
+    "wikiTitle": "Green's function"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 50
+ }
+}

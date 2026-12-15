@@ -1,0 +1,69 @@
+{
+ "id": "2612.19645",
+ "version": 1,
+ "title": "Quantum Energy Cancellation between Horizons",
+ "authors": [
+  {
+   "name": "Michael R. R. Good"
+  },
+  {
+   "name": "Eric V. Linder"
+  }
+ ],
+ "categories": [
+  "gr-qc",
+  "hep-th",
+  "quant-ph"
+ ],
+ "primaryCategory": "gr-qc",
+ "published": "2026-12-12T04:53:03Z",
+ "updated": "2026-12-12T04:53:03Z",
+ "abstract": "Between two horizons, positive and negative quantum energy can cancel in each direction, leaving zero net radiated energy. Using the accelerated boundary correspondence, we derive the trajectory of the analogous accelerated mirror. We further give a classification of one- and two-horizon spacetimes, showing black hole equivalents where known, and discuss connections to cosmic genesis, where the universe is a temporary quantum fluctuation with no net energy.",
+ "comment": "10 pages, 4 figures, 1 table",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.19645",
+  "pdf": "https://arxiv.org/pdf/2612.19645",
+  "html": "https://arxiv.org/html/2612.19645"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-15T02:29:23.349Z",
+  "hook": "Between two horizons, positive and negative quantum energy cancel out completely, yielding zero net radiated energy.",
+  "tldr": [
+   "Modeled quantum energy flow between two cosmic horizons using an accelerated mirror correspondence.",
+   "Derived mirror trajectories and classified one- and two-horizon spacetimes alongside known black hole equivalents.",
+   "Found that positive and negative quantum radiation cancel in each direction, producing zero net energy emission."
+  ],
+  "whyItMatters": "This exact energy cancellation offers a concrete physical mechanism for theories where the universe emerges as a net-zero-energy quantum fluctuation.",
+  "eli5": "Imagine two mirrors facing each other where one throws out heat and the other sucks it up at the exact same rate. In the space between them, the total energy sums to zero, showing how empty space could secretly hide canceling quantum fields.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "accelerated boundary correspondence",
+    "shortDef": "A mathematical duality mapping quantum fields near horizons to quantum fields interacting with an accelerating mirror.",
+    "eli5Def": "A trick in physics where you replace a scary curved region near a black hole with a moving mirror that produces the exact same radiation.",
+    "wikiTitle": null
+   },
+   {
+    "term": "horizons",
+    "shortDef": "Boundaries in spacetime beyond which events cannot affect an observer.",
+    "eli5Def": "Invisible one-way boundaries in space where light and signals cannot escape or cross back.",
+    "wikiTitle": "Event horizon"
+   },
+   {
+    "term": "cosmic genesis",
+    "shortDef": "The physical origin and spontaneous emergence of the universe from a quantum vacuum.",
+    "eli5Def": "The theory of how our entire universe could pop into existence out of total nothingness.",
+    "wikiTitle": "Cosmogony"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

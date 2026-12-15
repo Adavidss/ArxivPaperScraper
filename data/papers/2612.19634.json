@@ -1,0 +1,117 @@
+{
+ "id": "2612.19634",
+ "version": 1,
+ "title": "Multi-Texture Hamiltonian Quantum Simulation",
+ "authors": [
+  {
+   "name": "Cristian L. Cortes"
+  },
+  {
+   "name": "Sam Heavey"
+  },
+  {
+   "name": "Zheting Jin"
+  },
+  {
+   "name": "Ryan Levy"
+  },
+  {
+   "name": "Joseph Peetz"
+  },
+  {
+   "name": "Modjtaba Shokrian Zini"
+  },
+  {
+   "name": "William A. Simon"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-12T04:30:13Z",
+ "updated": "2026-12-12T04:30:13Z",
+ "abstract": "Many Hamiltonians of interest in condensed-matter physics are short sums of local operator patterns, each translated across a lattice with spatially varying weights. We call these operators multi-texture Hamiltonians and show how to block-encode them so that the cost of reaching the right place on the lattice is paid once per query, independently of how complicated the local patterns are. The central primitive is the axis-sequential expansion router (ASER) which implements the translation of a bounded region of any lattice of unit cells with $2N+o(N)$ Toffoli gates, where $N$ is the number of system qubits. It comes with a Jordan--Wigner (JW) dynamic encoding that keeps all associated Clifford cost sub-extensive and it combines naturally with sum-of-squares spectral amplification (SOSSA). Borrowing from recent ideas, an improvement of ASER using multiple so-called selection trees brings the sub-leading non-Clifford cost $o(N)$ down to $O(\\log N)$ while keeping ASER's advantage of subextensive Clifford cost. Two major improvements, with no to negligible qubit trade-off, apply to any routed block encoding: reusing the outermost routing layer between consecutive queries, which brings long query sequences to $\\sim 1.5N$ routing Toffolis per query; synthillating shared-control Toffolis in batches of four, which saves $\\sim 26\\%$ of their active volume. We instantiate our algorithm on two frustrated spin models and the Fermi--Hubbard model. For the latter, at extensive energy precision on lattices from $10\\times10$ to $120\\times120$, a routed SOSSA gives a phase-estimation with up to $\\sim 7\\times$ and $\\sim10\\times$ less Toffoli and active-volume compared to a prior baseline. Our circuits also outperform by more than $2\\times$ recent router-based block encoding algorithms and compete with the more performant trotterization-based phase estimation on active volume for sizes up to $20\\times 20$.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.19634",
+  "pdf": "https://arxiv.org/pdf/2612.19634",
+  "html": "https://arxiv.org/html/2612.19634"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.19634v1/figures/N=4_d=2_shared_ctrl_Toff_OZX.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-15T02:29:23.349Z",
+  "hook": "A new quantum lattice routing algorithm reduces Toffoli gates by up to 7x and active volume by 10x for Fermi-Hubbard models.",
+  "tldr": [
+   "Introduced block-encoding techniques for spatially varying multi-texture lattice Hamiltonians.",
+   "Developed the Axis-Sequential Expansion Router (ASER) alongside query layer reuse and 4-batch Toffoli synthillation.",
+   "Cut non-Clifford routing costs to ~1.5N Toffolis per query and sped up phase estimation across lattice sizes up to 120x120."
+  ],
+  "whyItMatters": "Simulating complex materials on early fault-tolerant quantum computers demands steep gate overheads; this reduces core circuit sizes by nearly an order of magnitude.",
+  "eli5": "Simulating an entire grid of interacting electrons usually requires re-routing instructions over and over like a clumsy delivery driver. This method finds a clever shortcut across the grid so delivery trips share pathways, drastically slashing the computer's workload.",
+  "keyNumbers": [
+   {
+    "value": "~1.5N",
+    "label": "Routing Toffolis per query",
+    "context": "Achieved for long query sequences by reusing outermost routing layers."
+   },
+   {
+    "value": "~26%",
+    "label": "Active volume reduction",
+    "context": "Saved on shared-control Toffolis via 4-batch synthillation."
+   },
+   {
+    "value": "~7x",
+    "label": "Toffoli reduction factor",
+    "context": "Improvement in phase-estimation for Fermi-Hubbard vs prior baseline."
+   },
+   {
+    "value": "~10x",
+    "label": "Active-volume reduction factor",
+    "context": "Maximum reduction achieved over prior baseline for Fermi-Hubbard lattices up to 120x120."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "multi-texture Hamiltonians",
+    "shortDef": "Lattice Hamiltonians formed by sums of local operator patterns translated with spatially varying strengths.",
+    "eli5Def": "A mathematical map describing particles on a grid where interactions follow patterns that shift across different areas.",
+    "wikiTitle": null
+   },
+   {
+    "term": "block-encoding",
+    "shortDef": "Embedding a non-unitary matrix into a submatrix of a larger unitary quantum operator.",
+    "eli5Def": "Sneaking a general physics formula into a quantum gate operation by tucking it into the corner of a larger circuit matrix.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Toffoli gate",
+    "shortDef": "A universal 3-qubit controlled-controlled-NOT gate, typically costly in fault-tolerant quantum circuits.",
+    "eli5Def": "A key logic gate in quantum computers that acts like a switch with two safety locks, making it expensive to build error-free.",
+    "wikiTitle": "Toffoli gate"
+   },
+   {
+    "term": "active volume",
+    "shortDef": "Spacetime volume metric in fault-tolerant quantum computing measuring active qubit footprint and time cycles.",
+    "eli5Def": "A measure of how much computer space and time a quantum program consumes while running.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Fermi-Hubbard model",
+    "shortDef": "A cornerstone theoretical model describing interacting electrons on a crystal lattice.",
+    "eli5Def": "A toy model of electrons hopping around on a grid, essential for understanding exotic magnetic materials and superconductors.",
+    "wikiTitle": "Hubbard model"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 65
+ }
+}

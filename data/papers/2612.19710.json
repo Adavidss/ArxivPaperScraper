@@ -1,0 +1,89 @@
+{
+ "id": "2612.19710",
+ "version": 1,
+ "title": "Generalized Hierarchical Block Encoding for Matrix Product State Compression of Arbitrary-Dimensional Data",
+ "authors": [
+  {
+   "name": "Max G. Richter"
+  },
+  {
+   "name": "Myron Theocharakis"
+  },
+  {
+   "name": "Alan Piovesana"
+  },
+  {
+   "name": "Aaron Sander"
+  }
+ ],
+ "categories": [
+  "physics.data-an",
+  "cs.IT",
+  "physics.med-ph",
+  "quant-ph"
+ ],
+ "primaryCategory": "physics.data-an",
+ "published": "2026-12-12T06:54:13Z",
+ "updated": "2026-12-12T06:54:13Z",
+ "abstract": "Scientific imaging and simulation produce arrays that are large, multi-dimensional and costly to store, and the redundancy worth exploiting runs across all of their axes at once. Quantum-inspired methods such as matrix product states (MPS) are emerging as compressors for such data, but the existing MPS encodings inherit a restrictive geometry from their origin in quantum physics, typically requiring power-of-two dimensions. Real measurements rarely have such dimensions and must be padded before they can be compressed this way, which wastes much of what the method saves. Here we overcome this restriction and introduce the Generalized Hierarchical Block Encoding (G-HBE), which factorizes each axis into primes and assembles a balanced hierarchy of blocks, mapping an array of any shape and any number of axes onto an MPS. We benchmark it on 2D, 3D and 4D magnetic resonance data against classical compressors. Compressing a four-dimensional fMRI image as a single tensor reaches compression ratio 21.6 at matched image quality, against 3.1 when the same block is compressed volume by volume, and the gain grows with each axis kept whole. G-HBE passes zfp on all three datasets and SZ3 on the four-dimensional series, while trailing JPEG 2000 in two dimensions and TTHRESH in three and four, at compression ratio 100 by 0.09 in structural similarity in three dimensions and by 0.05 in four, so that the gap nearly halves with the added axis. Quantum-inspired compression therefore becomes available to data of any shape with G-HBE, and the advantage grows with every axis that is in the data.",
+ "comment": "17 pages, 11 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.19710",
+  "pdf": "https://arxiv.org/pdf/2612.19710",
+  "html": "https://arxiv.org/html/2612.19710"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.19710v1/MRI_1.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-15T02:29:23.349Z",
+  "hook": "A quantum-inspired algorithm compresses arbitrary 4D fMRI datasets at a 21.6 ratio without power-of-two padding.",
+  "tldr": [
+   "Created Generalized Hierarchical Block Encoding to map data arrays of any shape onto matrix product states.",
+   "Factorized each array axis into primes and assembled a balanced hierarchy of blocks to bypass power-of-two limits.",
+   "Achieved a 21.6 compression ratio on 4D fMRI with matched quality, outperforming volume-by-volume compression by 7x."
+  ],
+  "whyItMatters": "Massive scientific and medical datasets strain storage systems; adapting quantum physics algorithms to compress raw shapes without wasteful padding makes data pipelines far more efficient.",
+  "eli5": "Old quantum compression tricks only worked if an image's size was an exact power of two, forcing scientists to pad images with empty space. A new method breaks any image shape into prime building blocks, shrinking multidimensional images cleanly.",
+  "keyNumbers": [
+   {
+    "value": "21.6",
+    "label": "compression ratio",
+    "context": "Compression ratio achieved on a 4D fMRI image compressed as a single tensor."
+   },
+   {
+    "value": "3.1",
+    "label": "baseline compression ratio",
+    "context": "Compression ratio when the same 4D fMRI dataset is compressed volume by volume."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Matrix product state",
+    "shortDef": "A tensor network representation expressing a high-dimensional state as a chain of contracted matrices.",
+    "eli5Def": "A clever mathematical way to compress gigantic multi-dimensional blocks of numbers into a tidy chain of smaller matrices.",
+    "wikiTitle": "Matrix product state"
+   },
+   {
+    "term": "fMRI",
+    "shortDef": "Functional magnetic resonance imaging, measuring brain activity by tracking blood flow changes.",
+    "eli5Def": "A scanner that takes 3D movies of the brain working over time.",
+    "wikiTitle": "Functional magnetic resonance imaging"
+   },
+   {
+    "term": "Structural similarity",
+    "shortDef": "A perceptual metric measuring degradation in visual quality between two images.",
+    "eli5Def": "A score telling you how similar a compressed image looks to the original human eye.",
+    "wikiTitle": "Structural similarity index measure"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 55
+ }
+}

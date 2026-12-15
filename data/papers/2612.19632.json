@@ -1,0 +1,95 @@
+{
+ "id": "2612.19632",
+ "version": 1,
+ "title": "Efficient Quantum Hermite Transform via Circular Modes",
+ "authors": [
+  {
+   "name": "Chaowen Guan"
+  },
+  {
+   "name": "Akshit Katiyar"
+  },
+  {
+   "name": "Shengqiao Luo"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.DS"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-12T04:28:41Z",
+ "updated": "2026-12-12T04:28:41Z",
+ "abstract": "We use the circular modes of the two dimensional isotropic harmonic oscillator to construct a quantum Hermite transform (QHT). For \\(N\\ge2\\) and \\(0<ε\\le1/10\\), the circuit coherently synthesizes the sampled Hermite expansion of any normalized superposition of the first \\(N\\) degree labels. The joint output is within norm distance \\(ε\\) of the sampled expansion tensored with the all zero state of the auxiliary registers. A uniform grid with \\(M=2^m\\) points per coordinate suffices for \\(M=Θ(N+\\log(N/ε))\\). On this grid, the circuit uses \\(\\widetilde O((\\log N+\\log(1/ε))^3)\\) two qubit gates and \\(O((\\log N+\\log(1/ε))^2)\\) ancilla qubits. For \\(N>\\log(1/ε)\\) this sufficient grid is linear in \\(N\\), whereas the sufficient grid reported by Jain et al.\\ scales as \\(Θ(N^{9/4}ε^{-13/4})\\). An annular proposal and coherent rejection sampling prepare a circular mode on the Cartesian grid. Phase estimation of angular rotations erases the degree label coherently. A fixed mode mixer converts the circular mode to a Cartesian Hermite state and a ground state factor, which the circuit unprepares.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.19632",
+  "pdf": "https://arxiv.org/pdf/2612.19632",
+  "html": "https://arxiv.org/html/2612.19632"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.19632v1/figures/radial-annulus-proposal-weights.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-15T02:29:23.349Z",
+  "hook": "A new quantum Hermite transform uses circular modes to shrink grid requirements from O(N^2.25) to linear scaling.",
+  "tldr": [
+   "Constructed an efficient quantum Hermite transform (QHT) using 2D isotropic harmonic oscillator circular modes.",
+   "Combined annular proposals, coherent rejection sampling, and angular rotation phase estimation on a Cartesian grid.",
+   "Achieved poly-logarithmic two-qubit gate complexity and reduced required grid points per coordinate to linear in N."
+  ],
+  "whyItMatters": "Hermite transforms are central to continuous-variable quantum algorithms; dramatically lowering grid resolution needs makes high-degree quantum state synthesis practical.",
+  "eli5": "Drawing a complex, wavy mathematical shape onto a digital grid usually requires packing millions of microscopic pixels. By starting with smooth circular shapes first and morphing them, this algorithm reaches high precision with far fewer pixels.",
+  "keyNumbers": [
+   {
+    "value": "1/10",
+    "label": "Maximum error bound",
+    "context": "Upper bound on error tolerance ε for the construct's validity."
+   },
+   {
+    "value": "Θ(N + log(N/ε))",
+    "label": "Grid points per coordinate",
+    "context": "Uniform grid scaling achieved, becoming linear in N when N > log(1/ε)."
+   },
+   {
+    "value": "Θ(N^(9/4) ε^(-13/4))",
+    "label": "Prior grid scaling",
+    "context": "Grid resolution required by previous methods (Jain et al.) superseded by this work."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "quantum Hermite transform",
+    "shortDef": "A quantum circuit operation transforming state amplitudes into Hermite polynomial basis coefficients.",
+    "eli5Def": "A quantum routine that breaks down a complex wave shape into neat building blocks called Hermite functions.",
+    "wikiTitle": null
+   },
+   {
+    "term": "circular modes",
+    "shortDef": "Eigenstates of 2D isotropic harmonic oscillators characterized by distinct angular momentum and energy.",
+    "eli5Def": "Natural spiral-shaped vibration patterns of a quantum ball rolling inside a round bowl.",
+    "wikiTitle": null
+   },
+   {
+    "term": "coherent rejection sampling",
+    "shortDef": "A quantum algorithm filtering candidate quantum states into a target state without measuring or collapsing coherence.",
+    "eli5Def": "A way for a quantum computer to discard bad guesses without checking them out loud, keeping the quantum magic alive.",
+    "wikiTitle": "Rejection sampling"
+   },
+   {
+    "term": "ancilla qubits",
+    "shortDef": "Auxiliary qubits used to perform intermediate operations or store temporary computational scratchpad data.",
+    "eli5Def": "Extra helper qubits that a quantum computer uses as scratch paper during a complicated calculation.",
+    "wikiTitle": "Ancilla bit"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 50
+ }
+}

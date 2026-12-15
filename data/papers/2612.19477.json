@@ -1,0 +1,78 @@
+{
+ "id": "2612.19477",
+ "version": 1,
+ "title": "Infinite-dimensional integration by parts for conditioned diffusions and applications to barrier option Greeks",
+ "authors": [
+  {
+   "name": "Kensuke Ishitani"
+  }
+ ],
+ "categories": [
+  "math.PR"
+ ],
+ "primaryCategory": "math.PR",
+ "published": "2026-12-11T23:14:40Z",
+ "updated": "2026-12-11T23:14:40Z",
+ "abstract": "We derive infinite-dimensional integration-by-parts formulae of arbitrary finite order for diffusion processes and diffusion bridges conditioned to stay in a time-dependent open set $G(t)\\subset\\mathbb R^d$. The first formula expresses the expectation of an $m$th-order directional derivative of a test functional as a limit of symmetric difference quotients involving $2^m$ path deformations. It requires no regularity of the boundary or of the diffusion coefficients. The second formula expresses the same expectation as the sum of a weighted interior term and boundary terms. Each boundary term is an integral over the time and position of a single contact with the boundary. We establish this formula under suitable assumptions in three cases involving covariance-preserving directions on smooth moving domains, spatially constant covariance with gradient-type drift, and one-dimensional diffusions between two curves of Sobolev regularity in time. For Brownian bridges in smooth fixed domains, the boundary term agrees with that of Hariya. For Brownian motion and Brownian bridges between two curves, we derive formulae of arbitrary finite order from the first-order formula of Funaki and Ishitani. At second order, we also give a formula with two explicit contact times. For contacts with different walls, the intervening path segment is Brownian house-moving, up to reflection. As an application, we compute Greeks of arbitrary finite order for barrier options in the Black--Scholes, positive Heston and shifted SABR models. For bounded Borel payoffs depending on the terminal log-price, the average log-price or the average price, the resulting formulae involve the payoff itself and recursively computed weights.",
+ "comment": "103 pages",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.19477",
+  "pdf": "https://arxiv.org/pdf/2612.19477",
+  "html": "https://arxiv.org/html/2612.19477"
+ },
+ "source": "follow",
+ "matchedKeywords": [
+  "SABRE"
+ ],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-15T02:29:23.349Z",
+  "hook": "New integration-by-parts formulas compute arbitrary-order Greeks for barrier options without boundary regularity.",
+  "tldr": [
+   "Derived infinite-dimensional integration-by-parts formulas of arbitrary finite order for conditioned diffusion processes.",
+   "Split expected path derivatives into interior terms and boundary integrals over contact times with domain walls.",
+   "Calculated Greeks of arbitrary finite order for barrier options across Black-Scholes, positive Heston, and shifted SABR models."
+  ],
+  "whyItMatters": "Evaluating financial risks (Greeks) for options with complex price boundaries is notoriously difficult; this work gives exact mathematical formulas without needing smooth boundaries.",
+  "eli5": "Imagine tracking a wandering bee trapped inside a box. This paper discovers exact math rules to calculate how tiny changes to the box or the bee's flight change its chances of hitting the walls.",
+  "keyNumbers": [
+   {
+    "value": "103",
+    "label": "paper pages",
+    "context": "Manuscript length providing exhaustive mathematical proofs."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Diffusion process",
+    "shortDef": "A continuous-time stochastic process with continuous paths, like Brownian motion with drift.",
+    "eli5Def": "A mathematical model describing random, jittery movement over time.",
+    "wikiTitle": "Diffusion process"
+   },
+   {
+    "term": "Barrier option",
+    "shortDef": "A financial derivative whose payoff depends on whether the underlying asset hits a preset level.",
+    "eli5Def": "A financial bet that only pays out if a stock price stays inside (or hits) a specific boundary.",
+    "wikiTitle": "Barrier option"
+   },
+   {
+    "term": "Greeks",
+    "shortDef": "Sensitivities of a financial derivative's price to underlying parameters like asset price or volatility.",
+    "eli5Def": "Measurements that show how much an investment's price shifts when the market moves slightly.",
+    "wikiTitle": "Greeks (finance)"
+   },
+   {
+    "term": "Diffusion bridge",
+    "shortDef": "A diffusion process conditioned to start and end at specified values at fixed times.",
+    "eli5Def": "A random jittery path forced to begin and end at two exact points in time.",
+    "wikiTitle": "Brownian bridge"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 60
+ }
+}

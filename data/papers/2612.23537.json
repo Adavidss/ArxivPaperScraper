@@ -1,0 +1,122 @@
+{
+ "id": "2612.23537",
+ "version": 1,
+ "title": "Subspace Enrichment for Distributed-Memory Real-Space Parallel DMRG",
+ "authors": [
+  {
+   "name": "Matthew Blomquist"
+  },
+  {
+   "name": "Gregor Daiß"
+  },
+  {
+   "name": "Alec Dektor"
+  },
+  {
+   "name": "Elijah Pelofske"
+  },
+  {
+   "name": "Philip Fackler"
+  },
+  {
+   "name": "William Godoy"
+  },
+  {
+   "name": "Abhijith Jayakumar"
+  },
+  {
+   "name": "Katherine Klymko"
+  },
+  {
+   "name": "Neil Mehta"
+  },
+  {
+   "name": "Pedro Valero-Lara"
+  },
+  {
+   "name": "Patrick Diehl"
+  },
+  {
+   "name": "Ermal Rrapaj"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-15T01:27:58Z",
+ "updated": "2026-12-15T01:27:58Z",
+ "abstract": "The density-matrix renormalization group (DMRG) is a leading numerical method for computing ground states of strongly correlated quantum systems, but its inherently sequential sweep structure limits the system sizes and bond dimensions accessible in practice. Real-space parallel DMRG alleviates this bottleneck by partitioning the matrix product state across processors and updating partitions concurrently, distributing both computation and memory. However, increasing the number of partitions slows per-sweep convergence relative to serial DMRG and, in systems with periodic or long-range couplings, two-site updates can stall in local minima. In this work, we extend real-space parallel DMRG with subspace-enrichment methods-including single-site DMRG with density-matrix correction (DMRG1c), strictly single-site DMRG (DMRG3s), controlled bond expansion (CBE), and alternating minimum energy (AMEn)-as well as hybrid variants. We benchmark these algorithms on a 100-site periodic spin-1 Heisenberg chain and a frustrated 12x12 triangular-lattice Heisenberg cylinder up to a bond dimension of 7516, examining stability, per-sweep convergence, and strong scaling. While local subspace enrichment improves convergence in serial and low-rank runs, global-residual methods such as AMEn can oscillate or stagnate at higher partition counts. To mitigate rank dependent convergence degradation on periodic systems, we introduce a global Ritz correction that fits a low-rank approximation of the global residual and combines it with the distributed state via a Rayleigh-Ritz step. Overall, we find the single-site methods with subspace enrichment, particularly DMRG1c, DMRG3s, and CBE, deliver a substantially better mix of parallel scalability and convergence behavior than the distributed two-site DMRG and that our global Ritz correction approach achieves the lowest, nearly rank-independent, error on the periodic chain.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.23537",
+  "pdf": "https://arxiv.org/pdf/2612.23537",
+  "html": "https://arxiv.org/html/2612.23537"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.23537v1/figures/schematics/symmetric_communication.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-16T02:34:03.198Z",
+  "hook": "Subspace enrichment scales parallel quantum simulations up to bond dimension 7516 while overcoming local minima.",
+  "tldr": [
+   "Extended real-space parallel DMRG using multiple subspace-enrichment schemes to improve parallel ground-state calculations.",
+   "Benchmarked algorithms on a 100-site periodic spin chain and 12x12 triangular cylinder up to bond dimension 7516, adding a global Ritz correction.",
+   "Single-site methods like DMRG1c, DMRG3s, and CBE scaled and converged better than two-site updates, with Ritz correction reaching the lowest error."
+  ],
+  "whyItMatters": "Simulating complex quantum materials requires massive computing power that traditionally struggles to scale across parallel supercomputers. Better parallel algorithms let researchers study larger, highly entangled systems critical for next-generation materials and quantum devices.",
+  "eli5": "Imagine a team of artists painting a massive mural where each person works on their own section at the same time. If they don't coordinate how their edges meet, the overall picture gets distorted or stuck; this work gives the artists better ways to blend the seams and correct mistakes globally.",
+  "keyNumbers": [
+   {
+    "value": "7516",
+    "label": "Max bond dimension",
+    "context": "Maximum bond dimension reached in benchmarks on the frustrated triangular-lattice cylinder."
+   },
+   {
+    "value": "100",
+    "label": "Sites in spin-1 chain",
+    "context": "Size of the periodic spin-1 Heisenberg chain used for benchmarking stability and convergence."
+   },
+   {
+    "value": "12x12",
+    "label": "Lattice dimensions",
+    "context": "Dimensions of the frustrated triangular-lattice Heisenberg cylinder tested."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "DMRG",
+    "shortDef": "Density-matrix renormalization group, an algorithm for finding ground states of 1D and quasi-2D quantum systems.",
+    "eli5Def": "A numerical recipe that zooms in on the most important quantum connections to find a system's lowest-energy state.",
+    "wikiTitle": "Density matrix renormalization group"
+   },
+   {
+    "term": "Bond dimension",
+    "shortDef": "The matrix rank limit that determines the maximum quantum entanglement captured in a tensor network.",
+    "eli5Def": "A setting that controls how much quantum entanglement the simulation can remember; higher means more accurate but costlier.",
+    "wikiTitle": "Matrix product state"
+   },
+   {
+    "term": "Subspace enrichment",
+    "shortDef": "Techniques that dynamically expand the basis of a tensor network to avoid getting stuck in local energy minima.",
+    "eli5Def": "A trick that gives the simulation extra mathematical breathing room so it doesn't get stuck in a bad guess.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Rayleigh-Ritz step",
+    "shortDef": "A variational projection technique used to compute optimal eigenvalues and eigenvectors within a given subspace.",
+    "eli5Def": "A mathematical tool to find the absolute best mixture of trial solutions that minimizes overall energy.",
+    "wikiTitle": "Rayleigh–Ritz method"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

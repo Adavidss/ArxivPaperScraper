@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T02:29:23.349Z",
+ "generatedAt": "2026-12-16T02:34:03.198Z",
  "suggestions": [
   {
    "name": "Sabre kais",
@@ -60,26 +60,6 @@
     "Low-Field J-Coupling Spectroscopy Measured with a Diamond Nitrogen Vacancy Spectrometer"
    ],
    "paperCount": 1
-  },
-  {
-   "name": "Siddhant Midha",
-   "slug": "siddhant-midha",
-   "score": 4,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2612.17305",
-    "2612.13693",
-    "2611.03624"
-   ],
-   "recentTitles": [
-    "Universal local decoders for confined quantum LDPC codes",
-    "Belief Propagation for Tensor Networks: A Free Energy Perspective"
-   ],
-   "paperCount": 4
   },
   {
    "name": "Mark M. Wilde",
@@ -163,26 +143,6 @@
    "paperCount": 4
   },
   {
-   "name": "Zihao Li",
-   "slug": "zihao-li",
-   "score": 3,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2612.17315",
-    "2610.31443",
-    "2609.38145"
-   ],
-   "recentTitles": [
-    "Optimal Verification of Graph States with Minimal Measurement Settings",
-    "ConQEC: Concolic Testing for Quantum Error-Correcting Code Implementations"
-   ],
-   "paperCount": 3
-  },
-  {
    "name": "Huangjun Zhu",
    "slug": "huangjun-zhu",
    "score": 3,
@@ -199,6 +159,46 @@
    "recentTitles": [
     "Optimal Verification of Graph States with Minimal Measurement Settings",
     "Sharp Uniform Fisher Information Bounds from Projective Designs"
+   ],
+   "paperCount": 3
+  },
+  {
+   "name": "M. Cerezo",
+   "slug": "m-cerezo",
+   "score": 3,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.17309",
+    "2612.17283",
+    "2610.37589"
+   ],
+   "recentTitles": [
+    "Coherent-core simulation for quantum dynamics",
+    "Coherent-core simulation of out-of-time-order correlators"
+   ],
+   "paperCount": 3
+  },
+  {
+   "name": "Siddhant Midha",
+   "slug": "siddhant-midha",
+   "score": 3,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.17305",
+    "2612.13693",
+    "2611.03624"
+   ],
+   "recentTitles": [
+    "Universal local decoders for confined quantum LDPC codes",
+    "Belief Propagation for Tensor Networks: A Free Energy Perspective"
    ],
    "paperCount": 3
   }

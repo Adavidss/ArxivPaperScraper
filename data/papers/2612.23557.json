@@ -1,0 +1,83 @@
+{
+ "id": "2612.23557",
+ "version": 1,
+ "title": "Nonmonotonic Annealing from Two Gap Scales in Kerr-Cat Quantum Annealers",
+ "authors": [
+  {
+   "name": "Yaocheng Chen"
+  },
+  {
+   "name": "Jiapei Zhuang"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-15T01:47:57Z",
+ "updated": "2026-12-15T01:47:57Z",
+ "abstract": "Avoided crossings in Kerr-cat quantum annealers are governed not by a single minimum gap, but by two gap scales: the pump driving the crossing also enlarges the cats and exponentially suppresses tunneling. One parameter $g$ fixes the shifted minimum gap, the adiabatic exponent, and a two-level mixing floor $w_{\\min}(g)$ causing nonmonotonic annealing: at $g=0.10$, a 16-fold slower sweep cuts success 40-fold ($0.36$ to $0.009$). Landscape-based semiclassical curves predict $96\\%$ of 687 exact failure probabilities within a factor of two, while at present device loss slower ramps lose their advantage.",
+ "comment": "6 pages, 3 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.23557",
+  "pdf": "https://arxiv.org/pdf/2612.23557",
+  "html": "https://arxiv.org/html/2612.23557"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-16T02:34:03.198Z",
+  "hook": "Slowing down a Kerr-cat annealer 16-fold can cut its success probability by 40-fold due to a two-gap-scale crossing.",
+  "tldr": [
+   "Identified two competing gap scales governing avoided crossings in Kerr-cat quantum annealers.",
+   "Derived how pump-driven cat enlargement suppresses tunneling, creating a mixing floor governed by parameter g.",
+   "Demonstrated that at g=0.10, slower ramps reduce success from 0.36 to 0.009, with 96% of sweeps accurately predicted."
+  ],
+  "whyItMatters": "Conventional quantum adiabatic intuition assumes that driving a process slower always improves success. Showing that slower sweeps drastically reduce fidelity forces quantum hardware designers to completely rethink Kerr-cat control schedules.",
+  "eli5": "Usually, going slower around a sharp corner keeps you on track. Here, going slower actually makes the road vanish underneath you, causing a 16-times slower sweep to fail 40 times more often.",
+  "keyNumbers": [
+   {
+    "value": "40-fold",
+    "label": "success reduction",
+    "context": "Decrease in success rate (from 0.36 to 0.009) when slowing the sweep 16-fold at g=0.10"
+   },
+   {
+    "value": "0.10",
+    "label": "parameter g",
+    "context": "Value at which the nonmonotonic drop in annealing success was evaluated"
+   },
+   {
+    "value": "96%",
+    "label": "prediction accuracy",
+    "context": "Share of 687 exact failure probabilities predicted within a factor of two"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "avoided crossings",
+    "shortDef": "Points where two energy levels approach closely but do not cross due to quantum coupling.",
+    "eli5Def": "Narrow gaps where two energy paths come dangerously close together without touching.",
+    "wikiTitle": "Avoided crossing"
+   },
+   {
+    "term": "Kerr-cat",
+    "shortDef": "Quantum states formed in a Kerr nonlinear resonator using superpositions of coherent states.",
+    "eli5Def": "A quantum state acting like Schrödinger's cat, living in two distinct classical states simultaneously.",
+    "wikiTitle": "Cat state"
+   },
+   {
+    "term": "nonmonotonic annealing",
+    "shortDef": "Annealing where success probability does not steadily increase as operation time increases.",
+    "eli5Def": "A counterintuitive situation where moving slower through a quantum process actually yields worse results.",
+    "wikiTitle": "Quantum annealing"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

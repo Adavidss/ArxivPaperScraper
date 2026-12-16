@@ -1,0 +1,84 @@
+{
+ "id": "2612.20143",
+ "version": 1,
+ "title": "Quantum Estimation of Feynman-Kac Functionals",
+ "authors": [
+  {
+   "name": "Eyal Neuman"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "q-fin.PR"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-12T17:39:46Z",
+ "updated": "2026-12-12T17:39:46Z",
+ "abstract": "We develop quantum algorithms for estimating normalized Feynman-Kac functionals of finite-state Markov chains when the normalizing constant is unknown. We derive an estimator that achieves an error of $ε$ using $\\widetilde O(ε^{-1})$ quantum queries, compared with the $O(ε^{-2})$ samples required by classical self-normalized importance sampling. For an explicit family of one-step chains, we remove the logarithmic factors from the quantum upper bound and prove matching lower bounds, establishing optimal query complexities of $Θ(ε^{-1})$ for quantum algorithms and $Θ(ε^{-2})$ for randomized classical algorithms. As a financial application, we combine quantum mean estimation with conditional Gaussian integration and multilevel Monte Carlo to price arithmetic Asian call options in the normal SABR model. For a pricing error of $ε$, the quantum algorithm uses $\\widetilde O(ε^{-1})$ gates, compared with $\\widetilde O(ε^{-2})$ operations for the corresponding classical multilevel algorithm.",
+ "comment": "40 pages",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.20143",
+  "pdf": "https://arxiv.org/pdf/2612.20143",
+  "html": "https://arxiv.org/html/2612.20143"
+ },
+ "source": "follow",
+ "matchedKeywords": [
+  "SABRE"
+ ],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-16T02:34:03.198Z",
+  "hook": "A new quantum algorithm estimates normalized Feynman-Kac functionals with a quadratic speedup over classical sampling.",
+  "tldr": [
+   "Created quantum algorithms to estimate normalized Feynman-Kac expectations on finite-state Markov chains.",
+   "Combined quantum mean estimation with conditional Gaussian integration and multilevel Monte Carlo techniques.",
+   "Achieved an optimal query error scaling of O~(ε⁻¹), quadratically outperforming classical O(ε⁻²) sampling."
+  ],
+  "whyItMatters": "Many physical simulations and complex financial derivative evaluations rely on Feynman-Kac formulas; this quadratic speedup turns intractable multi-day calculations into practical quantum jobs.",
+  "eli5": "If you want to simulate rare events like market crashes or chemical reactions, normal computers have to roll the dice millions of times. A quantum computer can use wave interference to get the same accuracy with vastly fewer rolls.",
+  "keyNumbers": [
+   {
+    "value": "Θ(ε⁻¹)",
+    "label": "Quantum query complexity",
+    "context": "Optimal quantum query complexity achieved, beating classical Θ(ε⁻²)"
+   },
+   {
+    "value": "Θ(ε⁻²)",
+    "label": "Classical query complexity",
+    "context": "Randomized classical query baseline for estimating the functionals"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Feynman-Kac formula",
+    "shortDef": "A mathematical link between parabolic partial differential equations and stochastic processes.",
+    "eli5Def": "A bridge that lets you solve difficult physics equations by simulating random paths wandering around.",
+    "wikiTitle": "Feynman–Kac formula"
+   },
+   {
+    "term": "Markov chain",
+    "shortDef": "A random sequence of events where the next state depends only on the current state.",
+    "eli5Def": "A board game where where you go next depends only on the tile you are standing on right now.",
+    "wikiTitle": "Markov chain"
+   },
+   {
+    "term": "Multilevel Monte Carlo",
+    "shortDef": "A variance reduction method that balances accuracy and computational cost across multiple grid levels.",
+    "eli5Def": "A clever shortcut that does most random tests on cheap, blurry simulations and only a few on expensive, sharp ones.",
+    "wikiTitle": "Multilevel Monte Carlo method"
+   },
+   {
+    "term": "Asian option",
+    "shortDef": "A financial derivative whose payoff depends on the average price of the underlying asset over time.",
+    "eli5Def": "A financial bet based on the average price of an asset over an entire month rather than just the final day.",
+    "wikiTitle": "Asian option"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 50
+ }
+}

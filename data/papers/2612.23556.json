@@ -1,0 +1,97 @@
+{
+ "id": "2612.23556",
+ "version": 1,
+ "title": "Hybrid Quantum Machine Learning for Passive OS Fingerprinting",
+ "authors": [
+  {
+   "name": "Jae Sung Kim"
+  },
+  {
+   "name": "La Alsulaim"
+  },
+  {
+   "name": "Daniel Justice"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-15T01:45:15Z",
+ "updated": "2026-12-15T01:45:15Z",
+ "abstract": "We apply a hybrid quantum-classical classifier to passive operating system fingerprinting, a task well solved by classical machine learning but not previously attempted with variational quantum circuits. Packets from the CIC-IDS 2017 capture are converted to nPrint bit vectors, stripped of label-leaking columns, and reduced to 20 features by XGBoost gain ranking. The circuit assigns one feature per qubit under a ternary angle encoding, then applies four variational layers, each re-uploading the input and combining trainable $R_Y$ and $R_Z$ rotations with a CNOT ring augmented by fixed long-range shortcuts at offsets 5 and 10. Over 12 OS versions on a stratified held-out split, the model reaches parity with a feature-matched XGBoost baseline (0.365 against 0.348 macro F1; 48.8 against 49.8 percent accuracy). We claim no quantum advantage: the margin is single-seed, and a residual path to the classifier head means the circuit's own contribution is not isolated. Under a random packet split, 20 inputs recover only 52 percent of the macro F1 this data supports, so the binding constraint is register width rather than ansatz design. Beyond the scores, the paper is a worked path from packet captures to qubits, a use of quantum computing in security other than cryptography and an evaluation protocol for testing whether such a layer earns its cost.",
+ "comment": "11 pages, 1 figure, 4 tables. Accepted at the NeurIPS 2026 Workshop on Secure and Trustworthy Quantum Machine Learning (SaTQuML)",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.23556",
+  "pdf": "https://arxiv.org/pdf/2612.23556",
+  "html": "https://arxiv.org/html/2612.23556"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-16T02:34:03.198Z",
+  "hook": "A 20-qubit hybrid circuit matches classical XGBoost on passive OS fingerprinting with 0.365 macro F1 and no quantum edge.",
+  "tldr": [
+   "Applied a variational hybrid quantum-classical classifier to passive OS fingerprinting using network packet data.",
+   "Mapped 20 XGBoost-selected features onto 20 qubits using ternary angle encoding and 4 variational layers.",
+   "Achieved parity with classical XGBoost (0.365 vs 0.348 macro F1) but verified no isolated quantum advantage."
+  ],
+  "whyItMatters": "This provides a transparent, realistic benchmark for applying quantum machine learning to cybersecurity, establishing an empirical blueprint rather than claiming unverified quantum supremacy.",
+  "eli5": "Researchers tried using a miniature quantum computer to figure out what operating system sent a network packet. The quantum system matched a standard classical algorithm, proving it can be built, but without showing any true quantum superpower yet.",
+  "keyNumbers": [
+   {
+    "value": "20",
+    "label": "features and qubits",
+    "context": "Number of features selected by XGBoost and assigned one-to-one to qubits"
+   },
+   {
+    "value": "0.365",
+    "label": "macro F1 score",
+    "context": "Achieved by the quantum model, compared to 0.348 for the matched XGBoost baseline"
+   },
+   {
+    "value": "48.8%",
+    "label": "quantum accuracy",
+    "context": "Accuracy of the hybrid quantum model versus 49.8% for the classical baseline"
+   },
+   {
+    "value": "12",
+    "label": "OS versions",
+    "context": "Number of distinct operating system versions classified"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "passive OS fingerprinting",
+    "shortDef": "Identifying an operating system by inspecting packet headers without sending probes.",
+    "eli5Def": "Guessing what computer system created a network message just by reading the envelope style.",
+    "wikiTitle": "TCP/IP stack fingerprinting"
+   },
+   {
+    "term": "variational quantum circuits",
+    "shortDef": "Quantum algorithms with tunable gate parameters optimized by classical algorithms.",
+    "eli5Def": "A quantum circuit with adjustable knobs tuned by a standard computer to learn a task.",
+    "wikiTitle": null
+   },
+   {
+    "term": "XGBoost",
+    "shortDef": "A popular, scalable gradient-boosted decision tree machine learning library.",
+    "eli5Def": "A powerful, standard computer program that makes predictions using teams of decision trees.",
+    "wikiTitle": "XGBoost"
+   },
+   {
+    "term": "macro F1",
+    "shortDef": "Unweighted mean of F1 scores across all classes, balancing precision and recall.",
+    "eli5Def": "A score that grades how well an algorithm identifies every category, even the rare ones.",
+    "wikiTitle": "F-score"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 50
+ }
+}

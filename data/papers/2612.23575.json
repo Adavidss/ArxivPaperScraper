@@ -1,0 +1,91 @@
+{
+ "id": "2612.23575",
+ "version": 1,
+ "title": "Predicting Quantum Tunneling and Annealing from the Classical Landscape of Kerr-Cat Networks",
+ "authors": [
+  {
+   "name": "Yaocheng Chen"
+  },
+  {
+   "name": "Jiapei Zhuang"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-15T02:08:54Z",
+ "updated": "2026-12-15T02:08:54Z",
+ "abstract": "Quantum annealers built from Kerr parametric oscillators (KPOs) are limited by avoided crossings where two sign configurations swap energy order. Because the pump that sweeps the network through a crossing also enlarges its cat states, the tunnel coupling $Δ_{\\mathrm c}(p)$ decays exponentially across the linear level difference $\\varepsilon(p)$, creating a two-gap-scale crossing governed by one parameter $g=κΔ_{\\mathrm d}/v$. Resolving 145 exact crossings of four- and six-oscillator networks at $h=0.5$-$1$, we show that $g$ fixes in closed form the displaced minimum gap, the adiabatic exponent, and a mixing floor $w_{\\min}(g)$ driving two-level nonmonotonic annealing (reproducing 665 exact sweeps to median log error $0.025$ vs $0.270$ for Landau-Zener). Both curves follow from the classical Weyl landscape without full diagonalization: path-uniform semiclassical tunneling captures single-flip couplings within $2\\%$ and 118 measured Kerr-cat splittings within $4\\%$ (with exact zeros), while a $\\le 3$-mode local quantum cluster and mean-field states supply two-flip couplings and $\\varepsilon(p)$, predicting 687 exact sweeps to median log error $0.058$ ($96\\%$ within a factor of two, vs $0.280$ for Landau-Zener). Beyond the companion Letter, we establish third-level contact boundaries ($0.259\\to 0.019$), an eight-configuration leakage network at seven oscillators ($0.49\\to 0.16$), and device-loss trajectories.",
+ "comment": "46 pages, 17 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.23575",
+  "pdf": "https://arxiv.org/pdf/2612.23575",
+  "html": "https://arxiv.org/html/2612.23575"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.23575v1/fig12P_dyn.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-16T02:34:03.198Z",
+  "hook": "A classical landscape model predicts 687 exact quantum sweeps to median log error 0.058 without full diagonalization.",
+  "tldr": [
+   "Modeled avoided crossings and nonmonotonic annealing dynamics in Kerr parametric oscillator networks.",
+   "Extracted single- and two-flip tunnel couplings from classical Weyl landscapes and small local quantum clusters.",
+   "Showed a single parameter g sets crossing gaps, achieving 0.025 median log error compared to 0.270 for Landau-Zener."
+  ],
+  "whyItMatters": "Simulating large quantum annealers usually requires intractable matrix diagonalization. Predicting their tunneling and failure rates from classical landscapes dramatically accelerates the design of scalable quantum hardware.",
+  "eli5": "Quantum annealers solve hard puzzles by letting particles tunnel through energy hills. Instead of simulating the full, impossibly complex quantum world, this method reads simple classical landscape maps to forecast exactly how the quantum solver will behave.",
+  "keyNumbers": [
+   {
+    "value": "145",
+    "label": "exact crossings resolved",
+    "context": "Analyzed across four- and six-oscillator Kerr-cat networks"
+   },
+   {
+    "value": "0.025",
+    "label": "median log error",
+    "context": "Accuracy of the two-level model reproducing 665 sweeps versus 0.270 for Landau-Zener"
+   },
+   {
+    "value": "96%",
+    "label": "prediction coverage",
+    "context": "Proportion of 687 exact sweep failure probabilities predicted within a factor of two"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "quantum annealers",
+    "shortDef": "Devices that find optimal solutions using quantum fluctuations like tunneling.",
+    "eli5Def": "Specialized quantum computers designed to find the lowest-energy solution to difficult optimization puzzles.",
+    "wikiTitle": "Quantum annealing"
+   },
+   {
+    "term": "avoided crossings",
+    "shortDef": "Points where two quantum energy levels approach closely but do not intersect.",
+    "eli5Def": "Moments during a quantum process where two energy tracks come close together without crossing, risking a wrong turn.",
+    "wikiTitle": "Avoided crossing"
+   },
+   {
+    "term": "Kerr parametric oscillators",
+    "shortDef": "Nonlinear optical or superconducting resonators that stabilize quantum superposition cat states.",
+    "eli5Def": "Quantum oscillators that use nonlinear effects to store information reliably in Schrödinger-cat states.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Landau-Zener",
+    "shortDef": "A formula describing the transition probability between two energy states at an avoided crossing.",
+    "eli5Def": "A standard physics rule that calculates the odds of jumping between energy tracks when passing a near-collision.",
+    "wikiTitle": "Landau–Zener formula"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "id": "2612.19898",
+ "version": 1,
+ "title": "FARoS: Feedforward-Aware Routing-integrated Scheduler in Quantum Circuit Compilation",
+ "authors": [
+  {
+   "name": "Rakesh Das"
+  },
+  {
+   "name": "Hafizur Rahaman"
+  },
+  {
+   "name": "Susmita Sur-Kolay"
+  },
+  {
+   "name": "Bhargab B. Bhattacharya"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.ET"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-12T12:02:48Z",
+ "updated": "2026-12-12T12:02:48Z",
+ "abstract": "Quantum circuit compilation typically performs mapping of logical (algorithmic) to physical qubits keeping device topology in mind, and then optimizes scheduling. However, routing affects this mapping and alters physical cost of subsequent interactions. We introduce FARoS, a feedforward-aware scheduler that interleaves backend-aware logical scheduling with bounded physical routing and propagates the resulting mapping into subsequent scheduling decisions. Across 172 matched compilation cases on 27- and 64-qubit backends, FARoS improves in 106 cases, and we observe the aggregate reductions in routed two-qubit count of 11.65% and 4.05%, respectively, over the matched staged baseline. FARoS-Safe retains all 106 improvements while preventing the 24 observed losses under the selected lexicographic routing metric. We further examine the effects of block capacity, scheduling weights, and circuit size on routing quality and compilation runtime. Conventional SABRE achieves lower aggregate routed two-qubit counts and shorter compilation times on both benchmark suites. In a separate post-routing study, a crosstalk-aware policy reduces modeled crosstalk by 80.00% with a 13.99% mean depth increase, whereas a cost-sensitive policy achieves a 9.05% reduction with only a 1.26% depth increase. On three preselected IBM hardware cases, routed CZ counts are reduced by 9.1-26.4%, with improved Hellinger-fidelity point estimates in all three executions; improvements for H1 and H2 are supported by 95% finite-shot bootstrap confidence intervals. These results demonstrate the benefit of feeding routing-integrated physical information forward into scheduling. The implementation and experimental artifacts are publicly available at https://github.com/rakesh0689-lgtm/FARoS.",
+ "comment": "15 pages, 7 figures, 12 tables. A shorter version of this work has been accepted as an extended abstract at DATE 2027",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.19898",
+  "pdf": "https://arxiv.org/pdf/2612.19898",
+  "html": "https://arxiv.org/html/2612.19898"
+ },
+ "source": "follow",
+ "matchedKeywords": [
+  "SABRE"
+ ],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.19898v1/figures/block_size_absolute.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-16T02:34:03.198Z",
+  "hook": "Interleaving qubit scheduling with routing cuts two-qubit gate counts by up to 26.4% on real IBM quantum hardware.",
+  "tldr": [
+   "Created FARoS, a quantum compiler that feeds physical routing information forward into logical scheduling.",
+   "Evaluated the scheduler across 172 benchmarks and tested it on 27- and 64-qubit IBM quantum processors.",
+   "Demonstrated a 9.1% to 26.4% reduction in routed two-qubit gates and cut modeled crosstalk by up to 80%."
+  ],
+  "whyItMatters": "Today's noisy quantum processors degrade rapidly with every added gate; smarter compilation significantly increases the accuracy of real hardware without hardware upgrades.",
+  "eli5": "Compiling a quantum program is like planning a dance on a tight stage where dancers can only interact when standing side by side. Instead of planning the steps first and bumping into walls, this planner looks ahead at the floor layout to avoid awkward steps.",
+  "keyNumbers": [
+   {
+    "value": "11.65%",
+    "label": "Gate count reduction",
+    "context": "Aggregate reduction in routed two-qubit count on 27-qubit backends"
+   },
+   {
+    "value": "4.05%",
+    "label": "Gate count reduction",
+    "context": "Aggregate reduction in routed two-qubit count on 64-qubit backends"
+   },
+   {
+    "value": "80.00%",
+    "label": "Modeled crosstalk reduction",
+    "context": "Crosstalk reduction achieved with a specialized post-routing policy"
+   },
+   {
+    "value": "9.1-26.4%",
+    "label": "Hardware CZ gate reduction",
+    "context": "Observed on three preselected IBM hardware experimental runs"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Quantum circuit compilation",
+    "shortDef": "Translating an abstract quantum algorithm into instructions executable on specific physical hardware.",
+    "eli5Def": "Translating a computer program into exact mechanical instructions a quantum chip can actually carry out.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Qubit routing",
+    "shortDef": "Inserting swap operations so interacting qubits become physical neighbors on a chip.",
+    "eli5Def": "Shuffling people between seats so the two partners who need to whisper can sit next to each other.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Crosstalk",
+    "shortDef": "Unintended interference between neighboring physical qubits during gate operations.",
+    "eli5Def": "Noise that happens when doing something to one qubit accidentally disturbs its neighbor.",
+    "wikiTitle": "Crosstalk"
+   },
+   {
+    "term": "Hellinger distance",
+    "shortDef": "A metric used to quantify the difference between two probability distributions.",
+    "eli5Def": "A mathematical score that tells you how closely your noisy experiment matched the ideal target.",
+    "wikiTitle": "Hellinger distance"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 50
+ }
+}

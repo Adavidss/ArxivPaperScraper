@@ -1,0 +1,101 @@
+{
+ "id": "2612.24816",
+ "version": 1,
+ "title": "Depth-optimal qubit routing with constraint programming",
+ "authors": [
+  {
+   "name": "Marvin Richter"
+  },
+  {
+   "name": "Mats Granath"
+  },
+  {
+   "name": "Anton Frisk Kockum"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-15T16:30:45Z",
+ "updated": "2026-12-15T16:30:45Z",
+ "abstract": "On quantum processors with limited connectivity, qubit routing inserts SWAP gates to bring interacting qubits together, potentially increasing circuit depth. Exact routing methods provide benchmarks for widely used heuristics. In this article, we show that one exact method, a published constraint-programming (CP) formulation, can count a cyclic movement of three or more qubits as one layer of parallel SWAPs even though such a layer can exchange only disjoint pairs of qubits. This formulation can therefore lead to an under-count of the depth of the returned circuit. We remedy this problem by characterizing the transitions that fit in a single swap layer as matchings on the coupling graph and enforcing this requirement in two matching-consistent CP formulations. We also introduce a SWAP-count tiebreaker and an additional constraint that helps the solver rule out impossible SWAP assignments sooner. Through experiments on random and structured circuits, we compare these formulations, validate the minimum number of added swap layers against an independent binary integer program, and measure routing quality against the widely used heuristic SABRE. On 500 square-circuit instances (up to 12 qubits and 72 CNOTs in 12 input layers), the selected CP configuration is faster than the integer program on 73% of instances, with a median paired solve-time ratio of 0.83. Our SABRE comparison covers 1227 random-circuit instances for which CP proves optimality on a linear array, square-lattice grids, and a distance-3 heavy-hexagon code layout. Across these instances (8-19 qubits and input depths of 5-30 layers), SABRE's realized depth is a median of 48% greater than that of the CP circuit. For larger circuits, our CP model could serve as a local optimization pass, rerouting sections with many SWAPs while preserving the qubit mappings at their boundaries.",
+ "comment": "28 pages, 13 figures, 2 tables",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.24816",
+  "pdf": "https://arxiv.org/pdf/2612.24816",
+  "html": "https://arxiv.org/html/2612.24816"
+ },
+ "source": "follow",
+ "matchedKeywords": [
+  "SABRE"
+ ],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.24816v1/F06_frontier.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-16T17:29:42.949Z",
+  "hook": "A standard qubit routing heuristic inflates quantum circuit depth by a median of 48% over optimal.",
+  "tldr": [
+   "Fixed an undercounting flaw in prior constraint-programming routing models where 3+ qubit cycles were treated as single swap layers.",
+   "Modeled valid simultaneous SWAP gates as graph matchings, added solver pruning constraints, and benchmarked against heuristics.",
+   "Outperformed binary integer programs in speed on 73% of test cases and revealed SABRE adds 48% excess depth across 1,227 circuits."
+  ],
+  "whyItMatters": "Quantum circuits must run quickly before noise destroys fragile quantum information. Finding the absolute minimal routing overhead helps benchmark everyday compilers and squeeze real performance out of limited hardware.",
+  "eli5": "Imagine kids sitting at desks who need to whisper to each other, but can only swap adjacent seats with one partner at a time. Previous planning math accidentally assumed three kids could rotate seats simultaneously in one second. Fixing that rule gives mathematically perfect swap schedules that reveal common shortcuts waste nearly half their time.",
+  "keyNumbers": [
+   {
+    "value": "73%",
+    "label": "faster instances",
+    "context": "Proportion of 500 square-circuit instances where the new CP formulation solved faster than an integer program."
+   },
+   {
+    "value": "0.83",
+    "label": "median solve-time ratio",
+    "context": "Median paired solve-time ratio compared to the independent binary integer program."
+   },
+   {
+    "value": "48%",
+    "label": "median excess depth",
+    "context": "How much deeper SABRE's routed circuits were compared to the optimal CP baseline across 1,227 circuits."
+   },
+   {
+    "value": "1227",
+    "label": "verified instances",
+    "context": "Number of random-circuit instances across multiple chip topologies where CP proved absolute depth optimality."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "circuit depth",
+    "shortDef": "The number of time steps required to execute a quantum circuit assuming parallel gate operations.",
+    "eli5Def": "The total duration of a quantum recipe if you run every step you can at the exact same moment.",
+    "wikiTitle": "Quantum circuit"
+   },
+   {
+    "term": "SWAP gate",
+    "shortDef": "A two-qubit quantum operation that exchanges the quantum states of two physical qubits.",
+    "eli5Def": "A move that lets two neighboring computer bits trade their memory states.",
+    "wikiTitle": "Quantum logic gate"
+   },
+   {
+    "term": "constraint programming",
+    "shortDef": "A paradigm for solving combinatorial problems by declaring constraints that variables must satisfy.",
+    "eli5Def": "A software puzzle-solver that searches for answers by crossing off everything that breaks the rules.",
+    "wikiTitle": "Constraint programming"
+   },
+   {
+    "term": "matching",
+    "shortDef": "A set of edges in a graph without common vertices, representing disjoint pairs.",
+    "eli5Def": "Pairing up items so that no single item belongs to more than one pair.",
+    "wikiTitle": "Matching (graph theory)"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 50
+ }
+}

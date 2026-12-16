@@ -1,6 +1,6 @@
 {
  "id": "2612.20289",
- "version": 1,
+ "version": 2,
  "title": "Hyperbolic Geometry of Correlation",
  "authors": [
   {
@@ -13,9 +13,9 @@
  ],
  "primaryCategory": "q-fin.ST",
  "published": "2026-12-12T22:41:03Z",
- "updated": "2026-12-12T22:41:03Z",
+ "updated": "2026-12-15T10:26:17Z",
  "abstract": "We show that the correlation parameter admits the same hyperbolic-distance interpretation in the SABR stochastic-volatility model and in the Riemannian geometry of covariance matrices. In SABR, a line of fixed strike is an equidistant curve of a vertical geodesic. This gives an exact decomposition of Hagan's function and identifies the correlation dependence of the volatility smile with a hyperbolic isometry. The same relation between absolute correlation and hyperbolic distance holds for 2-by-2 positive definite covariance matrices. For a power-law family of volatility diffusions, we derive its Gaussian curvature and identify SABR as the unique case of nonzero constant curvature. In our experiments, geodesic averaging of covariance matrices understates realised risk, while Levenberg--Marquardt converges in fewer iterations than the natural gradient. Across 65,100 FX volatility smiles, the SABR exponent beta is not identified at tradable tolerances. The quotes favour a volatility elasticity near zero over SABR and the flat 3/2 model, but only at sub-basis-point precision. The maturity structure of the skew is closer to a power law than to mean reversion. A Lean formalization accompanies the paper. The computational code and data are available on request.",
- "comment": "23 pages, 6 figures; includes a Lean formalization",
+ "comment": "23 pages, 6 figures; includes a Lean formalization. Added references and clarified the theoretical and empirical contributions",
  "doi": null,
  "links": {
   "abs": "https://arxiv.org/abs/2612.20289",
@@ -31,45 +31,45 @@
  "biteStatus": "ok",
  "bite": {
   "model": "gemini-flash-latest",
-  "generatedAt": "2026-12-16T02:34:03.198Z",
-  "hook": "Across 65,100 foreign exchange smiles, the popular SABR model's exponent parameter cannot be identified in real trading.",
+  "generatedAt": "2026-12-16T17:29:42.949Z",
+  "hook": "Financial correlation is curved: SABR volatility models and covariance matrices share hyperbolic geometry.",
   "tldr": [
-   "Connected the SABR volatility model's correlation parameter directly to the hyperbolic geometry of covariance matrices.",
-   "Proved SABR has constant Gaussian curvature and tested empirical fitting across 65,100 currency volatility curves.",
-   "Discovered that geodesic averaging underestimates risk and market data favors near-zero volatility elasticity over SABR."
+   "Demonstrated that correlation maps to hyperbolic distance in both the SABR financial model and covariance matrix spaces.",
+   "Derived Gaussian curvature for volatility diffusions, proving SABR is the unique model with nonzero constant curvature.",
+   "Tested 65,100 FX smiles: SABR's beta cannot be pinned down at tradable spreads, and skew decays like a power law."
   ],
-  "whyItMatters": "Financial models drive trillions of dollars in derivatives pricing; proving their underlying geometry reveals when common assumptions fail to measure actual market risk.",
-  "eli5": "Imagine trying to measure distance on a curved globe using a flat ruler. Researchers showed that financial correlation lives on a curved, bowl-like surface, revealing that standard math tricks secretly miscalculate financial risk.",
+  "whyItMatters": "Option pricing and portfolio risk calculations rely heavily on correlation assumptions. Viewing correlations geometrically helps avoid mathematical traps, like understating portfolio risk through naive geodesic averaging.",
+  "eli5": "Think of asset correlations not as flat numbers on a spreadsheet, but as distances on a curved, saddle-shaped surface like a Pringles chip. The math governing market volatility models turns out to mirror this curved geometry exactly.",
   "keyNumbers": [
    {
-    "value": "65,100",
-    "label": "FX smiles analyzed",
-    "context": "Evaluated across foreign exchange volatility curves to test the SABR exponent"
+    "value": "65100",
+    "label": "analyzed volatility smiles",
+    "context": "Foreign exchange volatility curves evaluated to test parameter identification and skew behavior."
    }
   ],
   "glossary": [
    {
     "term": "SABR model",
-    "shortDef": "A widely used financial model for asset prices with stochastic (randomly varying) volatility.",
-    "eli5Def": "A formula financial traders use to guess how wildly an asset price might swing over time.",
+    "shortDef": "A stochastic volatility model used widely in financial derivative pricing to capture market smiles.",
+    "eli5Def": "A financial formula that models how an asset's price and its erratic swinging change together over time.",
     "wikiTitle": "SABR volatility model"
    },
    {
-    "term": "Volatility smile",
-    "shortDef": "A pattern where options farther out of the money trade at higher implied volatilities.",
-    "eli5Def": "A U-shaped curve showing that extreme bets on a stock are priced as if wild moves are surprisingly likely.",
+    "term": "hyperbolic distance",
+    "shortDef": "Distance metric within a non-Euclidean geometry characterized by constant negative curvature.",
+    "eli5Def": "The measurement of distance on a saddle-shaped surface where parallel lines curve away from each other.",
+    "wikiTitle": "Hyperbolic geometry"
+   },
+   {
+    "term": "volatility smile",
+    "shortDef": "The curve showing implied volatility across different strike prices for options with the same maturity.",
+    "eli5Def": "A chart pattern showing that insurance against extreme market moves is priced more expensively than routine moves.",
     "wikiTitle": "Volatility smile"
    },
    {
-    "term": "Gaussian curvature",
-    "shortDef": "An intrinsic measure of the curvature at a given point on a two-dimensional surface.",
-    "eli5Def": "A number that tells you if a surface bends like a ball (positive), a sheet of paper (zero), or a saddle (negative).",
-    "wikiTitle": "Gaussian curvature"
-   },
-   {
-    "term": "Geodesic",
-    "shortDef": "The shortest or most direct path between two points on a curved surface or manifold.",
-    "eli5Def": "The straightest possible line you can draw on a curved surface, like a flight path around the Earth.",
+    "term": "geodesic",
+    "shortDef": "The shortest path between two points along a curved space or Riemannian manifold.",
+    "eli5Def": "The straightest possible path you can take between two points on a curved surface.",
     "wikiTitle": "Geodesic"
    }
   ],

@@ -1,0 +1,114 @@
+{
+ "id": "2612.27216",
+ "version": 1,
+ "title": "Experimental advantages from tunable space-time tradeoffs in quantum circuits",
+ "authors": [
+  {
+   "name": "David T. Stephen"
+  },
+  {
+   "name": "Oliver Hart"
+  },
+  {
+   "name": "Daniel Mills"
+  },
+  {
+   "name": "Alexey V. Gorshkov"
+  },
+  {
+   "name": "Dominik Hangleiter"
+  },
+  {
+   "name": "Michael J. Gullans"
+  },
+  {
+   "name": "Andrew C. Potter"
+  },
+  {
+   "name": "Michael Foss-Feig"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-16T18:58:13Z",
+ "updated": "2026-12-16T18:58:13Z",
+ "abstract": "Adaptive quantum circuits use ancilla qubits, mid-circuit measurements, and classical feedforward to reshape quantum logic. However, the additional qubits and operations required to implement adaptive circuits can outweigh their benefits at experimentally relevant scales. Building on the principles of measurement-based quantum computation, we introduce Quantum Universal Adaptive Circuits (QUACs), a unifying framework for compiling arbitrary unitary circuits into logically equivalent adaptive circuits with a specified number of ancilla qubits. By adjusting the number of ancilla qubits, QUACs enable tunable space-depth tradeoffs, and we use a mapping to matrix product states to prove that entangling gate depth scales inversely with ancilla count. We apply QUACs to a suite of real-world algorithms, observing a universal scaling law for space-depth tradeoffs and identifying simple circuit parameters that predict the performance of QUACs. We then demonstrate the experimental advantages of QUACs on a 98-qubit trapped-ion quantum processor. On benchmark circuits representing digitized time evolution on 64 qubits, we observe that QUACs can simultaneously halve the circuit runtime and error per time-evolution step using only 8 ancilla qubits. By combining QUACs with hybrid quantum-classical circuit compression techniques, we also sample from deep 500-qubit circuits with up to 100 T gates with high fidelity [estimated $\\overline{\\text{XEB}} = 0.36(7)$]. Finally, we use QUACs to rederive and extend existing low-depth adaptive circuit constructions, prove new bounds on the space and depth requirements of measurement-based quantum computation, and identify opportunities for more flexible compilation in fault-tolerant architectures.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.27216",
+  "pdf": "https://arxiv.org/pdf/2612.27216",
+  "html": "https://arxiv.org/html/2612.27216"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.27216v1/figures/main_condensed.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-17T13:39:59.216Z",
+  "hook": "Using 8 extra ancilla qubits simultaneously halves both circuit runtime and error on a 64-qubit system.",
+  "tldr": [
+   "Developed Quantum Universal Adaptive Circuits (QUACs) to trade extra ancilla qubits for reduced circuit depth.",
+   "Tested the compilation framework on a 98-qubit trapped-ion processor across standard time-evolution circuits.",
+   "Halved circuit runtime and step error with 8 ancillas on 64 qubits, and sampled 500-qubit circuits with up to 100 T gates."
+  ],
+  "whyItMatters": "Quantum circuits often fail because long runtimes let decoherence ruin fragile data. Trading a few spare qubits for shallower circuits substantially improves experimental results.",
+  "eli5": "Imagine cooking a huge dinner by yourself; it takes hours and food might burn while waiting. Hiring just a couple of helpers lets you cook in parallel, finishing in half the time before anything spoils.",
+  "keyNumbers": [
+   {
+    "value": "8",
+    "label": "ancilla qubits",
+    "context": "qubits used to cut runtime and step error in half"
+   },
+   {
+    "value": "64",
+    "label": "qubits",
+    "context": "size of the digitized time-evolution benchmark circuits"
+   },
+   {
+    "value": "500",
+    "label": "qubits",
+    "context": "deep circuit size sampled using hybrid compression"
+   },
+   {
+    "value": "0.36(7)",
+    "label": "estimated XEB",
+    "context": "cross-entropy benchmarking fidelity for 500-qubit, 100-T-gate circuits"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Ancilla qubit",
+    "shortDef": "An extra auxiliary qubit used to perform intermediate operations or error checking.",
+    "eli5Def": "A scratchpad qubit used temporarily to help do math on the main qubits.",
+    "wikiTitle": "Ancilla bit"
+   },
+   {
+    "term": "Mid-circuit measurement",
+    "shortDef": "Measuring a qubit while a circuit runs, using the outcome to alter subsequent gates.",
+    "eli5Def": "Peeking at one scratchpad answer mid-calculation to steer the rest of the steps.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Matrix product state",
+    "shortDef": "A 1D tensor network representation of quantum states with low entanglement.",
+    "eli5Def": "A math trick that represents a long line of quantum particles efficiently on a classical computer.",
+    "wikiTitle": "Matrix product state"
+   },
+   {
+    "term": "Cross-entropy benchmarking (XEB)",
+    "shortDef": "A statistical protocol to estimate the operational fidelity of a quantum processor.",
+    "eli5Def": "A test that checks whether a quantum computer generates the exact statistical patterns it was supposed to.",
+    "wikiTitle": "Cross-entropy benchmarking"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

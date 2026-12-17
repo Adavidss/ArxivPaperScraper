@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T13:39:59.216Z",
+ "model": "gemini-flash-latest",
+ "headline": "Trapped-Ion Milestones and Quantum Limits",
+ "summary": "Today's selection highlights major hardware demonstrations on 98-qubit trapped-ion systems alongside fundamental theoretical counterexamples in quantum information. On the applied side, researchers show practical simulation of emergent magnetic monopoles and ancilla-driven circuit compression, while theoretical works upend established conjectures in unclonable encryption and entanglement theory.",
+ "themes": [
+  {
+   "title": "Hardware Capabilities on Trapped-Ion Platforms",
+   "body": "Experiments on 98-qubit trapped-ion processors demonstrate scalable advantages, spanning the physical simulation of 3D spin ice monopoles and ancilla-driven circuit compilation that cuts depth and error.",
+   "paperIds": [
+    "2612.27222",
+    "2612.27216"
+   ]
+  },
+  {
+   "title": "Bounds on Entanglement & Channel Theory",
+   "body": "Foundational quantum information works dismantle existing assumptions, disproving the PPT^k conjecture across all iterations and characterizing how correlated catalysts enable exact zero-error state preparation.",
+   "paperIds": [
+    "2612.27195",
+    "2612.27193"
+   ]
+  },
+  {
+   "title": "Quantum Tomography & Cryptographic Limits",
+   "body": "New methodologies evaluate quantum states in distinct regimes, from neural-network-driven tomography at particle colliders to sum-of-squares security breaks of unclonable encryption candidates.",
+   "paperIds": [
+    "2612.27204",
+    "2612.27196"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "body": "Both 2612.27222 and 2612.27216 implement and benchmark deep multi-qubit circuits on the Helios 98-qubit trapped-ion architecture to demonstrate concrete operational scaling.",
+   "paperIds": [
+    "2612.27222",
+    "2612.27216"
+   ]
+  },
+  {
+   "body": "Both 2612.27195 and 2612.27193 characterize the exact mathematical boundaries of PPT (positive partial transpose) operations regarding state transformation and entanglement preservation.",
+   "paperIds": [
+    "2612.27195",
+    "2612.27193"
+   ]
+  }
+ ],
+ "paperIds": [
+  "2612.27222",
+  "2612.27216",
+  "2612.27204",
+  "2612.27196",
+  "2612.27195",
+  "2612.27193"
+ ]
+}

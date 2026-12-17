@@ -1,0 +1,88 @@
+{
+ "id": "2612.27195",
+ "version": 1,
+ "title": "Disproving the PPT$^k$ Conjecture for Every $k$: No Fixed Power Breaks Entanglement for All PPT Channels",
+ "authors": [
+  {
+   "name": "Tomás Correia"
+  },
+  {
+   "name": "Islam Faisal"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.other",
+  "cs.CC",
+  "cs.IT",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-16T18:52:48Z",
+ "updated": "2026-12-16T18:52:48Z",
+ "abstract": "One iteration of a positive partial transpose (PPT) channel destroys all distillable entanglement. According to the PPT$^k$ conjecture, $k$ iterations destroy all entanglement. The conjecture was posed by Christandl for $k=2$ as the PPT-squared conjecture, and it was recently disproven in that case. We show that the conjecture is false for every $k$. For each $k$, we construct a PPT channel that preserves entanglement for $k$ iterations and breaks it on the next one: $k+1$ iterations map every state to the maximally mixed state. This holds even if each iteration is replaced, independently and with probability $1-p$, by the completely depolarizing channel, provided that the dimension is at least of order $p^{-k}$. For fixed $k$, this order is optimal.",
+ "comment": "13 pages, 4 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.27195",
+  "pdf": "https://arxiv.org/pdf/2612.27195",
+  "html": "https://arxiv.org/html/2612.27195"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-17T13:39:59.216Z",
+  "hook": "No fixed number of PPT channel iterations can universally break all quantum entanglement.",
+  "tldr": [
+   "Tested whether applying a positive partial transpose (PPT) channel k times is guaranteed to destroy all quantum entanglement.",
+   "Constructed explicit PPT channels across dimensions scaled to p^(-k) that survive depolarizing noise across successive steps.",
+   "Disproved the PPT^k conjecture for all k, showing channels can keep entanglement for k steps before breaking on step k+1."
+  ],
+  "whyItMatters": "Entanglement is the core resource powering quantum computers and secure communication. Knowing that weak quantum noise channels can preserve subtle entanglement across arbitrarily many sequential steps rewrites our understanding of quantum error accumulation.",
+  "eli5": "Imagine passing a secret coded message through a shredder that weakens the code each pass. Physicists thought running the shredder k times would always turn the secret into pure static, but this work proves you can design a message and shredder where the secret survives any chosen number of runs.",
+  "keyNumbers": [
+   {
+    "value": "k+1",
+    "label": "Iterations to break entanglement",
+    "context": "The constructed channel preserves entanglement for k iterations and maps every state to maximally mixed at k+1."
+   },
+   {
+    "value": "p^-k",
+    "label": "Minimum dimension order",
+    "context": "Required state space dimension to survive noise with depolarizing probability 1-p, which is optimal for fixed k."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "PPT channel",
+    "shortDef": "A quantum channel whose Choi matrix has a positive partial transpose, destroying distillable entanglement in one shot.",
+    "eli5Def": "A type of quantum noise filter that instantly destroys any easily usable quantum connections.",
+    "wikiTitle": "Peres–Horodecki criterion"
+   },
+   {
+    "term": "Distillable entanglement",
+    "shortDef": "Entanglement that can be converted into pure, maximally entangled states using only local operations and communication.",
+    "eli5Def": "Messy quantum links that are clean enough to be recycled into pure, useful quantum connections.",
+    "wikiTitle": "Entanglement distillation"
+   },
+   {
+    "term": "Maximally mixed state",
+    "shortDef": "A quantum state with completely uniform probability over all basis states, containing zero information.",
+    "eli5Def": "A completely scrambled quantum state with zero patterns, like total static on an old TV.",
+    "wikiTitle": "Mixed state (physics)"
+   },
+   {
+    "term": "Depolarizing channel",
+    "shortDef": "A noise model that replaces an input quantum state with the maximally mixed state with a fixed probability.",
+    "eli5Def": "A glitch that randomly replaces your quantum data with total static a certain percentage of the time.",
+    "wikiTitle": "Quantum depolarizing channel"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

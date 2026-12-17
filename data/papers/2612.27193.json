@@ -1,0 +1,85 @@
+{
+ "id": "2612.27193",
+ "version": 1,
+ "title": "All about entanglement cost",
+ "authors": [
+  {
+   "name": "Marco Parentin"
+  },
+  {
+   "name": "Ray Ganardi"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-16T18:52:33Z",
+ "updated": "2026-12-16T18:52:33Z",
+ "abstract": "The entanglement cost of a bipartite state is the minimum rate of Bell pairs per copy needed to prepare many copies of it under a set of allowed operations. Considering local operations and classical communication (LOCC) and operations that completely preserve states with positive partial transpose (PPT), we prove that a correlated catalyst of arbitrary dimension can never improve the cost in the standard setting of asymptotically vanishing error. However, catalysis can help in the zero-error setting, for which we give a formula based on the concept of broadcast regularization. Surprisingly, for any full rank state, catalysis allows us to achieve dilution at the standard rate, but at zero error. Moreover, we prove an exponential strong converse for entanglement dilution. In particular, under LOCC, the fidelity vanishes exponentially below the regularized entanglement of formation. The effect of correlated catalysis is then to remove the strong converse, reducing the cost of achieving squared fidelity $0<f<1$ to a fraction $f$ of the ordinary cost. The results follow from a surprising connection between smoothed and broadcast regularizations of entanglement measures.",
+ "comment": "6+44 pages, 1 figure",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.27193",
+  "pdf": "https://arxiv.org/pdf/2612.27193",
+  "html": "https://arxiv.org/html/2612.27193"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-17T13:39:59.216Z",
+  "hook": "Correlated catalysts unlock zero-error quantum state preparation at the standard asymptotic entanglement cost.",
+  "tldr": [
+   "Analyzed how correlated catalytic quantum states alter the entanglement cost of creating bipartite quantum states.",
+   "Proved bounds under LOCC and PPT-preserving operations using broadcast regularization and smoothed entanglement measures.",
+   "Showed catalysts do not lower standard asymptotic costs, but surprisingly enable zero-error preparation for any full-rank state."
+  ],
+  "whyItMatters": "Building quantum networks requires knowing the exact energetic and quantum cost of distributing shared entangled pairs. These results establish the absolute physical limits of preparing states both with and without error tolerance.",
+  "eli5": "Imagine a special reusable tool (a catalyst) that helps you assemble quantum puzzles without being consumed. Scientists found the tool cannot reduce the total raw puzzle pieces needed normally, but it miraculously lets you assemble full puzzles with zero mistakes.",
+  "keyNumbers": [
+   {
+    "value": "0 < f < 1",
+    "label": "Squared fidelity range",
+    "context": "Correlated catalysis reduces the entanglement cost of achieving squared fidelity f to an f fraction of the ordinary cost."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Entanglement cost",
+    "shortDef": "The minimal rate of Bell pairs per copy required to prepare multiple copies of a quantum state.",
+    "eli5Def": "The minimum number of pure quantum links needed to manufacture a target quantum state.",
+    "wikiTitle": "Entanglement cost"
+   },
+   {
+    "term": "Catalysis",
+    "shortDef": "Using an auxiliary quantum system to enable a transformation such that the auxiliary system is returned unchanged.",
+    "eli5Def": "Borrowing a helper object to finish a quantum task and returning it completely unharmed.",
+    "wikiTitle": "Quantum entanglement"
+   },
+   {
+    "term": "LOCC",
+    "shortDef": "Local Operations and Classical Communication, the standard allowable operations between distant quantum labs.",
+    "eli5Def": "Rules where separated experimenters can only manipulate their own particles and talk over regular phones.",
+    "wikiTitle": "LOCC"
+   },
+   {
+    "term": "Strong converse",
+    "shortDef": "A property stating that attempting to transmit or prepare states below a capacity threshold causes fidelity to drop to zero.",
+    "eli5Def": "A rule ensuring that if you do not use enough resources, your success rate immediately crashes to zero.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Entanglement of formation",
+    "shortDef": "An entanglement measure quantifying the average entanglement needed to form a given mixed state.",
+    "eli5Def": "A formula measuring how many basic quantum links were needed to build a specific quantum state.",
+    "wikiTitle": "Entanglement of formation"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 60
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "id": "2612.27196",
+ "version": 1,
+ "title": "The Anticommuting Candidate for Unclonable Encryption Is Insecure",
+ "authors": [
+  {
+   "name": "Pierre Botteron"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-16T18:53:33Z",
+ "updated": "2026-12-16T18:53:33Z",
+ "abstract": "In an unclonable bit scheme, Alice encrypts a bit and sends the quantum ciphertext to a Pirate. The Pirate splits it between Bob and Charlie, who can no longer communicate. Once they learn the key, what is the probability that they both recover the bit? In the candidate of Botteron, Broadbent, Culf, Nechita, Pellegrini, and Rochette, the $K$ keys specify pairwise anticommuting observables. The optimal winning probability was conjectured to be $1/2+1/(2\\sqrt K)$, which was proved for $2\\leq K\\leq7$ and supported numerically for $2\\leq K\\leq40$. In this work, we extend the proof of the conjecture to $2\\leq K\\leq76$ with exact sum-of-squares certificates but, surprisingly, refute it for every $K\\geq205$. More specifically, we construct a single splitting channel with which Bob and Charlie win with constant probability $17/32=0.53125$ on every key~$K$ and each plaintext. It follows that the anticommuting candidate is not even weakly unclonable-indistinguishable secure. This channel beats the conjectured value for $K\\geq257$, and a second attack covers $205\\leq K\\leq256$. We also prove that the optimal winning probability converges to a limit in $[17/32,\\,0.543794)$. Finally, we compute the winning probability of our attack on other Pauli encodings and use a spectral bound of Ragavan to prove strong security for the three efficient candidates proposed by Botteron, Designolle, and Fawzi.",
+ "comment": "21 pages, 2 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.27196",
+  "pdf": "https://arxiv.org/pdf/2612.27196",
+  "html": "https://arxiv.org/html/2612.27196"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-17T13:39:59.216Z",
+  "hook": "A prominent candidate for unclonable quantum encryption is broken by an attack with a 53.125% win rate.",
+  "tldr": [
+   "Analyzed the anticommuting observable encryption scheme designed to prevent quantum data copying.",
+   "Constructed explicit quantum splitting channels and derived exact sum-of-squares bounds up to 76 keys.",
+   "Proved the candidate is insecure for 205 keys or more, with adversaries winning at least 17/32 (53.125%) of the time."
+  ],
+  "whyItMatters": "Unclonable encryption exploits quantum physics to ensure secret messages cannot be copied before a key is revealed; proving this design flawed redirects cryptographic standards toward truly secure schemes.",
+  "eli5": "A proposed quantum safe was supposed to be impossible to duplicate, so two separated thieves couldn't both open it once they learned the secret key. This paper found a clever splitting trick that lets both thieves break in more than 53% of the time.",
+  "keyNumbers": [
+   {
+    "value": "17/32",
+    "label": "adversary success probability",
+    "context": "constant winning probability achieved by the single splitting channel attack"
+   },
+   {
+    "value": "0.53125",
+    "label": "decimal success probability",
+    "context": "decimal representation of 17/32 winning probability"
+   },
+   {
+    "value": "205",
+    "label": "key threshold",
+    "context": "number of keys at and above which the security conjecture is refuted"
+   },
+   {
+    "value": "0.543794",
+    "label": "upper bound",
+    "context": "upper limit of the interval containing the asymptotic optimal winning probability"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Unclonable encryption",
+    "shortDef": "A cipher where ciphertexts cannot be duplicated to decrypt under two distinct keys.",
+    "eli5Def": "A digital message sealed such that the laws of physics stop anyone from making a working copy.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Anticommuting observables",
+    "shortDef": "Operators satisfying AB = -BA, preventing simultaneous definite measurement outcomes.",
+    "eli5Def": "Two quantum measurements that interfere with each other so severely that measuring one scrambles the other.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Sum-of-squares certificates",
+    "shortDef": "Algebraic proofs that a polynomial is non-negative, often computed via semidefinite programs.",
+    "eli5Def": "A rigorous mathematical technique to prove a mathematical formula never dips below zero.",
+    "wikiTitle": "Sum-of-squares optimization"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

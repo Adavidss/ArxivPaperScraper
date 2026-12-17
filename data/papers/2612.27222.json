@@ -1,0 +1,102 @@
+{
+ "id": "2612.27222",
+ "version": 1,
+ "title": "Quantum simulation of monopole dynamics in three-dimensional spin ice",
+ "authors": [
+  {
+   "name": "Julian Boesl"
+  },
+  {
+   "name": "Rafael Flores-Calderón"
+  },
+  {
+   "name": "Eli Chertkov"
+  },
+  {
+   "name": "David Hayes"
+  },
+  {
+   "name": "Henrik Dreyer"
+  },
+  {
+   "name": "Andrew C. Potter"
+  },
+  {
+   "name": "Michael Knap"
+  },
+  {
+   "name": "Frank Pollmann"
+  },
+  {
+   "name": "Michael Foss-Feig"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-16T18:59:05Z",
+ "updated": "2026-12-16T18:59:05Z",
+ "abstract": "The apparent lack of isolated magnetic monopoles in nature is a long-standing mystery: Electrodynamics allows for their existence, and even a single monopole would explain the observed quantization of electric charge, yet many attempts to find them have been unsuccessful. However, monopoles can exist as emergent quasiparticles in frustrated quantum magnets known as spin ice, and while individual monopoles have not been directly observed in these materials, there is strong indirect evidence for their presence. Here, we use the Helios 98-qubit trapped-ion quantum computer to simulate spin ice on a three-dimensional pyrochlore lattice, controllably preparing emergent monopoles and visualizing their dynamics. By tuning the Hamiltonian and the initial temperature, we use injected monopoles to probe the energetic and entropic mechanisms that drive a transition between confinement and deconfinement in the emergent $U(1)$ lattice gauge theory. Adapting a monopole detection experiment carried out at Stanford, we measure the magnetic flux through a plane after a quench into the deconfined phase. The $U(1)$ gauge structure and associated Gauss' law connects the fluctuations of this flux to fluctuations of charge density, heralding the presence of unbound monopoles. These results establish quantum computers as a platform for studying the dynamics of emergent gauge theories in three dimensions.",
+ "comment": "5 pages + supplemental material",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.27222",
+  "pdf": "https://arxiv.org/pdf/2612.27222",
+  "html": "https://arxiv.org/html/2612.27222"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.27222v1/setup.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-17T13:39:59.216Z",
+  "hook": "Researchers simulate emergent 3D magnetic monopoles using a 98-qubit trapped-ion quantum computer.",
+  "tldr": [
+   "Simulated 3D spin ice on a pyrochlore lattice to prepare and visualize emergent magnetic monopoles.",
+   "Employed the Helios 98-qubit trapped-ion processor to tune temperature and track flux fluctuations across a plane.",
+   "Observed transitions between confinement and deconfinement, directly confirming unbound monopoles via Gauss' law."
+  ],
+  "whyItMatters": "Isolated magnetic monopoles have never been seen in isolation in nature, but quantum processors can now simulate how they emerge and behave inside complex magnetic lattices.",
+  "eli5": "Real magnets always come with both a north and a south pole stuck together. By mimicking a special 3D crystal inside a quantum computer, scientists managed to split these poles so they could wander around independently as if they were single magnetic charges.",
+  "keyNumbers": [
+   {
+    "value": "98",
+    "label": "qubits",
+    "context": "size of the Helios trapped-ion quantum processor used for the simulation"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Magnetic monopole",
+    "shortDef": "A hypothetical particle carrying an isolated north or south magnetic charge.",
+    "eli5Def": "A magnet that has only a north pole or only a south pole, instead of having both ends.",
+    "wikiTitle": "Magnetic monopole"
+   },
+   {
+    "term": "Spin ice",
+    "shortDef": "A magnetic material whose frustrated interactions mimic the disordered proton positions in water ice.",
+    "eli5Def": "A crystal where tiny atomic magnets cannot point in ways that satisfy all neighbors at once, causing a messy pattern.",
+    "wikiTitle": "Spin ice"
+   },
+   {
+    "term": "Pyrochlore lattice",
+    "shortDef": "A 3D crystal structure consisting of corner-sharing tetrahedra.",
+    "eli5Def": "A 3D lattice made out of repeating pyramid-like shapes linked together at their corners.",
+    "wikiTitle": "Pyrochlore"
+   },
+   {
+    "term": "Confinement",
+    "shortDef": "A phase in gauge theory where charges are bound together into neutral pairs.",
+    "eli5Def": "When particles are linked by invisible rubber bands and cannot break free on their own.",
+    "wikiTitle": "Color confinement"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 50
+ }
+}

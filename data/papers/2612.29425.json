@@ -1,0 +1,100 @@
+{
+ "id": "2612.29425",
+ "version": 1,
+ "title": "Mixed electric-magnetic basis for Hamiltonian SU(3) simulations",
+ "authors": [
+  {
+   "name": "Irian D'Andrea"
+  },
+  {
+   "name": "Dorota M. Grabowska"
+  },
+  {
+   "name": "Christian W. Bauer"
+  }
+ ],
+ "categories": [
+  "hep-lat",
+  "quant-ph"
+ ],
+ "primaryCategory": "hep-lat",
+ "published": "2026-12-17T18:58:02Z",
+ "updated": "2026-12-17T18:58:02Z",
+ "abstract": "Hamiltonian lattice simulations of non-Abelian gauge theories near the continuum limit require resolving low-energy wave functions which have appreciable support over a large number of electric eigenstates. Consequently, conventional electric basis truncations become increasingly inefficient at weak coupling. The origin of this difficulty is the localization of the wave function near the identity element of the gauge group. To this end, we generalize the mixed basis construction for \\(\\mathrm{SU}(2)\\) to \\(\\mathrm{SU}(3)\\) lattice gauge theory, combining continuous magnetic coordinates with discrete electric quantum numbers. For an arbitrary number of lattice sites, we derive closed-form matrix elements of the magnetic loop operator, the left and right electric fields, and the electric Casimir. We construct and study a family of truncated Hamiltonians for the one-plaquette problem. With an adaptive sampling grid and 36 basis states, the relative ground-state energy error remains below \\(10^{-6}\\) at every sampled bare coupling in the range \\(0.001\\leq g\\leq1.5\\), and below \\(10^{-8}\\) for \\(g\\leq0.3\\).",
+ "comment": "18 pages+ 7 pages appendices, 10 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.29425",
+  "pdf": "https://arxiv.org/pdf/2612.29425",
+  "html": "https://arxiv.org/html/2612.29425"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.29425v1/figs/interior_grid.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-18T13:13:25.654Z",
+  "hook": "Just 36 basis states achieve sub-10⁻⁶ ground-state energy error in SU(3) lattice simulations across weak coupling.",
+  "tldr": [
+   "Formulated a mixed electric-magnetic basis to simulate SU(3) lattice gauge theories without exponential state explosions.",
+   "Combined continuous magnetic coordinates with discrete electric quantum numbers and derived closed-form matrix elements.",
+   "Demonstrated one-plaquette relative ground-state energy error under 10⁻⁶ across g ∈ [0.001, 1.5] using 36 states."
+  ],
+  "whyItMatters": "Simulating quantum chromodynamics on quantum computers typically requires vast resources at weak coupling; this hybrid formulation drastically shrinks the required basis size.",
+  "eli5": "Describing how strong-force fields interact usually takes thousands of numbers when forces are weak. By mixing position-like and momentum-like perspectives, physicists capture the exact same physics with just a handful of numbers.",
+  "keyNumbers": [
+   {
+    "value": "36",
+    "label": "basis states",
+    "context": "Number of truncated states used on the one-plaquette problem"
+   },
+   {
+    "value": "< 10⁻⁶",
+    "label": "relative error",
+    "context": "Ground-state energy error across bare coupling range 0.001 ≤ g ≤ 1.5"
+   },
+   {
+    "value": "< 10⁻⁸",
+    "label": "relative error",
+    "context": "Ground-state energy error achieved when coupling g ≤ 0.3"
+   },
+   {
+    "value": "0.001 to 1.5",
+    "label": "coupling range",
+    "context": "Range of bare coupling g sampled in simulations"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "SU(3)",
+    "shortDef": "The non-Abelian Lie group underlying quantum chromodynamics and the strong nuclear force.",
+    "eli5Def": "The mathematical rules describing the three 'color' charges that glue atomic nuclei together.",
+    "wikiTitle": "Special unitary group"
+   },
+   {
+    "term": "Lattice gauge theory",
+    "shortDef": "A framework formulating gauge field theories on a discrete spacetime grid for non-perturbative computation.",
+    "eli5Def": "A way to calculate subatomic forces by mapping spacetime onto a 3D pixel grid.",
+    "wikiTitle": "Lattice gauge theory"
+   },
+   {
+    "term": "Plaquette",
+    "shortDef": "The smallest elementary closed loop of four links on a spacetime lattice grid.",
+    "eli5Def": "A single square loop on a grid used to measure magnetic energy.",
+    "wikiTitle": "Lattice gauge theory"
+   },
+   {
+    "term": "Electric Casimir",
+    "shortDef": "An invariant operator whose eigenvalues characterize irreducible representations of the gauge group.",
+    "eli5Def": "A value that measures the total electric charge squared on a link.",
+    "wikiTitle": "Casimir invariant"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

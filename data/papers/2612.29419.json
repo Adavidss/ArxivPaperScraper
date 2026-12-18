@@ -1,0 +1,95 @@
+{
+ "id": "2612.29419",
+ "version": 1,
+ "title": "Squeezing and upconversion with adiabatic guiding-center control",
+ "authors": [
+  {
+   "name": "Wonyong Chung"
+  }
+ ],
+ "categories": [
+  "cond-mat.mes-hall",
+  "physics.ins-det",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.mes-hall",
+ "published": "2026-12-17T18:57:31Z",
+ "updated": "2026-12-17T18:57:31Z",
+ "abstract": "We give the theory of upconversion with no mandated quantum noise for a matter wave's internal quantum - the electron's cyclotron quantum, raised at frozen Landau index - and demonstrate it in simulated quantum transport. The mechanism is transport. The magnetic moment is the adiabatic invariant and the quantum number, so a transit to higher field raises the per-quantum energy $\\hbar\\wc$ by the traversed field ratio $R$ with the index conserved. The transit is a symplectic Gaussian channel with unit determinant and therefore a number-preserving converter, not an amplifier, i.e. the channel has no canonical gain and the mandated added noise is zero in both signal variables. It is the reverse-mode operation of single-electron adiabatic drift spectroscopy, the quantum theory and limits of which are given in a previous work. Any excess is environmental compound-Poisson radiation, which is absent for the cyclotron ground state in cold transits, or input occupation, which no depth of transit purifies. The same transit squeezes. The position quadrature contracts below the local vacuum as $s_y=e^{-Δx/2λ}$; one decade of field ratio is exactly 10~dB. No squeezed state of a single electron's motion exists as of yet on any platform. This transit prepares one and squeezes a ground-state electron in GaAs at 1~T against a 10~K port ceiling, well above helium-bath temperature. A chip-scale device runs exact Lorentz dynamics over four decades of field. The Landau index transits frozen across $R=10^4$, the energy gain equals $R$, the ensemble spread demonstrates 40~dB of absolute compression, and a cyclotron orbit entering at its zero-point radius follows $\\sqrt{2n{+}1}\\,\\lB(B)$ from $3.6\\,μ$m to 36~nm. The limit of compression is set at entry by the adiabatic bound $v_d\\le\\varepsilonλ\\wc(B_{\\rm entry})$, set statically by the injection profile of the electrodes.",
+ "comment": "8 pages, 6 figures, 1 table",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.29419",
+  "pdf": "https://arxiv.org/pdf/2612.29419",
+  "html": "https://arxiv.org/html/2612.29419"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.29419v1/figs/fig_channel_limit_seed.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-18T13:13:25.654Z",
+  "hook": "Simulated adiabatic transport of an electron achieves 40 dB of motional squeezing and 10⁴× energy upconversion with zero added noise.",
+  "tldr": [
+   "Designed a noiseless upconversion and motion-squeezing protocol for an electron's cyclotron quantum using adiabatic transport.",
+   "Tracked exact single-electron Lorentz dynamics during spatial transport across four decades of magnetic field in GaAs.",
+   "Demonstrated 40 dB spatial compression, shrinking the cyclotron orbit radius from 3.6 μm to 36 nm with zero added noise."
+  ],
+  "whyItMatters": "Squeezed states of electron motion have never been created on any platform; this technique enables ultrasensitive quantum sensing and noise-free signal upconversion at 10 K.",
+  "eli5": "Spinning an electron while gently moving it into a much stronger magnetic field boosts its energy and shrinks its circle from micrometers to nanometers. Because it happens smoothly, quantum uncertainty gets squeezed tightly in one direction without adding random noise.",
+  "keyNumbers": [
+   {
+    "value": "10⁴",
+    "label": "traversed field ratio (R)",
+    "context": "Dynamic range across which the Landau index stays frozen and energy multiplies"
+   },
+   {
+    "value": "40 dB",
+    "label": "absolute compression",
+    "context": "Achieved motional squeezing spread over four decades of field"
+   },
+   {
+    "value": "3.6 μm to 36 nm",
+    "label": "cyclotron radius shrink",
+    "context": "Zero-point radius contraction along the transit"
+   },
+   {
+    "value": "10 K",
+    "label": "port ceiling",
+    "context": "Operating temperature limit in GaAs at 1 T, well above helium-bath temperatures"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Cyclotron quantum",
+    "shortDef": "The quantized energy packet of a charged particle orbiting in a magnetic field.",
+    "eli5Def": "The minimum chunk of energy an electron gains when spinning in a magnetic field.",
+    "wikiTitle": "Landau quantization"
+   },
+   {
+    "term": "Adiabatic invariant",
+    "shortDef": "A physical quantity that stays constant when system parameters vary infinitely slowly.",
+    "eli5Def": "A property that remains unchanged as long as outside conditions change very gently.",
+    "wikiTitle": "Adiabatic invariant"
+   },
+   {
+    "term": "Squeezed state",
+    "shortDef": "A quantum state where uncertainty in one variable drops below the standard quantum limit.",
+    "eli5Def": "A state where you trade extra fuzziness in one measurement to get ultra-sharp precision in another.",
+    "wikiTitle": "Squeezed states of light"
+   },
+   {
+    "term": "Symplectic Gaussian channel",
+    "shortDef": "A transformation preserving canonical quantum commutation relations and Gaussian state profiles.",
+    "eli5Def": "A clean pipeline that moves quantum information without mixing in messy distortion.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

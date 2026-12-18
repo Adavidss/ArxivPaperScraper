@@ -1,0 +1,77 @@
+{
+ "id": "2612.29436",
+ "version": 1,
+ "title": "Neither Hermitian nor Markovian: memory and exceptional points in exact post-selected quantum dynamics",
+ "authors": [
+  {
+   "name": "Guglielmo Pellitteri"
+  },
+  {
+   "name": "Antonio D'Abbruzzo"
+  },
+  {
+   "name": "Vasco Cavina"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.stat-mech"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-17T18:59:30Z",
+ "updated": "2026-12-17T18:59:30Z",
+ "abstract": "Non-Hermitian Hamiltonians naturally emerge when quantum dynamics is post-selected on the absence of quantum jumps. In this work, we establish a framework for the analysis of post-selected quantum systems in the non-Markovian regime, based on the Schwinger-Keldysh contour formalism. We start by introducing a notion of divisibility of post-selected maps, together with a set of associated witnesses. We proceed to establish a fundamental selection rule for the contour-valued correlators of post-selected environments. For the case of Gaussian systems post-selected on the environmental vacuum, we derive an exact non-Hermitian master equation valid at arbitrarily strong coupling. We employ the latter to study the exact dynamics and signatures of non-Markovianity in a post-selected Caldeira-Leggett model. Finally, we observe a time-dependent crossing of exceptional points in a dissipative dimer, driven exclusively by memory.",
+ "comment": "5 pages + 11 pages of appendices, 3 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.29436",
+  "pdf": "https://arxiv.org/pdf/2612.29436",
+  "html": "https://arxiv.org/html/2612.29436"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-18T13:13:25.654Z",
+  "hook": "Post-selecting quantum dynamics without quantum jumps enables memory-driven crossings of exceptional points.",
+  "tldr": [
+   "Built a Schwinger-Keldysh framework for non-Markovian quantum dynamics conditioned on zero quantum jumps.",
+   "Derived an exact non-Hermitian master equation for Gaussian environments at arbitrarily strong coupling.",
+   "Discovered that environmental memory alone can drive a dissipative dimer across exceptional points."
+  ],
+  "whyItMatters": "It explains how open quantum systems behave when conditioned on specific outcomes, unlocking new ways to manipulate dissipative and non-Hermitian quantum devices.",
+  "eli5": "If you monitor a quantum system and keep only the runs where nothing 'leaked' away, its physics changes dramatically, allowing past interactions to steer its future behavior.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Non-Hermitian Hamiltonian",
+    "shortDef": "An energy operator whose eigenvalues can be complex, describing open systems with gain or loss.",
+    "eli5Def": "A math recipe for a quantum system that loses or gains energy over time instead of conserving it.",
+    "wikiTitle": "Non-Hermitian quantum mechanics"
+   },
+   {
+    "term": "Non-Markovian",
+    "shortDef": "Dynamics where the environment retains memory of past interactions, influencing future states.",
+    "eli5Def": "A process with memory, where what happens next depends on what happened in the past, not just right now.",
+    "wikiTitle": "Markov process"
+   },
+   {
+    "term": "Exceptional point",
+    "shortDef": "A spectral singularity where two or more eigenvalues and their eigenvectors simultaneously coalesce.",
+    "eli5Def": "A tipping point in a lossy system where different physical modes completely merge into one.",
+    "wikiTitle": "Exceptional point"
+   },
+   {
+    "term": "Schwinger-Keldysh formalism",
+    "shortDef": "A closed-time contour technique used to calculate real-time dynamics of non-equilibrium systems.",
+    "eli5Def": "A bookkeeping trick with time arrows that tracks quantum systems that are pushed out of balance.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 50
+ }
+}

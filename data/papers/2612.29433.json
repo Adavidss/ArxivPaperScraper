@@ -1,0 +1,109 @@
+{
+ "id": "2612.29433",
+ "version": 1,
+ "title": "Imaging spin-glass formation one flip at a time",
+ "authors": [
+  {
+   "name": "David Atri Schuller"
+  },
+  {
+   "name": "Giulia Z. Socolof"
+  },
+  {
+   "name": "Deven P. Bowman"
+  },
+  {
+   "name": "Rin Kuroda"
+  },
+  {
+   "name": "Surya Ganguli"
+  },
+  {
+   "name": "Sarang Gopalakrishnan"
+  },
+  {
+   "name": "Jonathan Keeling"
+  },
+  {
+   "name": "Brendan P. Marsh"
+  },
+  {
+   "name": "Benjamin L. Lev"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.dis-nn",
+  "cond-mat.quant-gas",
+  "cond-mat.stat-mech"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-17T18:59:13Z",
+ "updated": "2026-12-17T18:59:13Z",
+ "abstract": "Glasses, including those occurring in frustrated magnets, are many-body systems whose dynamics freeze in a rugged energy landscape. Mean-field theory predicts that, in equilibrium, the configurations of a spin glass organize into a tree-like ultrametric hierarchy, a structure recently observed statically from spin microstates and from photonic mode ensembles. Glassy dynamics has been imaged microscopically, but ultrametricity has never been watched as it emerges in time. Here we do so by nondestructively imaging the fifteen spins of a cavity-mediated spin glass every twenty-five microseconds, across hundreds of glass replicas throughout its ten-millisecond-scale lifetime. We find that a hierarchy is established soon after driving the spins through the glass transition, but then the dynamics proceed by sparse single-spin flips that split, translate, and merge its branches. In this way, the occupied configurations can branch, replica by replica, into the ultrametric structure, even though the glass is driven and dissipative. The branching results from weakly constrained spins, while a rigid backbone of strongly constrained spins, predicted from the measured couplings, does not branch after it orders. The hierarchical picture behind rejuvenation and memory in spin glasses can now be tested spin flip by spin flip. Because this spin glass also stores associative memories, monitoring its dynamics connects glass formation to neural computation on rugged energy landscapes.",
+ "comment": "22 pages, including 4 main text figures and a supplement with 13 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.29433",
+  "pdf": "https://arxiv.org/pdf/2612.29433",
+  "html": "https://arxiv.org/html/2612.29433"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.29433v1/figure_1.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-18T13:13:25.654Z",
+  "hook": "Researchers imaged a 15-spin glass every 25 microseconds to watch its ultrametric tree hierarchy emerge in real time.",
+  "tldr": [
+   "Tracked the microscopic real-time assembly of an ultrametric hierarchy during spin-glass formation.",
+   "Used nondestructive imaging on 15 cavity-coupled spins sampled every 25 μs across hundreds of replicas.",
+   "Found that dynamics rapidly build a rigid backbone, while sparse single-spin flips branch the hierarchy."
+  ],
+  "whyItMatters": "Observing how frustrated glasses settle state-by-state tests fundamental theories of glassy memory and informs associative memory architectures in neural computation.",
+  "eli5": "Magnets with conflicting forces get stuck in a frozen maze. Scientists filmed individual magnetic spins flipping in real time to see how the maze's branching paths form.",
+  "keyNumbers": [
+   {
+    "value": "15",
+    "label": "spins",
+    "context": "The number of spins imaged in the cavity-mediated spin glass"
+   },
+   {
+    "value": "25 microseconds",
+    "label": "imaging interval",
+    "context": "The time resolution at which spins were nondestructively imaged"
+   },
+   {
+    "value": "10-millisecond scale",
+    "label": "system lifetime",
+    "context": "The typical operating duration across hundreds of glass replicas"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Spin glass",
+    "shortDef": "A disordered magnet with competing interactions resulting in a rugged, highly frustrated energy landscape.",
+    "eli5Def": "A bunch of tiny magnets that cannot all agree on which way to point, locking them into a frozen mess.",
+    "wikiTitle": "Spin glass"
+   },
+   {
+    "term": "Ultrametricity",
+    "shortDef": "A geometric property where distances satisfy a strong triangle inequality, yielding a tree hierarchy.",
+    "eli5Def": "A branching tree pattern where any two related states share a common ancestral point.",
+    "wikiTitle": "Ultrametric space"
+   },
+   {
+    "term": "Replica",
+    "shortDef": "An independent realization or copy of a disordered system governed by the same interaction rules.",
+    "eli5Def": "Running the exact same messy experiment over and over to see which patterns repeat.",
+    "wikiTitle": "Replica trick"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 50
+ }
+}

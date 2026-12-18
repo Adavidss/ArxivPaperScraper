@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:39:59.216Z",
+ "generatedAt": "2026-12-18T13:13:25.654Z",
  "suggestions": [
   {
    "name": "Sabre kais",
@@ -143,6 +143,27 @@
    "paperCount": 4
   },
   {
+   "name": "Wonyong Chung",
+   "slug": "wonyong-chung",
+   "score": 3,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "cond-mat.mes-hall",
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.29426",
+    "2612.29419",
+    "2611.34909"
+   ],
+   "recentTitles": [
+    "Quantum phase-space lithography",
+    "Squeezing and upconversion with adiabatic guiding-center control"
+   ],
+   "paperCount": 3
+  },
+  {
    "name": "Huangjun Zhu",
    "slug": "huangjun-zhu",
    "score": 3,
@@ -179,26 +200,6 @@
    "recentTitles": [
     "Coherent-core simulation for quantum dynamics",
     "Coherent-core simulation of out-of-time-order correlators"
-   ],
-   "paperCount": 3
-  },
-  {
-   "name": "Siddhant Midha",
-   "slug": "siddhant-midha",
-   "score": 3,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2612.17305",
-    "2612.13693",
-    "2611.03624"
-   ],
-   "recentTitles": [
-    "Universal local decoders for confined quantum LDPC codes",
-    "Belief Propagation for Tensor Networks: A Free Energy Perspective"
    ],
    "paperCount": 3
   }

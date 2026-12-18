@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T13:13:25.654Z",
+ "model": "gemini-flash-latest",
+ "headline": "Quantum Engineering: From Guiding Centers to Gauge Fields",
+ "summary": "Today's preprints highlight structural and dynamic control across quantum systems, spanning real-space electron manipulation and algebraic codes to microscopic spin-glass imaging. Key developments include exact frameworks for non-Markovian open systems and compact bases for lattice gauge simulations.",
+ "themes": [
+  {
+   "title": "Electron Guiding-Center Mechanics",
+   "body": "Two papers leverage magnetic guiding centers of single electrons to achieve extreme spatial squeezing or map electrostatic gates directly to synthetic quantum phase-space Hamiltonians.",
+   "paperIds": [
+    "2612.29426",
+    "2612.29419"
+   ]
+  },
+  {
+   "title": "Algebraic & Gauge Field Methods",
+   "body": "Advanced algebraic formalisms optimize quantum information and simulation, connecting surface code surgery to Hopf symmetries and introducing mixed bases for compact SU(3) lattice models.",
+   "paperIds": [
+    "2612.29440",
+    "2612.29425"
+   ]
+  },
+  {
+   "title": "Non-Equilibrium & Open Quantum Dynamics",
+   "body": "Novel dynamical techniques capture fine-grained real-time physics, from continuous non-destructive imaging of spin-glass hierarchies to non-Markovian exact master equations.",
+   "paperIds": [
+    "2612.29436",
+    "2612.29433"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "body": "Both papers exploit the phase-space degrees of freedom of electron guiding centers in magnetic fields to execute precise single-electron quantum state engineering without standard rotating-wave or RF approximations.",
+   "paperIds": [
+    "2612.29426",
+    "2612.29419"
+   ]
+  }
+ ],
+ "paperIds": [
+  "2612.29440",
+  "2612.29436",
+  "2612.29433",
+  "2612.29426",
+  "2612.29425",
+  "2612.29419"
+ ]
+}

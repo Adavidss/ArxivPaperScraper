@@ -1,0 +1,48 @@
+{
+ "id": "2612.29409",
+ "version": 1,
+ "title": "The price of reversing unknown quantum noise",
+ "authors": [
+  {
+   "name": "Chenxu Li"
+  },
+  {
+   "name": "Caisheng Cheng"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-17T18:54:51Z",
+ "updated": "2026-12-17T18:54:51Z",
+ "abstract": "An unknown unitary can be inverted exactly with finitely many black-box queries. For noisy channels the canonical reversal is the Petz recovery map, the quantum analogue of Bayes' rule, and one may expect that it, too, can be implemented exactly from finitely many queries to the unknown channel. We show that this fails already for unital noise, even with the aid from indefinite causal order. At the uniform prior, the worst-case cost for unital channels in dimension $d$ of Kraus rank at most $r$ is $Θ(d^2r/\\varepsilon)$ ordinary queries for error $0<\\varepsilon\\le1/4$ and $2\\le r\\le d^2$. Raising the rank cap from one to two thus changes an exact task of cost $Θ(d^2)$ into one whose cost diverges with the precision. The transpose-channel decoder of quantum error correction inherits the exact impossibility and the ordinary-query lower bounds. Access to the environment output of a forward dilation suffices for the quantum switch but does not suffice for universal exact Petz recovery with finitely many calls. For unital channels at the uniform prior, a unitary extension suffices.",
+ "comment": "32 pages",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.29409",
+  "pdf": "https://arxiv.org/pdf/2612.29409",
+  "html": "https://arxiv.org/html/2612.29409"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "fallback",
+ "bite": {
+  "model": "extractive",
+  "generatedAt": "2026-12-19T12:40:10.705Z",
+  "hook": "An unknown unitary can be inverted exactly with finitely many black-box queries.",
+  "tldr": [
+   "We show that this fails already for unital noise, even with the aid from indefinite causal order.",
+   "For noisy channels the canonical reversal is the Petz recovery map, the quantum analogue of Bayes' rule, and one may expect that it, too, can be implemented…",
+   "For unital channels at the uniform prior, a unitary extension suffices."
+  ],
+  "whyItMatters": "",
+  "eli5": "",
+  "keyNumbers": [],
+  "glossary": [],
+  "difficulty": 3,
+  "readSeconds": 38
+ }
+}

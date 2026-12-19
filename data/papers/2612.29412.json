@@ -1,0 +1,78 @@
+{
+ "id": "2612.29412",
+ "version": 1,
+ "title": "Information-Optimal Correlated Decoding of Quantum LDPC Codes",
+ "authors": [
+  {
+   "name": "Zac Tobias"
+  },
+  {
+   "name": "Benedikt Placke"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-17T18:56:37Z",
+ "updated": "2026-12-17T18:56:37Z",
+ "abstract": "We introduce a variational framework for correlated decoding in quantum error correction and derive from it two general and efficient reweighting algorithms. Many practical decoders map the detector error model (DEM) of a noisy circuit onto a simpler DEM that is more efficient to decode, for example by decomposing hyperedges into the edges of a matching graph or by splitting the decoding problem of a CSS code into separate $X$ and $Z$ components. Such mappings discard correlations between error mechanisms, which correlated decoders aim to recover through syndrome-dependent reweighting. We formulate the goal of reweighting as minimising the Kullback--Leibler divergence between the distribution over errors induced by the original DEM and that of the simplified DEM, conditioned on the observed syndrome. For a fixed mapping, we show that the resulting information-optimal weights are those for which the simplified DEM reproduces the marginal probabilities of individual error mechanisms predicted by the original DEM. We derive two algorithms for approximating these optimal weights: one based on belief propagation, and one that uses error configurations returned by the decoder of the simplified DEM, generalising existing multi-pass decoding schemes. We demonstrate our framework across a range of codes and decoders. For the split $X/Z$ decoding problem of the gross code, our BP-based algorithm reduces the logical error rates of Tesseract and Relay-BP by factors of up to 16 and 20, respectively. For the surface code, both algorithms outperform existing correlated matching schemes and BeliefMatching. For the colour code, our approach substantially improves Chromobius.",
+ "comment": "21 pages, 9",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.29412",
+  "pdf": "https://arxiv.org/pdf/2612.29412",
+  "html": "https://arxiv.org/html/2612.29412"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-19T12:40:10.705Z",
+  "hook": "A new variational decoding framework reduces logical error rates of Tesseract and Relay-BP by up to factors of 16 and 20.",
+  "tldr": [
+   "Introduced a variational framework for correlated decoding in quantum error correction yielding two efficient reweighting algorithms.",
+   "Formulated optimal weights by minimizing the Kullback-Leibler divergence between original and simplified detector error models.",
+   "Demonstrated significant error rate reductions across surface, colour, gross, Tesseract, and Relay-BP codes."
+  ],
+  "whyItMatters": "Quantum computers are plagued by noise and errors. Better decoding algorithms are essential to make quantum error correction efficient enough for large-scale, fault-tolerant quantum computing.",
+  "eli5": "Quantum computers make lots of tiny calculation mistakes because of outside noise. This paper gives quantum error-correcting software a smarter way to connect the dots between different errors so it can fix them much more accurately.",
+  "keyNumbers": [
+   {
+    "value": "16",
+    "label": "Tesseract error rate reduction factor",
+    "context": "Maximum reduction factor achieved for the Tesseract code."
+   },
+   {
+    "value": "20",
+    "label": "Relay-BP error rate reduction factor",
+    "context": "Maximum reduction factor achieved for the Relay-BP code."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Quantum LDPC Codes",
+    "shortDef": "Quantum error-correcting codes with sparse parity check matrices, promising high efficiency.",
+    "eli5Def": "A clever blueprint for packaging quantum information with lots of built-in error checks without wasting too many qubits.",
+    "wikiTitle": "Low-density parity-check code"
+   },
+   {
+    "term": "Kullback-Leibler divergence",
+    "shortDef": "A statistical measure of how one probability distribution differs from a second reference distribution.",
+    "eli5Def": "A mathematical way to measure how far off a simplified guess is from the exact truth.",
+    "wikiTitle": "Kullback–Leibler divergence"
+   },
+   {
+    "term": "Belief propagation",
+    "shortDef": "An algorithm for calculating marginal probabilities in graphical models.",
+    "eli5Def": "A teamwork method where different parts of a puzzle pass notes to each other until everyone agrees on the most likely answer.",
+    "wikiTitle": "Belief propagation"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 50
+ }
+}

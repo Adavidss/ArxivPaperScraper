@@ -1,0 +1,71 @@
+{
+ "id": "2612.29417",
+ "version": 1,
+ "title": "Continuous non-invertible symmetries in the Potts model",
+ "authors": [
+  {
+   "name": "Arkya Chatterjee"
+  },
+  {
+   "name": "Nathanan Tantivasadakarn"
+  }
+ ],
+ "categories": [
+  "cond-mat.str-el",
+  "cond-mat.stat-mech",
+  "hep-th",
+  "math.QA",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.str-el",
+ "published": "2026-12-17T18:57:02Z",
+ "updated": "2026-12-17T18:57:02Z",
+ "abstract": "We show that the 1+1$D$ $Q$-state Potts model for ${Q\\ge 4}$ hosts continuous families of non-invertible symmetries. These symmetries commute with the Hamiltonian away from criticality and even in the presence of disorder. The symmetries are constructed from quantum permutation groups: the quantum generalization of classical permutation groups governing the corresponding invertible $S_Q$ symmetries. They resolve degeneracies of excited states that cannot be explained by the invertible symmetries alone, and can be used to show that the model exhibits Hilbert space fragmentation for ${Q\\ge 5}$.",
+ "comment": "5+13 pages",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.29417",
+  "pdf": "https://arxiv.org/pdf/2612.29417",
+  "html": "https://arxiv.org/html/2612.29417"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-19T12:40:10.705Z",
+  "hook": "The 1+1D Q-state Potts model for Q>=4 hosts continuous families of non-invertible symmetries.",
+  "tldr": [
+   "Constructed continuous families of non-invertible symmetries in the Q-state Potts model for Q>=4 using quantum permutation groups.",
+   "Demonstrated that these symmetries commute with the Hamiltonian away from criticality and under disorder.",
+   "Proved that these symmetries resolve excited-state degeneracies and drive Hilbert space fragmentation for Q>=5."
+  ],
+  "whyItMatters": "Symmetries help physicists classify states of matter and solve complex quantum models. Finding continuous non-invertible symmetries reveals hidden structures in quantum systems that traditional methods miss.",
+  "eli5": "Think of ordinary symmetry as rotating a snowflake so it looks the same. Non-invertible symmetries are like a magical copy machine that compresses or alters parts of a system in one direction without letting you easily undo it, revealing hidden rules about how the system's energy levels behave.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Potts model",
+    "shortDef": "A statistical mechanics model generalizing the Ising model to more than two spin states.",
+    "eli5Def": "A grid of tiny arrows that can point in more than two directions, used to study how materials interact.",
+    "wikiTitle": "Potts model"
+   },
+   {
+    "term": "Non-invertible symmetries",
+    "shortDef": "Generalizations of traditional symmetries that cannot be undone by an inverse operation.",
+    "eli5Def": "A one-way rule in physics where you can transform a system, but you can't reverse the transformation.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Hilbert space fragmentation",
+    "shortDef": "The breaking of a system's quantum state space into exponentially many disconnected sectors.",
+    "eli5Def": "When a physical system gets broken up into isolated cliques that can never interact with each other.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

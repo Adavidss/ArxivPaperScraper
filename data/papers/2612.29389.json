@@ -1,0 +1,104 @@
+{
+ "id": "2612.29389",
+ "version": 1,
+ "title": "High-fidelity in-place preparation of logical states in qLDPC codes for universal computation",
+ "authors": [
+  {
+   "name": "Boren Gu"
+  },
+  {
+   "name": "Yanyan Chen"
+  },
+  {
+   "name": "Xinyang Yu"
+  },
+  {
+   "name": "Zhihao Zhang"
+  },
+  {
+   "name": "Jens Eisert"
+  },
+  {
+   "name": "Arthur Pesah"
+  },
+  {
+   "name": "Xiaopeng Li"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-17T18:50:16Z",
+ "updated": "2026-12-17T18:50:16Z",
+ "abstract": "Gate teleportation offers a route to addressable universal computation in high-rate quantum low-density parity-check codes, but it requires suitable logical resource states within a single resource block. Preparing and transferring these inhomogeneous states can incur substantial overhead, creating a bottleneck for logical computation even when the code provides an efficient quantum memory. In this work, we introduce in-place escape, which addresses this bottleneck by transferring an arbitrary logical state from separate code patches into a shared block by measuring the target stabilisers on the same data qubits. We establish conditions for this transfer to preserve logical information in general stabiliser codes and derive an exact expression for the escape distance against incoming data errors under ideal measurements. These conditions guide the construction of Abelian and non-Abelian two-block group-algebra codes whose clustered logical $X$ and $Z$ operators are inherited from the patches, allowing resources prepared by different methods to be combined while preserving entanglement between them. Ten distance-five colour-code patches yield a $[[170,10,17]]$ code, while four distance-seven quantum Golay patches yield a $[[92,4,13]]$ code, in both cases retaining the full patch distance during escape. These resource blocks enable $T$, $S$ and controlled-$Z$ layers with one or two transversal CNOTs and logical $Z$ readouts. Three transversal CNOT layers with stabiliser resources suffice for Hadamard gates, completing an addressable universal gate set. Exact end-to-end non-Clifford simulations of preparation and in-place escape into a $[[170,10,17]]$ block yield logical error rates near $10^{-10}$ per logical $|T\\rangle$ state under circuit-level depolarising noise at $p=10^{-3}$, with spacetime costs as low as $1.89\\times10^4$ qubit$\\cdot$layers per output.",
+ "comment": "12 pages, 4 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.29389",
+  "pdf": "https://arxiv.org/pdf/2612.29389",
+  "html": "https://arxiv.org/html/2612.29389"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-19T12:40:10.705Z",
+  "hook": "Simulations yield logical error rates near 10^-10 per logical |T> state under circuit-level noise at p=10^-3.",
+  "tldr": [
+   "They developed 'in-place escape' to transfer arbitrary logical states from separate code patches into a shared quantum block.",
+   "They constructed Abelian and non-Abelian two-block group-algebra codes and performed exact end-to-end non-Clifford simulations.",
+   "They achieved logical error rates near 10^-10 per logical |T> state with spacetime costs as low as 1.89×10^4 qubit·layers."
+  ],
+  "whyItMatters": "Fault-tolerant quantum computers require complex resource states without drowning in architectural overhead. This work removes a major bottleneck for universal quantum computation using qLDPC codes.",
+  "eli5": "Imagine trying to assemble a giant Lego castle, but the special decorative bricks are built in tiny separate boxes. Instead of carefully carrying them over one by one and risking drops, these researchers invented a teleportation trick to assemble them directly inside the main castle workspace.",
+  "keyNumbers": [
+   {
+    "value": "10^-10",
+    "label": "Logical error rate",
+    "context": "Per logical |T> state under circuit-level depolarising noise at p=10^-3"
+   },
+   {
+    "value": "10^-3",
+    "label": "Depolarising noise rate",
+    "context": "Circuit-level depolarising noise level used in the simulations"
+   },
+   {
+    "value": "1.89×10^4",
+    "label": "Spacetime costs",
+    "context": "Quビット·layers per output for the [[170,10,17]] block"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "qLDPC codes",
+    "shortDef": "Quantum low-density parity-check codes that protect quantum data using sparse error-correcting checks.",
+    "eli5Def": "A smart way to cross-check quantum information for errors using very few extra connections.",
+    "wikiTitle": "Quantum LDPC code"
+   },
+   {
+    "term": "Gate teleportation",
+    "shortDef": "A technique to perform quantum gates using pre-prepared resource states and measurements.",
+    "eli5Def": "A method to apply operations to quantum bits by burning special helper states instead of doing direct wiring.",
+    "wikiTitle": "Gate teleportation"
+   },
+   {
+    "term": "Stabiliser codes",
+    "shortDef": "A class of quantum error-correcting codes defined by a set of stabilizer operators.",
+    "eli5Def": "Rules that check if a quantum system is behaving correctly without looking at the fragile data itself.",
+    "wikiTitle": "Stabilizer code"
+   },
+   {
+    "term": "Non-Clifford simulations",
+    "shortDef": "Classical computer simulations of quantum circuits that include non-Clifford gates, which are hard to simulate.",
+    "eli5Def": "Simulating the extra-complicated quantum operations on a normal computer, which normally takes massive computing power.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 75
+ }
+}

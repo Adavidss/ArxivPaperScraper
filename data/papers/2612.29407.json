@@ -1,0 +1,91 @@
+{
+ "id": "2612.29407",
+ "version": 1,
+ "title": "Broad Hierarchy of Relaxation Times at the Edge of Ergodicity Breaking in the Imbrie Model",
+ "authors": [
+  {
+   "name": "Ashirbad Padhan"
+  },
+  {
+   "name": "Thibault Scoquart"
+  },
+  {
+   "name": "Fabien Alet"
+  },
+  {
+   "name": "Michele Filippone"
+  },
+  {
+   "name": "Nicolas Laflorencie"
+  }
+ ],
+ "categories": [
+  "cond-mat.dis-nn",
+  "cond-mat.str-el",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.dis-nn",
+ "published": "2026-12-17T18:54:43Z",
+ "updated": "2026-12-17T18:54:43Z",
+ "abstract": "Disorder averages can be deceptive, particularly near a localization transition where fluctuations across initial states, samples, and sites reveal the rich physics underlying ergodicity breaking. Here, building on GPU-accelerated Chebyshev propagation, we simulate the exact long-time evolution of the random mixed-field Ising chain - Imbrie model - up to $L=30$ spins ($\\approx10^9$ states) and resolve the local dynamics at the level of each individual spin. This allows us to reveal at strong disorder $W$ a broad power-law distribution $P(τ_j)\\proptoτ_j^{-z}$ of site-resolved characteristic time scales $τ_j$, with $1<z\\le2$. At large $W$, typical $τ_j$s are short ($\\sim1/W$) and size-independent, down to $W_c\\simeq5.5$. Below $W_c$, the typical $τ_j$ grows exponentially with $L$, and the distribution keeps broadening, with a width in $\\lnτ_j$ growing with $L$. Near $W_c$, the coexistence of fast-relaxing and long-lived memory-retaining sites can produce an apparent ultraslow decay of the imbalance at intermediate times, mimicking slow thermalization even within the MBL regime. The proposed site-resolved dynamics thus offers a sensitive and direct probe of ergodicity breaking, readily accessible to current quantum simulators.",
+ "comment": "11 pages, 7 figures + Supplementary Material (15 pages, 12 figures)",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.29407",
+  "pdf": "https://arxiv.org/pdf/2612.29407",
+  "html": "https://arxiv.org/html/2612.29407"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.29407v1/fig1.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-19T12:40:10.705Z",
+  "hook": "Simulations of L=30 spins reveal a broad power-law distribution of characteristic time scales with an exponent z between 1 and 2.",
+  "tldr": [
+   "Simulated exact long-time evolution of the Imbrie model up to 30 spins using GPU-accelerated Chebyshev propagation.",
+   "Discovered a broad power-law distribution of site-resolved characteristic time scales at strong disorder.",
+   "Showed that coexistence of fast-relaxing and memory-retaining sites near W_c mimics slow thermalization in the MBL regime."
+  ],
+  "whyItMatters": "Understanding how closed quantum systems lose or retain memory near localization transitions helps physicists bridge the gap between microscopic quantum mechanics and macroscopic thermodynamics.",
+  "eli5": "Imagine a long row of spinning tops with different friction levels. By tracking every single top individually, researchers found that some slow down instantly while others hold onto their spin for ages, tricking standard tests into thinking the whole system is acting sluggish.",
+  "keyNumbers": [
+   {
+    "value": "30",
+    "label": "Spin chain length (L)",
+    "context": "Number of spins simulated in the random mixed-field Ising chain."
+   },
+   {
+    "value": "5.5",
+    "label": "Critical disorder (W_c)",
+    "context": "Disorder threshold below which typical time scales grow exponentially with system size."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Imbrie model",
+    "shortDef": "The random mixed-field Ising chain used to study many-body localization.",
+    "eli5Def": "A mathematical model of interacting magnetic particles in a messy, random environment.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Ergodicity",
+    "shortDef": "The property of a system where time averages equal phase space averages over long intervals.",
+    "eli5Def": "When a system bounces around enough to visit every possible state equally over time, erasing memory of where it started.",
+    "wikiTitle": "Ergodicity"
+   },
+   {
+    "term": "Many-Body Localization (MBL)",
+    "shortDef": "A dynamical phase where interacting quantum systems fail to thermalize and retain local memory.",
+    "eli5Def": "When a quantum system gets stuck in its ways due to heavy disorder and refuses to heat up or blend together.",
+    "wikiTitle": "Many-body localization"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 50
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "id": "2612.29381",
+ "version": 1,
+ "title": "3+1d SU(3) Yang-Mills with the theta-term using neural-network quantum states",
+ "authors": [
+  {
+   "name": "Joshua Lin"
+  },
+  {
+   "name": "Jane Kim"
+  },
+  {
+   "name": "Alessandro Lovato"
+  },
+  {
+   "name": "Yong Zhao"
+  }
+ ],
+ "categories": [
+  "hep-lat",
+  "hep-ph",
+  "quant-ph"
+ ],
+ "primaryCategory": "hep-lat",
+ "published": "2026-12-17T18:49:27Z",
+ "updated": "2026-12-17T18:49:27Z",
+ "abstract": "Understanding the $θ$-dependence of QCD is crucial for QCD axion phenomenology. Including the $θ$-term in conventional Euclidean lattice QCD calculations leads to a sign problem, making calculations at nonzero $θ$ challenging. An alternative is provided by the Hamiltonian formulation. However, existing approaches based on exact diagonalisation and quantum computing have been limited to small volumes and severe truncations of the Hilbert space. We instead employ variational Monte Carlo methods, which circumvent the sign problem associated with the complex Euclidean action, to study $\\mathrm{SU}(3)$ Yang--Mills theory directly at nonzero $θ$. We parametrise the wave function using neural-network quantum states (NQS), replacing an explicit linear Hilbert-space truncation with a nonlinear variational manifold over continuous $\\mathrm{SU}(3)$ gauge degrees of freedom. We demonstrate for the first time systematically controlled NQS parametrisations of $3+1$d $\\mathrm{SU}(3)$ lattice gauge theory and present a pathway towards Hamiltonian calculations of $θ$-dependent physical quantities.",
+ "comment": "9 pages, 3 figures, contribution to the proceedings of the 43rd International Symposium on Lattice Field Theory (LATTICE2026), July 26-August 1 2026, University of Maryland",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.29381",
+  "pdf": "https://arxiv.org/pdf/2612.29381",
+  "html": "https://arxiv.org/html/2612.29381"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-20T12:46:03.675Z",
+  "hook": "Neural-network quantum states crack the sign problem in 3+1D SU(3) gauge theory with a nonzero θ-term.",
+  "tldr": [
+   "Modeled 3+1-dimensional SU(3) Yang-Mills theory directly at nonzero θ without encountering the Euclidean sign problem.",
+   "Employed variational Monte Carlo using neural-network quantum states over continuous gauge degrees of freedom.",
+   "Demonstrated the first systematically controlled neural quantum state parameterization for 3+1D SU(3) lattice gauge theory."
+  ],
+  "whyItMatters": "Calculating properties of strong interactions at nonzero θ is essential for hunting dark-matter candidates like the QCD axion, but standard lattice methods break down due to computational sign problems.",
+  "eli5": "Normally, simulating strong nuclear forces when a special angle called θ is turned on causes computer calculations to cancel each other out into mathematical static. Researchers trained a flexible neural network to represent the quantum wave directly, bypassing this math roadblock.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Sign problem",
+    "shortDef": "Computational breakdown in Monte Carlo methods when evaluating oscillating or complex-valued path integrals.",
+    "eli5Def": "A mathematical trap where positive and negative probabilities nearly cancel out, making simulations take near-infinite time.",
+    "wikiTitle": "Numerical sign problem"
+   },
+   {
+    "term": "Neural-network quantum states (NQS)",
+    "shortDef": "Ansatz where an artificial neural network represents the complex amplitude of a many-body quantum wave function.",
+    "eli5Def": "Using an AI neural net to act as a smart guess for what a huge group of quantum particles looks like.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Yang–Mills theory",
+    "shortDef": "A non-Abelian gauge theory describing fundamental forces, including the strong nuclear interaction in QCD.",
+    "eli5Def": "The math framework physicists use to describe how fundamental particles like quarks glue together.",
+    "wikiTitle": "Yang–Mills theory"
+   },
+   {
+    "term": "Theta-term",
+    "shortDef": "A topological parameter in gauge theories that can break charge-parity (CP) symmetry.",
+    "eli5Def": "A special theoretical dial in particle physics that controls whether fundamental forces treat matter and antimatter equally.",
+    "wikiTitle": "Theta vacuum"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

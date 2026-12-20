@@ -1,0 +1,88 @@
+{
+ "id": "2612.29370",
+ "version": 1,
+ "title": "False vacuum decay near a tricritical point on quantum hardware",
+ "authors": [
+  {
+   "name": "Joana Fraxanet"
+  },
+  {
+   "name": "James Ingoldby"
+  },
+  {
+   "name": "Michael Spannowsky"
+  },
+  {
+   "name": "Simon Williams"
+  },
+  {
+   "name": "Matthew Wingate"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "hep-lat"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-17T18:45:24Z",
+ "updated": "2026-12-17T18:45:24Z",
+ "abstract": "False-vacuum decay is a paradigmatic non-perturbative phenomenon whose real-time dynamics remain challenging to simulate classically. Quantum computers offer a promising alternative, but resolving these dynamics on noisy hardware requires careful validation. The O'Brien-Fendley spin chain provides a controlled setting to test semiclassical predictions and assess the capabilities of present-day quantum processors. The model supports a phase with three coexisting vacua, near to its tricritical point, whose degeneracy is lifted by a longitudinal symmetry-breaking magnetic field to produce metastable states. We show using tensor-network simulations that the decay rates exhibit the expected semiclassical scaling, consistent with predictions based on an independently calculated kink mass. We implement the corresponding Trotterised dynamics on an IBM quantum processor using 80 qubits. Benchmarking the hardware results against TDVP and noiseless Trotterised tensor-network simulations distinguishes Trotterisation errors from hardware noise and identifies the limitations imposed by circuit depth. Among the error-mitigation techniques tested, operator decoherence renormalisation substantially improves agreement with noiseless circuit simulations, enabling the hardware measurements to resolve how false-vacuum dynamics depends on the magnetic field strength.",
+ "comment": "17 pages, 11 figures, 1 table",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.29370",
+  "pdf": "https://arxiv.org/pdf/2612.29370",
+  "html": "https://arxiv.org/html/2612.29370"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-20T12:46:03.675Z",
+  "hook": "Simulating false-vacuum decay across 80 qubits on IBM hardware resolved non-perturbative field dynamics.",
+  "tldr": [
+   "Simulated real-time false-vacuum decay near a tricritical point on quantum hardware and tensor networks.",
+   "Implemented Trotterized dynamics of the O'Brien-Fendley spin chain across 80 qubits on an IBM processor.",
+   "Demonstrated that operator decoherence renormalization mitigated noise sufficiently to resolve magnetic field dependencies."
+  ],
+  "whyItMatters": "False-vacuum decay describes hypothetical cosmic phase transitions like the early inflation or ultimate fate of our universe, but simulating these real-time quantum dynamics classically is computationally intractable.",
+  "eli5": "If a ball rests in a dip on a hill, it is in a temporary false resting spot before it eventually rolls to the bottom. Researchers used an 80-qubit quantum chip to watch this unstable state collapse in a chain of quantum magnets.",
+  "keyNumbers": [
+   {
+    "value": "80",
+    "label": "Qubits used",
+    "context": "Number of qubits deployed on an IBM quantum processor to simulate Trotterized spin chain dynamics."
+   },
+   {
+    "value": "3",
+    "label": "Coexisting vacua",
+    "context": "Supported by the O'Brien-Fendley model phase near its tricritical point before magnetic field symmetry breaking."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "False-vacuum decay",
+    "shortDef": "A quantum tunneling process from a metastable state to a lower-energy, true ground state.",
+    "eli5Def": "When a quantum state that seems stable suddenly burrows through a barrier into an even lower energy level.",
+    "wikiTitle": "False vacuum decay"
+   },
+   {
+    "term": "Trotterisation",
+    "shortDef": "Approximating continuous time evolution in quantum circuits via discrete operator product time steps.",
+    "eli5Def": "Breaking smooth continuous motion into a rapid series of tiny, manageable snapshots on a quantum computer.",
+    "wikiTitle": "Hamiltonian simulation"
+   },
+   {
+    "term": "Tricritical point",
+    "shortDef": "A thermodynamic point where three coexisting phases become simultaneously critical and merge.",
+    "eli5Def": "A rare sweet spot where three distinct phases of matter all blur together at the exact same time.",
+    "wikiTitle": "Tricritical point"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 40
+ }
+}

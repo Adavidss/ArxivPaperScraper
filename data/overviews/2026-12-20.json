@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T12:46:03.675Z",
+ "model": "gemini-flash-latest",
+ "headline": "Quantum Dynamics, Gauge Fields, and Memory Limits",
+ "summary": "Today's papers explore non-perturbative quantum many-body systems and information dynamics. Highlights include neural network quantum states circumventing sign problems in SU(3) Yang-Mills, hardware-level simulation of false vacuum decay, and quantum memory's strict thermodynamic advantages.",
+ "themes": [
+  {
+   "title": "Quantum Field Theory Simulations",
+   "body": "Novel computational paradigms tackle notoriously intractable non-perturbative field theory regimes, spanning neural variational wavefunctions for 3+1D SU(3) gauge theory and 80-qubit digital quantum simulation of false vacuum decay.",
+   "paperIds": [
+    "2612.29381",
+    "2612.29370"
+   ]
+  },
+  {
+   "title": "Quantum Thermodynamics & Information",
+   "body": "Fundamental bounds in predictive memory show that storing even a single qubit yields thermodynamic work extraction superior to any finite classical counterpart when processing correlated data streams.",
+   "paperIds": [
+    "2612.29371"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "body": "Both 2612.29381 and 2612.29370 tackle traditionally inaccessible real-time or sign-problem-plagued field theories by deploying modern non-traditional computational substrates (neural wavefunctions vs. digital NISQ hardware).",
+   "paperIds": [
+    "2612.29381",
+    "2612.29370"
+   ]
+  }
+ ],
+ "paperIds": [
+  "2612.29381",
+  "2612.29371",
+  "2612.29370"
+ ]
+}

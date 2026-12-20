@@ -28,21 +28,57 @@
  "matchedKeywords": [],
  "figure": null,
  "withdrawn": false,
- "biteStatus": "fallback",
+ "biteStatus": "ok",
  "bite": {
-  "model": "extractive",
-  "generatedAt": "2026-12-19T12:40:10.705Z",
-  "hook": "An unknown unitary can be inverted exactly with finitely many black-box queries.",
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-20T12:46:03.675Z",
+  "hook": "Reversing unknown quantum noise cannot be done exactly with finite queries, even using indefinite causal order.",
   "tldr": [
-   "We show that this fails already for unital noise, even with the aid from indefinite causal order.",
-   "For noisy channels the canonical reversal is the Petz recovery map, the quantum analogue of Bayes' rule, and one may expect that it, too, can be implemented…",
-   "For unital channels at the uniform prior, a unitary extension suffices."
+   "Proved that the Petz recovery map cannot be universally implemented exactly from finitely many unknown channel calls.",
+   "Found that reversing noisy channels with Kraus rank at least 2 requires queries scaling inversely with error (Θ(d²r/ε)).",
+   "Demonstrated that standard quantum error-correction transpose decoders inherit these strict query complexity bounds."
   ],
-  "whyItMatters": "",
-  "eli5": "",
-  "keyNumbers": [],
-  "glossary": [],
-  "difficulty": 3,
-  "readSeconds": 38
+  "whyItMatters": "Quantum error correction depends on identifying and reversing noisy disturbances; showing this requires unbounded queries clarifies fundamental speed and accuracy limits for fault-tolerant hardware.",
+  "eli5": "Reversing an unknown ideal quantum operation is like turning a clean video backwards. But if the video has unknown static noise, you cannot ever build a perfect rewinder without testing that static an unlimited number of times.",
+  "keyNumbers": [
+   {
+    "value": "Θ(d²r/ε)",
+    "label": "Query complexity",
+    "context": "Worst-case cost to invert unital channels in dimension d of Kraus rank r at uniform prior for error ε ≤ 1/4."
+   },
+   {
+    "value": "Θ(d²)",
+    "label": "Exact query cost",
+    "context": "Query cost for unitary inversion (rank 1), which diverges with precision once rank reaches 2."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Petz recovery map",
+    "shortDef": "A canonical quantum operation that reverses quantum channels, functioning as a quantum Bayes' rule.",
+    "eli5Def": "A mathematical formula that tries to undo the garbling effects of quantum noise as cleanly as possible.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Kraus rank",
+    "shortDef": "The minimum number of Kraus operators needed to represent an open quantum operation.",
+    "eli5Def": "A tally counting how many independent ways noise can distort a quantum message.",
+    "wikiTitle": "Quantum operation"
+   },
+   {
+    "term": "Indefinite causal order",
+    "shortDef": "A quantum phenomenon where events do not happen in a definite before-or-after sequence.",
+    "eli5Def": "A strange quantum setup where it is fundamentally impossible to say which of two events happened first.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Unital channel",
+    "shortDef": "A quantum channel that leaves the identity operator (maximally mixed state) invariant.",
+    "eli5Def": "A type of quantum noise that preserves complete randomness without adding any directional bias.",
+    "wikiTitle": "Quantum channel"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 45
  }
 }

@@ -1,0 +1,81 @@
+{
+ "id": "2612.29371",
+ "version": 1,
+ "title": "The Thermodynamic Value of Prediction with Quantum Memory",
+ "authors": [
+  {
+   "name": "Franz Gerhold"
+  },
+  {
+   "name": "Lukas J. Fiderer"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.stat-mech"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-17T18:46:21Z",
+ "updated": "2026-12-17T18:46:21Z",
+ "abstract": "The second law of thermodynamics links a classical agent's predictive information to its ability to extract work. To investigate this connection in the quantum regime, we model the agent as a transducer that sequentially processes correlated quantum systems and can retain quantum information in memory. For transducers that thermalize their outputs, we show that, in units of $k_{\\mathrm{B}}T$, the gain in mean work value over optimal memoryless processing equals the quantum predictive information retained in memory, while the gap to the quantum optimum equals the quantum predictive information lost. The mean work value, given by the time-averaged decrease in nonequilibrium free energy, admits two operational interpretations involving learning followed by a single work-extraction step and sequential work extraction from parallel source-transducer pairs. For a source encoding a symmetric binary Markov chain in nonorthogonal pure qubit states, we analytically derive the optimal mean work value achievable with classical memory. This optimum is attained by an adaptive Bayesian strategy that maximizes predictive information about the next input at each step. We also find that one bit of classical memory suffices to attain this optimum. Finally, we show that delaying the measurements of this one-bit strategy by a single step allows a one-qubit transducer to outperform every finite classical-memory transducer, even though the source's temporal correlations arise entirely from classical dynamics.",
+ "comment": "34 pages, 6 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.29371",
+  "pdf": "https://arxiv.org/pdf/2612.29371",
+  "html": "https://arxiv.org/html/2612.29371"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.29371v1/coin-advantage-heatmaps.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-20T12:46:03.675Z",
+  "hook": "Holding just one qubit in memory beats all finite classical memories at extracting thermodynamic work.",
+  "tldr": [
+   "Analyzed how an agent with quantum memory extracts thermodynamic work from correlated quantum data streams.",
+   "Used a sequential transducer model and derived optimal classical and quantum predictive memory limits.",
+   "Showed a single qubit memory outperforms any finite classical memory, even for purely classical data correlations."
+  ],
+  "whyItMatters": "This establishes a direct, operational link between quantum information retention and thermodynamic work, proving that quantum devices can power microscopic heat engines beyond classical limits.",
+  "eli5": "Imagine trying to predict incoming traffic to keep an engine running efficiently. A tiny quantum memory can store and process predictive clues better than any classical memory chip, extracting more useful energy.",
+  "keyNumbers": [
+   {
+    "value": "1 bit",
+    "label": "Classical memory capacity",
+    "context": "Suffices to achieve the optimal classical mean work value in the investigated symmetric binary Markov chain setup."
+   },
+   {
+    "value": "1 qubit",
+    "label": "Quantum memory size",
+    "context": "Outperforms every finite classical-memory transducer when measurement is delayed by one step."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Transducer",
+    "shortDef": "An agent or channel that sequentially takes inputs, updates an internal memory, and emits outputs.",
+    "eli5Def": "A miniature processing device that swallows signals one by one, remembers key clues, and spits out altered signals.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Nonequilibrium free energy",
+    "shortDef": "A thermodynamic potential measuring maximum extractable work from a system out of thermal equilibrium.",
+    "eli5Def": "The maximum amount of useful work you can squeeze out of something that isn't at the same temperature as its surroundings.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Markov chain",
+    "shortDef": "A stochastic sequence where the probability of the next state depends solely on the current state.",
+    "eli5Def": "A step-by-step game of chance where what happens next depends only on where you are right now, not where you came from.",
+    "wikiTitle": "Markov chain"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

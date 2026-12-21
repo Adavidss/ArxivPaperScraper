@@ -1,0 +1,50 @@
+{
+ "id": "2612.31354",
+ "version": 1,
+ "title": "Bypassing slow metastable relaxation by shaping quantum fluctuations",
+ "authors": [
+  {
+   "name": "Kilian Seibold"
+  },
+  {
+   "name": "Sayak Ray"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.quant-gas",
+  "cond-mat.stat-mech"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-18T18:57:54Z",
+ "updated": "2026-12-18T18:57:54Z",
+ "abstract": "Near first-order dissipative phase transitions, rare switching between metastable phases can severely slow relaxation. We show that shaping initial quantum fluctuations can make these phases form directly with their stationary populations, bypassing slow relaxation without changing the switching rates. In the unbalanced open Dicke model, the basins of competing phases alternate in the two-dimensional unstable plane of the fully inverted configuration. This geometry makes phase selection sensitive to the shape of the fluctuations without shifting the mean initial configuration. At a tuned counter-rotating coupling, the inverted preparation relaxes on the fast time scale, whereas the initially closer atomic ground-state preparation remains limited by slow switching, realizing a strong Mpemba effect. Squeezing the initial cavity vacuum also eliminates slow relaxation at fixed system parameters. Parity symmetry suppresses the response linear in coherent displacements, giving rise to a quantum advantage: at fixed atomic inversion, the minimum initial photon number required for a small correction of the slow-mode amplitude scales quadratically with the correction for quantum states but linearly for classical states.",
+ "comment": "9 pages, 4 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.31354",
+  "pdf": "https://arxiv.org/pdf/2612.31354",
+  "html": "https://arxiv.org/html/2612.31354"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "fallback",
+ "bite": {
+  "model": "extractive",
+  "generatedAt": "2026-12-21T15:59:34.562Z",
+  "hook": "Near first-order dissipative phase transitions, rare switching between metastable phases can severely slow relaxation.",
+  "tldr": [
+   "We show that shaping initial quantum fluctuations can make these phases form directly with their stationary populations, bypassing slow relaxation without…",
+   "Near first-order dissipative phase transitions, rare switching between metastable phases can severely slow relaxation.",
+   "Parity symmetry suppresses the response linear in coherent displacements, giving rise to a quantum advantage: at fixed atomic inversion, the minimum initial…"
+  ],
+  "whyItMatters": "",
+  "eli5": "",
+  "keyNumbers": [],
+  "glossary": [],
+  "difficulty": 3,
+  "readSeconds": 39
+ }
+}

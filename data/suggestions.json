@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-20T12:46:03.675Z",
+ "generatedAt": "2026-12-21T15:59:34.562Z",
  "suggestions": [
   {
    "name": "Sabre kais",
    "slug": "sabre-kais",
-   "score": 12,
+   "score": 10,
    "coAuthoredWith": [],
    "viaKeywords": [
     "SABRE"
@@ -19,7 +19,7 @@
     "Physical Response and Predictive Information in Quantum Approximate Optimization",
     "Machine-learned active spaces enable quantum calculations of spin-state energetics of transition-metal complexes on quantum hardware"
    ],
-   "paperCount": 6
+   "paperCount": 5
   },
   {
    "name": "Stephen J. DeVience",
@@ -123,26 +123,6 @@
    "paperCount": 4
   },
   {
-   "name": "Ludovico Lami",
-   "slug": "ludovico-lami",
-   "score": 4,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2610.22308",
-    "2610.12454",
-    "2610.12365"
-   ],
-   "recentTitles": [
-    "Classical Capacity of Single-Mode Bosonic Gaussian Channels",
-    "On PPT entanglement distillation"
-   ],
-   "paperCount": 4
-  },
-  {
    "name": "Wonyong Chung",
    "slug": "wonyong-chung",
    "score": 3,
@@ -200,6 +180,26 @@
    "recentTitles": [
     "Coherent-core simulation for quantum dynamics",
     "Coherent-core simulation of out-of-time-order correlators"
+   ],
+   "paperCount": 3
+  },
+  {
+   "name": "Siddhant Midha",
+   "slug": "siddhant-midha",
+   "score": 3,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.17305",
+    "2612.13693",
+    "2611.03624"
+   ],
+   "recentTitles": [
+    "Universal local decoders for confined quantum LDPC codes",
+    "Belief Propagation for Tensor Networks: A Free Energy Perspective"
    ],
    "paperCount": 3
   }

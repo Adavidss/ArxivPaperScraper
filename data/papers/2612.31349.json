@@ -1,0 +1,46 @@
+{
+ "id": "2612.31349",
+ "version": 1,
+ "title": "An exponential gap in fixed-block estimates of quantum capacity",
+ "authors": [
+  {
+   "name": "Yuyao Jian"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.IT"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-18T18:54:37Z",
+ "updated": "2026-12-18T18:54:37Z",
+ "abstract": "The quantum capacity of a noisy channel is the largest rate at which it can reliably transmit quantum states. Computing this rate generally requires optimizing the coherent information over blocks of channel uses. In some families no fixed block length suffices even to detect positive capacity. Here we show that a single use can locate the transmission threshold exactly while giving an exponentially poor estimate of the rate. We consider a qubit erasure channel in which a partial measurement leaks information to the environment whenever the qubit survives. As the erasure probability approaches one half from below, the capacity vanishes quadratically in the distance to threshold. At every fixed block length the maximum coherent information per use stays positive but vanishes exponentially in the inverse distance. For one member of this family, even the optimal two-use input gives less than $10^{-14}$ of capacity. A mixture of the vacuum and a single excitation spread over 1,805 sites gives more than 85 per cent. Removing coherence between the sites preserves all one-site states but makes the coherent information negative.",
+ "comment": "23 pages including supplementary information, 3 figures, 1 table. Ancillary Python scripts reproduce the finite bounds and figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.31349",
+  "pdf": "https://arxiv.org/pdf/2612.31349",
+  "html": "https://arxiv.org/html/2612.31349"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "fallback",
+ "bite": {
+  "model": "extractive",
+  "generatedAt": "2026-12-21T15:59:34.562Z",
+  "hook": "The quantum capacity of a noisy channel is the largest rate at which it can reliably transmit quantum states.",
+  "tldr": [
+   "Here we show that a single use can locate the transmission threshold exactly while giving an exponentially poor estimate of the rate.",
+   "Computing this rate generally requires optimizing the coherent information over blocks of channel uses.",
+   "Removing coherence between the sites preserves all one-site states but makes the coherent information negative."
+  ],
+  "whyItMatters": "",
+  "eli5": "",
+  "keyNumbers": [],
+  "glossary": [],
+  "difficulty": 3,
+  "readSeconds": 37
+ }
+}

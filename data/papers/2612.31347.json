@@ -59,21 +59,56 @@
  "matchedKeywords": [],
  "figure": null,
  "withdrawn": false,
- "biteStatus": "fallback",
+ "biteStatus": "ok",
  "bite": {
-  "model": "extractive",
-  "generatedAt": "2026-12-21T15:59:34.562Z",
-  "hook": "Background ionizing radiation is a concern for solid state quantum computing technology due to observations of errors…",
+  "model": "gemini-3.1-flash-lite",
+  "generatedAt": "2026-12-22T14:29:43.798Z",
+  "hook": "Gamma radiation causes highly correlated charge jumps in semiconductor quantum dots, even 420 nm apart.",
   "tldr": [
-   "We perform experiments that show a systematic shift of the loading voltages of a pair of Si/SiGe quantum dot charge sensors when exposed to a source of gamma…",
-   "The effect of ionizing radiation has not been studied for spin qubits based on semiconductor quantum dots.",
-   "This work lays the groundwork for future research aimed at understanding charge-induced radiation effects in spin qubits."
+   "Researchers exposed Si/SiGe quantum dot charge sensors to gamma radiation 1000 times higher than background levels.",
+   "They used Monte Carlo simulations and electrostatic modeling to analyze the resulting charge jumps.",
+   "They found that radiation creates charge traps that cause correlated jumps across sensors separated by 420 nm."
   ],
-  "whyItMatters": "",
-  "eli5": "",
-  "keyNumbers": [],
-  "glossary": [],
+  "whyItMatters": "As we scale up quantum computers, background radiation becomes a major source of errors; understanding how it affects semiconductor chips is essential for future hardware.",
+  "eli5": "Imagine two sensitive microphones placed near each other. If you blast the area with invisible radiation, both microphones start picking up random 'pops' at the exact same time. The researchers found that radiation creates 'traps' in the silicon that cause these synchronized glitches.",
+  "keyNumbers": [
+   {
+    "value": "1000",
+    "label": "Radiation intensity",
+    "context": "Factor higher than background radiation used in the experiment."
+   },
+   {
+    "value": "420 nm",
+    "label": "Sensor separation",
+    "context": "Distance between the two quantum dot charge sensors."
+   },
+   {
+    "value": "10 hours",
+    "label": "Saturation time",
+    "context": "Time taken for the charge-shifting effect to saturate."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Quantum dot",
+    "shortDef": "A nanometer-scale semiconductor particle that confines electrons.",
+    "eli5Def": "A tiny 'cage' for a single electron, used as a building block for quantum computers.",
+    "wikiTitle": "Quantum dot"
+   },
+   {
+    "term": "Compton scattering",
+    "shortDef": "The scattering of a photon by a charged particle, usually an electron.",
+    "eli5Def": "When a high-energy light particle hits an electron and knocks it out of place, like a cue ball hitting a billiard ball.",
+    "wikiTitle": "Compton scattering"
+   },
+   {
+    "term": "Monte Carlo simulation",
+    "shortDef": "A computational technique that uses repeated random sampling to obtain numerical results.",
+    "eli5Def": "Using a computer to run millions of 'what-if' scenarios with random chance to predict how a complex system will behave.",
+    "wikiTitle": "Monte Carlo method"
+   }
+  ],
   "difficulty": 3,
-  "readSeconds": 41
+  "readSeconds": 60
  }
 }

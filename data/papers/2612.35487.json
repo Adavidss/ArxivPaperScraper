@@ -1,0 +1,87 @@
+{
+ "id": "2612.35487",
+ "version": 1,
+ "title": "Predicting the Power-Law Tail of Tunneling Decay from the Resonance Width",
+ "authors": [
+  {
+   "name": "Tinglong Feng"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-21T18:52:22Z",
+ "updated": "2026-12-21T18:52:22Z",
+ "abstract": "Faster exponential decay can leave a larger population at late times. We study ground-state tunneling from a flat half-line well. As the barrier rises at fixed shape and width, the inverse-cube tail coefficient scales as the squared linewidth with a universal prefactor set by the closed-well energy. AI-assisted proofs verified in Lean 4 show that the crossover time in lifetimes is asymptotic to ten times the barrier action. In this limit, fixed equilibrium occupations in an ideal Fermi gas advance the crossing by up to half a lifetime. We propose a two-port optical readout at finite height.",
+ "comment": "35 pages, 8 figures, 8 tables",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.35487",
+  "pdf": "https://arxiv.org/pdf/2612.35487",
+  "html": "https://arxiv.org/html/2612.35487"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-22T14:29:43.798Z",
+  "hook": "AI-assisted proofs verified in Lean 4 show crossover times in quantum decay are asymptotic to ten times barrier action.",
+  "tldr": [
+   "Studied ground-state tunneling from a flat half-line well as the barrier rises at fixed shape and width.",
+   "Derived scaling relationships where the inverse-cube tail coefficient scales as the squared linewidth.",
+   "Used Lean 4 proof assistants to verify that lifetime crossover times approach ten times the barrier action."
+  ],
+  "whyItMatters": "Quantum tunneling—where particles slip through physical barriers—is fundamental to nuclear physics and electronics. Rigorous computer-verified proofs ensure our theoretical models of quantum decay are rock-solid.",
+  "eli5": "Think of a ball trying to roll over a high hill. Sometimes, quantum mechanics lets the ball magically tunnel right through the base of the hill. This paper uses computer-checked logic to prove exactly how long that process takes.",
+  "keyNumbers": [
+   {
+    "value": "35",
+    "label": "Pages",
+    "context": "Length of the research paper manuscript."
+   },
+   {
+    "value": "8",
+    "label": "Figures",
+    "context": "Number of visual data plots included in the work."
+   },
+   {
+    "value": "8",
+    "label": "Tables",
+    "context": "Number of data reference tables included in the study."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Quantum tunneling",
+    "shortDef": "The quantum mechanical phenomenon where a particle tunnels through a barrier that it classically cannot surmount.",
+    "eli5Def": "A ghost-like trick where a tiny particle passes straight through a solid wall instead of bouncing off it.",
+    "wikiTitle": "Quantum tunneling"
+   },
+   {
+    "term": "Asymptotic",
+    "shortDef": "Describing a limit where a function approaches a value or curve as an argument tends toward a specific point.",
+    "eli5Def": "A trend that gets closer and closer to a predictable pattern the further out into extremes you look.",
+    "wikiTitle": "Asymptotic analysis"
+   },
+   {
+    "term": "Lean 4",
+    "shortDef": "An interactive theorem prover and programming language.",
+    "eli5Def": "A strict robotic computer referee that checks math equations line-by-line to ensure there are zero logical mistakes.",
+    "wikiTitle": "Lean (proof assistant)"
+   },
+   {
+    "term": "Fermi gas",
+    "shortDef": "A state of matter consisting of a many-body system of fermions.",
+    "eli5Def": "A crowd of subatomic particles that stubbornly refuse to occupy the same state or exact same spot as each other.",
+    "wikiTitle": "Fermi gas"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

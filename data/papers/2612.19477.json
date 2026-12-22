@@ -1,6 +1,6 @@
 {
  "id": "2612.19477",
- "version": 1,
+ "version": 2,
  "title": "Infinite-dimensional integration by parts for conditioned diffusions and applications to barrier option Greeks",
  "authors": [
   {
@@ -12,9 +12,9 @@
  ],
  "primaryCategory": "math.PR",
  "published": "2026-12-11T23:14:40Z",
- "updated": "2026-12-11T23:14:40Z",
- "abstract": "We derive infinite-dimensional integration-by-parts formulae of arbitrary finite order for diffusion processes and diffusion bridges conditioned to stay in a time-dependent open set $G(t)\\subset\\mathbb R^d$. The first formula expresses the expectation of an $m$th-order directional derivative of a test functional as a limit of symmetric difference quotients involving $2^m$ path deformations. It requires no regularity of the boundary or of the diffusion coefficients. The second formula expresses the same expectation as the sum of a weighted interior term and boundary terms. Each boundary term is an integral over the time and position of a single contact with the boundary. We establish this formula under suitable assumptions in three cases involving covariance-preserving directions on smooth moving domains, spatially constant covariance with gradient-type drift, and one-dimensional diffusions between two curves of Sobolev regularity in time. For Brownian bridges in smooth fixed domains, the boundary term agrees with that of Hariya. For Brownian motion and Brownian bridges between two curves, we derive formulae of arbitrary finite order from the first-order formula of Funaki and Ishitani. At second order, we also give a formula with two explicit contact times. For contacts with different walls, the intervening path segment is Brownian house-moving, up to reflection. As an application, we compute Greeks of arbitrary finite order for barrier options in the Black--Scholes, positive Heston and shifted SABR models. For bounded Borel payoffs depending on the terminal log-price, the average log-price or the average price, the resulting formulae involve the payoff itself and recursively computed weights.",
- "comment": "103 pages",
+ "updated": "2026-12-18T23:21:59Z",
+ "abstract": "We study two differentiation problems for diffusions confined to moving domains. For a diffusion or a diffusion bridge, we express the expectation of a path derivative of any finite order by symmetric differences. Under additional hypotheses we obtain an integration-by-parts formula in which each boundary term involves a single contact time and position. For covariance-preserving fields supported away from the endpoints, the geometric hypotheses may vary from one boundary patch to another. For Brownian paths between two curves we also give a second-order formula with two contact times. The segment joining opposite walls is a Brownian house-moving up to reflection. For parameter derivatives we construct noise directions that cancel the variation of a finite-dimensional observation. Under suitable integrability and boundary conditions, the weighted observation law is differentiable in total variation. We treat terminal observations on moving domains with corners. We then derive barrier option Greeks in the Black--Scholes, positive Heston and shifted SABR models for bounded Borel payoffs depending jointly on the terminal log-price, the average log-price and the average price. A numerical comparison illustrates the computation of Delta and Gamma.",
+ "comment": "309 pages",
  "doi": null,
  "links": {
   "abs": "https://arxiv.org/abs/2612.19477",
@@ -29,50 +29,50 @@
  "withdrawn": false,
  "biteStatus": "ok",
  "bite": {
-  "model": "gemini-flash-latest",
-  "generatedAt": "2026-12-15T02:29:23.349Z",
-  "hook": "New integration-by-parts formulas compute arbitrary-order Greeks for barrier options without boundary regularity.",
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-22T14:29:43.798Z",
+  "hook": "New calculus for moving boundaries yields precise barrier option sensitivities in complex financial models.",
   "tldr": [
-   "Derived infinite-dimensional integration-by-parts formulas of arbitrary finite order for conditioned diffusion processes.",
-   "Split expected path derivatives into interior terms and boundary integrals over contact times with domain walls.",
-   "Calculated Greeks of arbitrary finite order for barrier options across Black-Scholes, positive Heston, and shifted SABR models."
+   "Studied differentiation problems for diffusions confined to moving domains using symmetric differences.",
+   "Obtained integration-by-parts formulas and constructed noise directions to make weighted observation laws differentiable.",
+   "Derived barrier option Greeks for Black--Scholes, positive Heston, and shifted SABR models."
   ],
-  "whyItMatters": "Evaluating financial risks (Greeks) for options with complex price boundaries is notoriously difficult; this work gives exact mathematical formulas without needing smooth boundaries.",
-  "eli5": "Imagine tracking a wandering bee trapped inside a box. This paper discovers exact math rules to calculate how tiny changes to the box or the bee's flight change its chances of hitting the walls.",
+  "whyItMatters": "Risk managers in finance must constantly calculate how option values change when market conditions shift near critical barriers. Better mathematical formulas make these calculations more accurate.",
+  "eli5": "Think of tracking a particle bouncing inside a room whose walls are constantly sliding inward. This paper figures out strict mathematical rules to calculate how hitting those moving walls changes the final outcome.",
   "keyNumbers": [
    {
-    "value": "103",
-    "label": "paper pages",
-    "context": "Manuscript length providing exhaustive mathematical proofs."
+    "value": "309",
+    "label": "Pages",
+    "context": "Total length of the mathematical study manuscript."
    }
   ],
   "glossary": [
    {
-    "term": "Diffusion process",
-    "shortDef": "A continuous-time stochastic process with continuous paths, like Brownian motion with drift.",
-    "eli5Def": "A mathematical model describing random, jittery movement over time.",
-    "wikiTitle": "Diffusion process"
-   },
-   {
     "term": "Barrier option",
-    "shortDef": "A financial derivative whose payoff depends on whether the underlying asset hits a preset level.",
-    "eli5Def": "A financial bet that only pays out if a stock price stays inside (or hits) a specific boundary.",
+    "shortDef": "A type of option whose payoff depends on whether the underlying asset's price reaches a predetermined barrier.",
+    "eli5Def": "A financial bet that instantly activates or gets canceled if the stock price hits a specific danger line.",
     "wikiTitle": "Barrier option"
    },
    {
     "term": "Greeks",
-    "shortDef": "Sensitivities of a financial derivative's price to underlying parameters like asset price or volatility.",
-    "eli5Def": "Measurements that show how much an investment's price shifts when the market moves slightly.",
+    "shortDef": "Quantities representing the sensitivity of the price of derivatives to a change in underlying parameters.",
+    "eli5Def": "A dashboard of risk meters that tell traders how fast their investments will lose or gain value when the market shifts.",
     "wikiTitle": "Greeks (finance)"
    },
    {
-    "term": "Diffusion bridge",
-    "shortDef": "A diffusion process conditioned to start and end at specified values at fixed times.",
-    "eli5Def": "A random jittery path forced to begin and end at two exact points in time.",
-    "wikiTitle": "Brownian bridge"
+    "term": "Diffusion",
+    "shortDef": "A random process modeling continuous motion subject to fluctuations.",
+    "eli5Def": "The erratic, jittery path a speck of dust takes as it bounces around in water.",
+    "wikiTitle": "Diffusion process"
+   },
+   {
+    "term": "Integration by parts",
+    "shortDef": "A calculus rule that transforms the integral of products of functions into other integrals.",
+    "eli5Def": "A clever algebraic trick in advanced math that lets you swap a difficult problem for an easier one.",
+    "wikiTitle": "Integration by parts"
    }
   ],
   "difficulty": 5,
-  "readSeconds": 60
+  "readSeconds": 50
  }
 }

@@ -30,21 +30,40 @@
  "matchedKeywords": [],
  "figure": null,
  "withdrawn": false,
- "biteStatus": "fallback",
+ "biteStatus": "ok",
  "bite": {
-  "model": "extractive",
-  "generatedAt": "2026-12-21T15:59:34.562Z",
-  "hook": "Near first-order dissipative phase transitions, rare switching between metastable phases can severely slow relaxation.",
+  "model": "gemini-3.1-flash-lite",
+  "generatedAt": "2026-12-22T14:29:43.798Z",
+  "hook": "Shaping initial quantum fluctuations can bypass slow relaxation in phase transitions, realizing a strong Mpemba effect.",
   "tldr": [
-   "We show that shaping initial quantum fluctuations can make these phases form directly with their stationary populations, bypassing slow relaxation without…",
-   "Near first-order dissipative phase transitions, rare switching between metastable phases can severely slow relaxation.",
-   "Parity symmetry suppresses the response linear in coherent displacements, giving rise to a quantum advantage: at fixed atomic inversion, the minimum initial…"
+   "Researchers studied how to speed up the transition between metastable phases in open quantum systems.",
+   "They used specific shaping of initial quantum fluctuations and cavity vacuum squeezing to bypass slow relaxation.",
+   "The method allows the system to reach stationary populations rapidly without changing underlying switching rates."
   ],
-  "whyItMatters": "",
-  "eli5": "",
+  "whyItMatters": "This discovery offers a way to overcome the 'bottleneck' of slow relaxation in quantum systems, which is a major hurdle for efficient quantum computing and simulation.",
+  "eli5": "Imagine trying to freeze water into ice, but it gets stuck in a 'slushy' state for a long time. The researchers found that by carefully 'shaking' the system at the very start (shaping fluctuations), they can force it to jump straight into the solid ice state, skipping the long, sluggish waiting period.",
   "keyNumbers": [],
-  "glossary": [],
-  "difficulty": 3,
-  "readSeconds": 39
+  "glossary": [
+   {
+    "term": "Metastable",
+    "shortDef": "A state that is stable for a long time but not the most stable state possible.",
+    "eli5Def": "Like a ball sitting on a small ledge on a hill; it stays there until pushed, but it's not at the very bottom.",
+    "wikiTitle": "Metastability"
+   },
+   {
+    "term": "Dicke model",
+    "shortDef": "A theoretical model describing the interaction between a collection of atoms and a light field.",
+    "eli5Def": "A math model used to study how a bunch of tiny magnets (atoms) interact with light inside a box.",
+    "wikiTitle": "Dicke model"
+   },
+   {
+    "term": "Mpemba effect",
+    "shortDef": "The counterintuitive phenomenon where a warmer body cools faster than a colder one.",
+    "eli5Def": "When hot water freezes faster than cold water; here, it refers to a system reaching a target state faster than expected.",
+    "wikiTitle": "Mpemba effect"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
  }
 }

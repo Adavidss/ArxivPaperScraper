@@ -1,0 +1,79 @@
+{
+ "id": "2612.35526",
+ "version": 1,
+ "title": "Characterization and Compilation of Optical Loop-Based Time-Bin Interferometers",
+ "authors": [
+  {
+   "name": "Frederik Rosendal Rytter"
+  },
+  {
+   "name": "Jørgen Ellegaard Andersen"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-21T18:59:57Z",
+ "updated": "2026-12-21T18:59:57Z",
+ "abstract": "Using Gaussian boson sampling to solve computational problems requires encoding problem instances in input states and interferometer settings. For loop-based time-bin interferometers we study which unitary transformations can be implemented to better understand the restrictions imposed by the optical architecture. For divisible sequential composites, in which each loop length divides the next, we establish necessary and sufficient conditions for a target unitary to be implementable up to independent output phases. The conditions consist of vanishing entries and rank bounds on submatrices. They can be expressed as polynomial equations in the real and imaginary part of the matrix entries, identifying the implementable set as a real algebraic subset of $U(m)$. For strictly increasing loop lengths, we determine its real dimension, obtain the uniform bound $O(m\\log m)$, and prove that the set is nowhere dense and has Haar measure zero in $U(m)$ for $m \\geq 4$. Furthermore, we develop a compilation algorithm that decides implementability in exact arithmetic and, when the target is implementable, returns beamsplitter parameters that realizes it. For strictly increasing loop lengths, the algorithm can be implemented using $O(m^3)$ arithmetic operations and $O(m^2)$ memory. The results concern passive linear interferometers and are independent of the optical input state.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.35526",
+  "pdf": "https://arxiv.org/pdf/2612.35526",
+  "html": "https://arxiv.org/html/2612.35526"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-22T14:29:43.798Z",
+  "hook": "Loop-based time-bin interferometers have a uniform complexity bound of O(m log m) for strictly increasing loop lengths.",
+  "tldr": [
+   "Studied which unitary transformations can be implemented in loop-based time-bin interferometers.",
+   "Established necessary and sufficient conditions using polynomial equations and rank bounds on submatrices.",
+   "Developed a compilation algorithm operating in O(m^3) arithmetic operations and O(m^2) memory."
+  ],
+  "whyItMatters": "Optical quantum computing relies on routing light pulses through complex networks of loops. Knowing the exact mathematical limitations of these networks helps engineers design better quantum hardware.",
+  "eli5": "Imagine trying to weave a complex maze of mirrors and fiber-optic loops to bend laser light into precise patterns. This paper provides a computer blueprint to figure out what patterns are even possible to build.",
+  "keyNumbers": [
+   {
+    "value": "4",
+    "label": "Minimum dimension",
+    "context": "Threshold for dimensions where the implementable set has Haar measure zero in U(m)."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Interferometer",
+    "shortDef": "An optical device that uses the interference of superpositioned waves to make measurements.",
+    "eli5Def": "An instrument that splits a beam of light into pieces and smashes them back together to measure tiny changes.",
+    "wikiTitle": "Interferometer"
+   },
+   {
+    "term": "Unitary transformation",
+    "shortDef": "A linear transformation of a complex inner product space that preserves inner products.",
+    "eli5Def": "A mathematical rotation that shuffles quantum information around without destroying any of it.",
+    "wikiTitle": "Unitary operator"
+   },
+   {
+    "term": "Haar measure",
+    "shortDef": "A way of assigning a volume or probability to subsets in topological groups.",
+    "eli5Def": "A mathematical ruler used to measure how rare or common a specific configuration is in a massive space of possibilities.",
+    "wikiTitle": "Haar measure"
+   },
+   {
+    "term": "Boson sampling",
+    "shortDef": "A simplified quantum computing model used to demonstrate quantum supremacy.",
+    "eli5Def": "A specialized game involving photons bouncing through a mirror maze that ordinary computers find almost impossible to simulate.",
+    "wikiTitle": "Boson sampling"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 50
+ }
+}

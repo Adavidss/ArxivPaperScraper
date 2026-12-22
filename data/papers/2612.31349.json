@@ -26,21 +26,51 @@
  "matchedKeywords": [],
  "figure": null,
  "withdrawn": false,
- "biteStatus": "fallback",
+ "biteStatus": "ok",
  "bite": {
-  "model": "extractive",
-  "generatedAt": "2026-12-21T15:59:34.562Z",
-  "hook": "The quantum capacity of a noisy channel is the largest rate at which it can reliably transmit quantum states.",
+  "model": "gemini-3.1-flash-lite",
+  "generatedAt": "2026-12-22T14:29:43.798Z",
+  "hook": "A single use of a quantum channel can locate the transmission threshold but yield an exponentially poor capacity estimate.",
   "tldr": [
-   "Here we show that a single use can locate the transmission threshold exactly while giving an exponentially poor estimate of the rate.",
-   "Computing this rate generally requires optimizing the coherent information over blocks of channel uses.",
-   "Removing coherence between the sites preserves all one-site states but makes the coherent information negative."
+   "The author analyzed how accurately we can estimate the quantum capacity of noisy channels using fixed-block lengths.",
+   "They identified a family of erasure channels where capacity vanishes quadratically near the threshold.",
+   "They found that even optimal two-use inputs can provide extremely poor capacity estimates (less than 10^-14)."
   ],
-  "whyItMatters": "",
-  "eli5": "",
-  "keyNumbers": [],
-  "glossary": [],
-  "difficulty": 3,
-  "readSeconds": 37
+  "whyItMatters": "Understanding the limits of quantum communication is vital for building reliable quantum networks; this shows that simple estimates can be dangerously misleading.",
+  "eli5": "If you are trying to measure how much information a noisy wire can carry, you might try sending small chunks of data. This paper shows that for some wires, sending small chunks tells you 'if' it works, but gives you a completely wrong answer about 'how much' it can actually carry.",
+  "keyNumbers": [
+   {
+    "value": "10^-14",
+    "label": "Capacity estimate",
+    "context": "The maximum capacity provided by an optimal two-use input for a specific channel member."
+   },
+   {
+    "value": "1,805",
+    "label": "Sites",
+    "context": "The number of sites used to spread a mixture of vacuum and excitation to achieve 85% capacity."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Quantum capacity",
+    "shortDef": "The maximum rate at which quantum information can be reliably sent through a noisy channel.",
+    "eli5Def": "The 'speed limit' for sending fragile quantum data through a noisy wire without it getting corrupted.",
+    "wikiTitle": "Quantum capacity"
+   },
+   {
+    "term": "Erasure channel",
+    "shortDef": "A communication channel where data is either received perfectly or lost entirely.",
+    "eli5Def": "A channel that either delivers your message perfectly or deletes it, like a mail service that either delivers the letter or burns it.",
+    "wikiTitle": "Erasure channel"
+   },
+   {
+    "term": "Coherent information",
+    "shortDef": "A quantity used to calculate the lower bound of quantum capacity.",
+    "eli5Def": "A math tool used to figure out how much 'quantum-ness' survives after sending data through a noisy channel.",
+    "wikiTitle": "Coherent information"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 75
  }
 }

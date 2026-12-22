@@ -47,21 +47,40 @@
  "matchedKeywords": [],
  "figure": null,
  "withdrawn": false,
- "biteStatus": "fallback",
+ "biteStatus": "ok",
  "bite": {
-  "model": "extractive",
-  "generatedAt": "2026-12-21T15:59:34.562Z",
-  "hook": "Sample-based quantum diagonalization (SQD) methods estimate ground-state energies by classically diagonalizing a…",
+  "model": "gemini-3.1-flash-lite",
+  "generatedAt": "2026-12-22T14:29:43.798Z",
+  "hook": "New research proves that sample-based quantum diagonalization can solve problems as hard as integer factoring.",
   "tldr": [
-   "Here we construct a family of local Hamiltonians for which estimating the ground-state energy to a specified inverse-polynomial accuracy is at least as hard…",
-   "This sparsity condition raises the question of whether such methods can outperform classical algorithms for approximating ground states.",
-   "We characterize corresponding parameter regimes in which our improved convergence bounds guarantee inverse-polynomial accuracy for SKQD but only constant…"
+   "The team analyzed sample-based quantum diagonalization (SQD), a method to estimate ground-state energies using quantum-sampled data.",
+   "They constructed specific local Hamiltonians where SQD achieves high accuracy in polynomial time.",
+   "They proved that these methods are complete for the complexity class FNP ∩ FBQP, capturing the full power of quantum advantage."
   ],
-  "whyItMatters": "",
-  "eli5": "",
+  "whyItMatters": "This work clarifies the theoretical limits of quantum algorithms, showing exactly where they can outperform classical computers in finding the lowest energy states of physical systems.",
+  "eli5": "Imagine trying to find the lowest point in a massive, complex landscape. This research shows that a specific quantum method is like having a map that lets you skip the hard work and jump straight to the bottom, even for problems that are notoriously difficult for normal computers.",
   "keyNumbers": [],
-  "glossary": [],
-  "difficulty": 3,
-  "readSeconds": 40
+  "glossary": [
+   {
+    "term": "Quantum diagonalization",
+    "shortDef": "A mathematical process used to find the energy levels of a quantum system.",
+    "eli5Def": "A way of doing complex math to figure out the lowest energy state of a quantum system.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Hamiltonian",
+    "shortDef": "An operator representing the total energy of a quantum system.",
+    "eli5Def": "A mathematical description of all the energy in a quantum system.",
+    "wikiTitle": "Hamiltonian (quantum mechanics)"
+   },
+   {
+    "term": "FNP ∩ FBQP",
+    "shortDef": "A complexity class representing problems solvable on a quantum computer and verifiable on a classical one.",
+    "eli5Def": "A set of problems that are hard to solve, but easy for a computer to check if the answer is correct.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 80
  }
 }

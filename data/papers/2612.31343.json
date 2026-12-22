@@ -435,21 +435,46 @@
   "url": "https://arxiv.org/html/2612.31343v1/figure_01.png"
  },
  "withdrawn": false,
- "biteStatus": "fallback",
+ "biteStatus": "ok",
  "bite": {
-  "model": "extractive",
-  "generatedAt": "2026-12-21T15:59:34.562Z",
-  "hook": "Quantum computers are expected to solve problems intractable for conventional machines, but their information is…",
+  "model": "gemini-3.1-flash-lite",
+  "generatedAt": "2026-12-22T14:29:43.798Z",
+  "hook": "Silicon spin qubits can perform repeated error correction across multiple codes, suppressing errors to <1 per million.",
   "tldr": [
-   "Here we demonstrate multi-round quantum error correction with three distinct codes (surface, color, and concatenated) on an exchange-only silicon processor…",
-   "Quantum error-correcting codes address this fragility by encoding information redundantly across many physical qubits and repeatedly checking for errors with…",
-   "These results demonstrate that manufacturable silicon arrays can support flexible, repeated error correction, and represent continued progress toward…"
+   "The team implemented three different quantum error-correcting codes on an exchange-only silicon processor.",
+   "They used native swap operations to reconfigure connectivity and converted leakage into correctable erasure errors.",
+   "They achieved logical error rates of fewer than one per million rounds of syndrome extraction."
   ],
-  "whyItMatters": "",
-  "eli5": "",
-  "keyNumbers": [],
-  "glossary": [],
+  "whyItMatters": "This proves that silicon—a material we already know how to manufacture at scale—can support the complex error correction needed for fault-tolerant quantum computing.",
+  "eli5": "Quantum computers are very fragile and make mistakes easily. This team showed that they can use a 'spell-checker' system on silicon chips to catch and fix these mistakes so fast that the computer can keep working reliably for a long time.",
+  "keyNumbers": [
+   {
+    "value": "1,000,000",
+    "label": "Error suppression",
+    "context": "Logical errors were suppressed to fewer than one per this many rounds of syndrome extraction."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Syndrome extraction",
+    "shortDef": "The process of measuring qubits to detect errors without destroying the stored information.",
+    "eli5Def": "Checking for errors in a quantum computer without actually looking at the data itself, like checking a lock for scratches without opening the box.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Spin qubit",
+    "shortDef": "A qubit based on the spin state of an electron in a semiconductor.",
+    "eli5Def": "Using the 'spinning' direction of a tiny electron as a 0 or 1 for a quantum computer.",
+    "wikiTitle": "Spin qubit"
+   },
+   {
+    "term": "Leakage",
+    "shortDef": "A type of error where a qubit transitions to a state outside the computational subspace.",
+    "eli5Def": "When a qubit accidentally 'falls out' of the set of states we use for computing, making it temporarily useless.",
+    "wikiTitle": null
+   }
+  ],
   "difficulty": 3,
-  "readSeconds": 39
+  "readSeconds": 60
  }
 }

@@ -1,0 +1,103 @@
+{
+ "id": "2612.35481",
+ "version": 1,
+ "title": "Super- to Subradiance - Catch and Release in a Programmable Atomic Array",
+ "authors": [
+  {
+   "name": "Alec Douglas"
+  },
+  {
+   "name": "Michal Szurek"
+  },
+  {
+   "name": "Rui Jiang"
+  },
+  {
+   "name": "Avishi Poddar"
+  },
+  {
+   "name": "Oriol Rubies-Bigorda"
+  },
+  {
+   "name": "Yidan Wang"
+  },
+  {
+   "name": "Susanne F. Yelin"
+  },
+  {
+   "name": "Sandra Brandstetter"
+  },
+  {
+   "name": "Markus Greiner"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.quant-gas",
+  "physics.atom-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-21T18:50:52Z",
+ "updated": "2026-12-21T18:50:52Z",
+ "abstract": "Independent atoms radiate isotropically at a fixed intrinsic rate. Making that emission faster, slower, or directional has long meant reshaping the surrounding electromagnetic environment with mirrors, cavities, or nanophotonic waveguides. Ordered subwavelength atomic arrays flip this paradigm: instead of using static photonic hardware, the atoms themselves act as a programmable optical medium. Within this medium, collective interference splits excitations into bright superradiant modes that couple strongly and directionally to light, and dark subradiant modes protected from decay. However, reciprocity forbids directly exciting modes that do not radiate into the far field, making deterministic access to subradiant states a long-standing challenge in quantum optics. Here we harness both regimes on a single transition in a two-dimensional array, demonstrating deterministic subradiant optical storage and on-demand release alongside directional coupling to a single optical mode. Imprinting a programmable spatial phase pattern from the far field coherently switches the array between constructive and destructive interference, varying both the radiative decay rate and optical coherence lifetime nearly 100-fold. In the superradiant regime, the array acts as an atomic phased-array antenna, coupling emission with 41\\% efficiency into a single-mode fiber, matching aperture-limited theory, over 50 reload-free cycles. These results establish programmable subwavelength arrays as cavity-free interfaces for free-space quantum optics, optical memories, and quantum networks.",
+ "comment": "17 pages, 8 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.35481",
+  "pdf": "https://arxiv.org/pdf/2612.35481",
+  "html": "https://arxiv.org/html/2612.35481"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.35481v1/SR2_Experiment_Single_axes.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-3.1-flash-lite",
+  "generatedAt": "2026-12-22T14:29:43.798Z",
+  "hook": "Programmable atomic arrays can now switch between superradiance and subradiance, varying decay rates nearly 100-fold.",
+  "tldr": [
+   "They used a 2D array of atoms as a programmable optical medium to control light emission without external hardware.",
+   "By imprinting spatial phase patterns, they could toggle between bright (superradiant) and dark (subradiant) modes.",
+   "They achieved 41% coupling efficiency into a fiber, matching theoretical limits for an atomic phased-array antenna."
+  ],
+  "whyItMatters": "This turns a simple grid of atoms into a versatile 'optical switch' that can store, release, and direct light, providing a foundation for cavity-free quantum computing.",
+  "eli5": "Think of the atoms like a group of singers. If they all sing in sync, they are very loud (superradiant). If they sing in a way that their voices cancel each other out, they are silent (subradiant). By changing the timing of their 'singing' (the phase), the researchers can make the group either shout or go completely quiet on command.",
+  "keyNumbers": [
+   {
+    "value": "100",
+    "label": "Decay rate variation",
+    "context": "Factor by which radiative decay and coherence lifetime can be varied"
+   },
+   {
+    "value": "41%",
+    "label": "Coupling efficiency",
+    "context": "Efficiency of emission into a single-mode fiber"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Superradiance",
+    "shortDef": "A quantum phenomenon where a group of atoms emits light much faster than a single atom.",
+    "eli5Def": "When a group of atoms works together to shout much louder than any one of them could alone.",
+    "wikiTitle": "Superradiance"
+   },
+   {
+    "term": "Reciprocity",
+    "shortDef": "A principle stating that if light can go from A to B, it can go from B to A.",
+    "eli5Def": "The rule that if you can see someone through a window, they can see you too.",
+    "wikiTitle": "Reciprocity (electromagnetism)"
+   },
+   {
+    "term": "Far field",
+    "shortDef": "The region far enough from an antenna or source that the radiation pattern is stable.",
+    "eli5Def": "The area far away from the source where the light waves have settled into a steady pattern.",
+    "wikiTitle": "Near and far field"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 60
+ }
+}

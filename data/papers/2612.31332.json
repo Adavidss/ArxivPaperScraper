@@ -60,20 +60,40 @@
   "url": "https://arxiv.org/html/2612.31332v1/a_new.png"
  },
  "withdrawn": false,
- "biteStatus": "fallback",
+ "biteStatus": "ok",
  "bite": {
-  "model": "extractive",
-  "generatedAt": "2026-12-21T15:59:34.562Z",
-  "hook": "hBN is a promising surface for hosting single emitters, particularly for quantum sensing applications.",
+  "model": "gemini-3.1-flash-lite",
+  "generatedAt": "2026-12-22T14:29:43.798Z",
+  "hook": "Graphene quantum dots on hexagonal boron nitride show promise as stable, bright single-photon emitters for quantum tech.",
   "tldr": [
-   "Here, we show that it is possible to isolate single graphene quantum dots, quantum emitters with high fluorescence quantum yield and dipole moment, at the…",
-   "Finally, the observation of a modification in the vibronic coupling of graphene quantum dots at specific surface sites paves the way to engineering their…"
+   "Researchers isolated individual graphene quantum dots on a hexagonal boron nitride (hBN) surface.",
+   "They measured the optical properties of these emitters at both room and cryogenic temperatures.",
+   "They found that the local environment significantly alters the dots' behavior, suggesting ways to tune them via hBN defects."
   ],
-  "whyItMatters": "",
-  "eli5": "",
+  "whyItMatters": "Developing reliable single-photon emitters is essential for building quantum sensors and secure communication networks. This study shows that hBN can act as a versatile platform for controlling these emitters.",
+  "eli5": "Think of the graphene quantum dot as a tiny, glowing lightbulb. By placing it on a special material called hBN, researchers found they could control how it shines. It's like finding that the surface of a table can change the color or brightness of a lamp placed on top of it.",
   "keyNumbers": [],
-  "glossary": [],
+  "glossary": [
+   {
+    "term": "Graphene quantum dot",
+    "shortDef": "A tiny fragment of graphene that acts like an artificial atom, emitting light.",
+    "eli5Def": "A microscopic speck of carbon that glows when excited, acting like a tiny, controllable light source.",
+    "wikiTitle": "Graphene quantum dot"
+   },
+   {
+    "term": "Hexagonal boron nitride (hBN)",
+    "shortDef": "A 2D material often used as a substrate for other nanostructures due to its insulating properties.",
+    "eli5Def": "A super-thin, flat material that acts like a perfect, smooth stage for other tiny components to sit on.",
+    "wikiTitle": "Hexagonal boron nitride"
+   },
+   {
+    "term": "Vibronic coupling",
+    "shortDef": "The interaction between the electronic states of a molecule and its vibrational motion.",
+    "eli5Def": "How the way a molecule wiggles affects the light it gives off.",
+    "wikiTitle": "Vibronic coupling"
+   }
+  ],
   "difficulty": 3,
-  "readSeconds": 36
+  "readSeconds": 60
  }
 }

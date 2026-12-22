@@ -1,0 +1,78 @@
+{
+ "id": "2612.35472",
+ "version": 1,
+ "title": "Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks",
+ "authors": [
+  {
+   "name": "Surabhi Luthra"
+  },
+  {
+   "name": "Tenzan Araki"
+  },
+  {
+   "name": "Armands Strikis"
+  },
+  {
+   "name": "Dan E. Browne"
+  },
+  {
+   "name": "Joseph F. Goodwin"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-21T18:48:48Z",
+ "updated": "2026-12-21T18:48:48Z",
+ "abstract": "Maximally-modular quantum architectures, in which each module hosts a minimal number of physical qubits, are a promising route towards scalable fault-tolerant quantum computation, and naturally provide the non-local connectivity required by high-rate quantum low-density parity-check (qLDPC) codes. However, inter-module stabiliser measurements mediated by photons rely on probabilistic heralded entanglement generation, complicating the synchronisation of quantum error-correction (QEC) cycles. To address this, we introduce a multi-level framework for scheduling the syndrome extraction of qLDPC codes in such architectures. At the circuit level, we formulate the partitioning of stabiliser measurements into parallel executable subsets as a strong hypergraph-colouring problem. Within each subset, heralded entanglement-generation trials are parallelised subject to hardware constraints, and successfully generated Bell pairs are fused to perform Shor-style syndrome extraction. We then compare four heuristic strategies for deciding when to switch between subsets, ranging from fixed cut-off times to adaptive rules that use real-time information about previous yields and unsuccessful checks. We evaluate the framework for rotated surface, hyperbolic surface, and bivariate bicycle codes using a circuit-level noise model motivated by trapped-ion architectures based upon cavity-enhanced heralded entanglement generation. We find that the best strategy depends on how long the local operations used to measure each check take. When these operations are fast, measuring the same check several times within a subset is most strongly associated with higher logical error rates, whereas when they are slow, longer rounds are. These results inform the co-design of hardware, codes, and schedulers for distributed QEC.",
+ "comment": "29 pages, 12 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.35472",
+  "pdf": "https://arxiv.org/pdf/2612.35472",
+  "html": "https://arxiv.org/html/2612.35472"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.35472v1/fig1.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-3.1-flash-lite",
+  "generatedAt": "2026-12-22T14:29:43.798Z",
+  "hook": "New scheduling framework optimizes quantum error correction for modular architectures, improving fault-tolerant design.",
+  "tldr": [
+   "They developed a multi-level scheduling framework for syndrome extraction in modular quantum computers.",
+   "They modeled the process as a hypergraph-coloring problem to parallelize stabiliser measurements.",
+   "They tested strategies on various codes, finding that optimal scheduling depends heavily on local operation speeds."
+  ],
+  "whyItMatters": "As we scale up quantum computers, we need to connect many small modules; this research provides the 'traffic control' needed to keep these systems error-free.",
+  "eli5": "Imagine a factory with many small rooms, each with one worker. To build a complex product, they must pass parts back and forth. This paper is the 'manager's manual' that decides who works on what and when, so that the factory doesn't get clogged up and the product doesn't have defects.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "qLDPC codes",
+    "shortDef": "Quantum Low-Density Parity-Check codes; a type of error-correcting code for quantum computers.",
+    "eli5Def": "A smart way to store information so that even if some parts break, you can still recover the original data.",
+    "wikiTitle": "Quantum LDPC codes"
+   },
+   {
+    "term": "Syndrome extraction",
+    "shortDef": "The process of measuring error-detecting bits to identify where a quantum error occurred.",
+    "eli5Def": "Checking for 'symptoms' of an error without actually looking at the data itself.",
+    "wikiTitle": "Quantum error correction"
+   },
+   {
+    "term": "Hypergraph-colouring",
+    "shortDef": "A mathematical problem of assigning labels to sets of items such that no two items in a set share a label.",
+    "eli5Def": "A puzzle where you try to organize tasks into groups so that no two tasks in a group conflict with each other.",
+    "wikiTitle": "Hypergraph coloring"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 80
+ }
+}

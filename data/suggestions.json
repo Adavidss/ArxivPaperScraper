@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:59:34.562Z",
+ "generatedAt": "2026-12-22T14:29:43.798Z",
  "suggestions": [
   {
    "name": "Sabre kais",
@@ -60,6 +60,26 @@
     "Low-Field J-Coupling Spectroscopy Measured with a Diamond Nitrogen Vacancy Spectrometer"
    ],
    "paperCount": 1
+  },
+  {
+   "name": "Susanne F. Yelin",
+   "slug": "susanne-f-yelin",
+   "score": 4,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.35481",
+    "2611.26447",
+    "2610.37665"
+   ],
+   "recentTitles": [
+    "Super- to Subradiance - Catch and Release in a Programmable Atomic Array",
+    "Scaling classical hardware for accurate real-time quantum error correction"
+   ],
+   "paperCount": 4
   },
   {
    "name": "Mark M. Wilde",
@@ -180,26 +200,6 @@
    "recentTitles": [
     "Coherent-core simulation for quantum dynamics",
     "Coherent-core simulation of out-of-time-order correlators"
-   ],
-   "paperCount": 3
-  },
-  {
-   "name": "Siddhant Midha",
-   "slug": "siddhant-midha",
-   "score": 3,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2612.17305",
-    "2612.13693",
-    "2611.03624"
-   ],
-   "recentTitles": [
-    "Universal local decoders for confined quantum LDPC codes",
-    "Belief Propagation for Tensor Networks: A Free Energy Perspective"
    ],
    "paperCount": 3
   }

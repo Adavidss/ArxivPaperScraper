@@ -1,0 +1,70 @@
+{
+ "id": "2612.37750",
+ "version": 1,
+ "title": "Testing the classicality of spin at particle colliders",
+ "authors": [
+  {
+   "name": "Ida Asljung"
+  },
+  {
+   "name": "Radoslaw Grabarczyk"
+  }
+ ],
+ "categories": [
+  "hep-ph",
+  "quant-ph"
+ ],
+ "primaryCategory": "hep-ph",
+ "published": "2026-12-22T18:59:37Z",
+ "updated": "2026-12-22T18:59:37Z",
+ "abstract": "We identify a nontrivial superset of classical local hidden-variable theories (LHVTs) of spin correlations between decaying particles. Using Spekkens' notion of measurement noncontextuality, we argue that requiring an LHVT of well-studied spin-$J$ particles to be classical restricts every response function to be a combination of spherical harmonics of degree at most $2J$. We further show that using accessible momentum measurements without external settings, one can exclude all such classical LHVTs. First, we argue that from existing measurements of $t\\bar t$ spin entanglement one may already exclude classical LHVTs of spin-1/2 particle decays. Next, we derive a new witness for excluding classical LHVTs of spin-1 particle decays using nonresonant $ZZ$ production at the LHC as well as $H\\rightarrow Z Z^{*}$ decays.",
+ "comment": "17 pages, 5 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.37750",
+  "pdf": "https://arxiv.org/pdf/2612.37750",
+  "html": "https://arxiv.org/html/2612.37750"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.37750v1/sep_heatmap.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-3.1-flash-lite",
+  "generatedAt": "2026-12-23T14:13:15.407Z",
+  "hook": "New research shows that spin-1/2 and spin-1 particle decays at the LHC can exclude classical local hidden-variable theories.",
+  "tldr": [
+   "The authors identified a new class of classical local hidden-variable theories (LHVTs) that can be tested using particle spin correlations.",
+   "They used spherical harmonics to define classical response functions and derived a new witness for spin-1 particle decays.",
+   "They found that existing LHC data on top-quark and Z-boson decays are sufficient to exclude these classical models."
+  ],
+  "whyItMatters": "This work provides a concrete way to prove that quantum mechanics is fundamentally non-classical in high-energy particle collisions, moving beyond simple lab-scale experiments.",
+  "eli5": "Imagine trying to explain how two dice always land on matching numbers. A 'classical' theory says the dice were rigged before they were thrown. This paper proves that the subatomic particles in a collider are doing something much weirder than just being 'rigged'—they are communicating in a way that classical physics simply cannot explain.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Local Hidden-Variable Theory",
+    "shortDef": "A theory where particles have pre-determined states that explain correlations without faster-than-light influence.",
+    "eli5Def": "The idea that particles have a secret 'instruction manual' they carry with them, rather than deciding their state at the last second.",
+    "wikiTitle": "Local hidden-variable theory"
+   },
+   {
+    "term": "Measurement Noncontextuality",
+    "shortDef": "The assumption that measurement outcomes depend only on the system state, not the experimental setup.",
+    "eli5Def": "The idea that a measurement should give the same answer regardless of how you set up the rest of your experiment.",
+    "wikiTitle": "Quantum contextuality"
+   },
+   {
+    "term": "Spherical Harmonics",
+    "shortDef": "Mathematical functions used to describe patterns on the surface of a sphere.",
+    "eli5Def": "Think of these as the 'shapes' of waves on a ball, used here to map out how particles behave in different directions.",
+    "wikiTitle": "Spherical harmonics"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

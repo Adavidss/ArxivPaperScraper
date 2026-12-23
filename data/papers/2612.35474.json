@@ -46,21 +46,51 @@
   "url": "https://arxiv.org/html/2612.35474v1/graphics/rand-four-panels.png"
  },
  "withdrawn": false,
- "biteStatus": "fallback",
+ "biteStatus": "ok",
  "bite": {
-  "model": "extractive",
-  "generatedAt": "2026-12-22T14:29:43.798Z",
-  "hook": "This paper is concerned with quantum capacity for qubit channels, focusing on whether the capacity is positive or zero.",
+  "model": "gemini-3.1-flash-lite",
+  "generatedAt": "2026-12-23T14:13:15.407Z",
+  "hook": "New criteria for quantum capacity significantly improve noise thresholds for qubit channels, closing gaps in two families.",
   "tldr": [
-   "We show that a (single mode) Gaussian channel always emerges in the limit of asymptotically many uses of a qubit channel if the joint input is restricted to…",
-   "First, we go from qubit-land to Gaussian-land.",
-   "Our correspondence provides new rates for the dephrasure channel even though its positive capacity zone is known."
+   "The authors established a new criterion for positive quantum capacity by mapping qubit channels to Gaussian channels.",
+   "They used a state-discrimination-based code construction to prove positive capacity for non-antidegradable Gaussian channels.",
+   "They improved noise thresholds for depolarizing, two-Pauli, and amplitude-damping channels, reaching the theoretical limit for the latter."
   ],
-  "whyItMatters": "",
-  "eli5": "",
-  "keyNumbers": [],
-  "glossary": [],
-  "difficulty": 3,
-  "readSeconds": 37
+  "whyItMatters": "This work provides a clearer understanding of the limits of quantum communication, helping engineers build more reliable quantum networks.",
+  "eli5": "Imagine trying to send a secret message through a noisy phone line. This paper provides a new, better way to calculate exactly how much information you can send before the noise makes the message impossible to read.",
+  "keyNumbers": [
+   {
+    "value": "0.2196699",
+    "label": "New noise threshold",
+    "context": "The improved lower bound for the depolarizing channel."
+   },
+   {
+    "value": "0.5",
+    "label": "Generalized amplitude-damping threshold",
+    "context": "The point where the positive capacity region ends, closing the gap."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Quantum capacity",
+    "shortDef": "The maximum rate at which quantum information can be reliably transmitted through a noisy channel.",
+    "eli5Def": "The speed limit for sending quantum data without it getting garbled by noise.",
+    "wikiTitle": "Quantum capacity"
+   },
+   {
+    "term": "Antidegradable channel",
+    "shortDef": "A quantum channel that is so noisy that the environment can perfectly reconstruct the input.",
+    "eli5Def": "A channel so bad that a spy listening in could get a better copy of the message than the person you are sending it to.",
+    "wikiTitle": "Quantum channel"
+   },
+   {
+    "term": "Gaussian channel",
+    "shortDef": "A quantum channel that preserves the Gaussian nature of quantum states.",
+    "eli5Def": "A type of channel that handles light or vibration-based quantum signals in a specific, predictable way.",
+    "wikiTitle": "Gaussian channel"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 80
  }
 }

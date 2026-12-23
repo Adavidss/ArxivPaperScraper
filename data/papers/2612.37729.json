@@ -1,0 +1,78 @@
+{
+ "id": "2612.37729",
+ "version": 1,
+ "title": "Programming Spatial Entanglement: A Compressed Distance for Fluctuation-Sensitive Discrimination",
+ "authors": [
+  {
+   "name": "Michail Katidis"
+  },
+  {
+   "name": "Santosh Kumar"
+  },
+  {
+   "name": "Yuping Huang"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-22T18:56:10Z",
+ "updated": "2026-12-22T18:56:10Z",
+ "abstract": "Spatial entanglement provides a valuable resource for accessing high dimensional quantum correlations, with potential applications in quantum information processing and computing. Here, we experimentally demonstrate a measurement scheme for estimating the distance between different patterns, using the spatial correlations of spontaneous parametric down-conversion (SPDC) biphotons. We define a heuristic distance between randomly rotated Hermite--Gaussian mode bases, which is calculated by experimentally measuring the coincidence to accidental ratio and is consistent with the theoretical distance calculation. The protocol is sensitive to small fluctuations of the projected modes, and compresses the measured information into a compact distance metric without any filtering or correction. We further show that the distortion of the compressed distance follows the Johnson--Lindenstrauss scaling and reaches the experimental noise floor at $K_{\\min} \\approx 20$ projections. The distance information can act as a building block of a kernel function with the projection matrix playing the role of the learned feature map, which opens a pathway to quantum enhanced machine learning algorithms.",
+ "comment": "35 pages, 9 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.37729",
+  "pdf": "https://arxiv.org/pdf/2612.37729",
+  "html": "https://arxiv.org/html/2612.37729"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.37729v1/newexperimentfinalgood4.jpg"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-3.1-flash-lite",
+  "generatedAt": "2026-12-23T14:13:15.407Z",
+  "hook": "Researchers compressed quantum spatial correlations into a distance metric using just 20 projections of biphoton patterns.",
+  "tldr": [
+   "They developed a method to measure the distance between different quantum patterns using spatial correlations of biphotons.",
+   "They used coincidence-to-accidental ratios to define a heuristic distance between rotated Hermite-Gaussian mode bases.",
+   "The method effectively compresses information, following Johnson-Lindenstrauss scaling, and hits the noise floor at 20 projections."
+  ],
+  "whyItMatters": "This technique provides a compact way to process complex quantum data, potentially serving as a foundational tool for quantum-enhanced machine learning.",
+  "eli5": "Imagine you have two complex jigsaw puzzles and want to know how similar they are without looking at every single piece. By taking a few quick snapshots of the patterns, the researchers created a 'distance score' that tells you how different the puzzles are, which is much faster than comparing them piece-by-piece.",
+  "keyNumbers": [
+   {
+    "value": "20",
+    "label": "Minimum projections",
+    "context": "The point at which the compressed distance reaches the experimental noise floor."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Spontaneous parametric down-conversion",
+    "shortDef": "A process where a high-energy photon splits into two lower-energy photons.",
+    "eli5Def": "A way to turn one photon into two 'entangled' photons that share a special connection.",
+    "wikiTitle": "Spontaneous parametric down-conversion"
+   },
+   {
+    "term": "Hermite-Gaussian mode",
+    "shortDef": "A specific shape or profile of a laser beam or light field.",
+    "eli5Def": "A specific pattern of light, like a specific shape a flashlight beam might make on a wall.",
+    "wikiTitle": "Gaussian beam"
+   },
+   {
+    "term": "Johnson-Lindenstrauss lemma",
+    "shortDef": "A mathematical result stating that high-dimensional data can be projected into lower dimensions while preserving distances.",
+    "eli5Def": "A rule that says you can shrink a giant, complex map into a smaller one without losing the relative distances between cities.",
+    "wikiTitle": "Johnson–Lindenstrauss lemma"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

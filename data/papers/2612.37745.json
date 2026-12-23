@@ -1,0 +1,68 @@
+{
+ "id": "2612.37745",
+ "version": 1,
+ "title": "Learning to Control Topological Correlations in Superconducting Neural Fields",
+ "authors": [
+  {
+   "name": "A. Barış Özgüler"
+  }
+ ],
+ "categories": [
+  "cond-mat.supr-con",
+  "cond-mat.stat-mech",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.supr-con",
+ "published": "2026-12-22T18:59:13Z",
+ "updated": "2026-12-22T18:59:13Z",
+ "abstract": "We control vortex pairing in simulated multiterminal Josephson junction arrays while keeping the distribution of global coherence close to a prescribed target. A neural controller inspects each phase configuration before choosing a perturbation. Its task is to set how often every possible pairing of vortices and antivortices requires at least one long link. Near the ordering crossover, the controller can make this event more frequent in fields of lower coherence or reverse the ordering. For both requests at two gate settings, simultaneous error bounds establish an advantage over every field-independent mixture of the same perturbations. An affine softmax controller with the same inputs performs comparably. The policies transfer between gates at the tested array size and crossover scale. Changing the size or temperature reduces their accuracy. We also prove an exact limit on inference from a binary phase measurement. Local readings predict vortex activity, yet reflection symmetry hides the direction of circulation even from a complete ideal binary snapshot. The array thus provides a model for topological neural network field theory in which the measurement limits and the attainable control can both be quantified.",
+ "comment": "75 pages, 41 figures including the Supplemental Material. Ancillary files include a trained controller, a field generator, summary data and statistical checks",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.37745",
+  "pdf": "https://arxiv.org/pdf/2612.37745",
+  "html": "https://arxiv.org/html/2612.37745"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.37745v1/junctions.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-3.1-flash-lite",
+  "generatedAt": "2026-12-23T14:13:15.407Z",
+  "hook": "A neural controller can now manipulate vortex patterns in superconducting arrays, outperforming standard field-independent methods.",
+  "tldr": [
+   "The researcher trained a neural network to control vortex-antivortex pairing in multiterminal Josephson junction arrays.",
+   "The controller inspects phase configurations and applies perturbations to maintain global coherence targets.",
+   "The system demonstrated superior control over vortex activity compared to static, field-independent mixtures of perturbations."
+  ],
+  "whyItMatters": "Controlling topological defects like vortices is crucial for developing robust quantum technologies and understanding complex phase transitions in superconductors.",
+  "eli5": "Imagine a crowded dance floor where people are spinning in pairs. A 'vortex' is like a group of people spinning in one direction, and an 'antivortex' is the opposite. This AI acts like a choreographer, nudging the dancers to keep the floor organized, even when the music gets chaotic.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Josephson Junction Array",
+    "shortDef": "A grid of superconducting islands connected by Josephson junctions, used to study phase transitions.",
+    "eli5Def": "A checkerboard of tiny superconducting pads that can pass electricity without resistance, used to simulate complex physics.",
+    "wikiTitle": "Josephson junction"
+   },
+   {
+    "term": "Topological Correlations",
+    "shortDef": "Relationships between defects in a system that depend on the global structure rather than local details.",
+    "eli5Def": "Patterns that are 'locked in' by the shape of the system, like how a knot stays a knot no matter how you pull the string.",
+    "wikiTitle": "Topological order"
+   },
+   {
+    "term": "Affine Softmax Controller",
+    "shortDef": "A specific type of neural network layer used to make probabilistic decisions based on input data.",
+    "eli5Def": "A mathematical 'decision-maker' that looks at the current state and picks the best action from a list of options.",
+    "wikiTitle": "Softmax function"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 75
+ }
+}

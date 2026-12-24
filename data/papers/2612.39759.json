@@ -1,0 +1,95 @@
+{
+ "id": "2612.39759",
+ "version": 1,
+ "title": "Explicit logarithmic-depth block encodings of the Fermi-Hubbard model",
+ "authors": [
+  {
+   "name": "Filippo Della Chiara"
+  },
+  {
+   "name": "Yizhi Shen"
+  },
+  {
+   "name": "Martina Nibbi"
+  },
+  {
+   "name": "Roel Van Beeumen"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-23T18:59:09Z",
+ "updated": "2026-12-23T18:59:09Z",
+ "abstract": "Block encodings are fundamental building blocks of quantum algorithms and often dominate their implementation cost. We construct explicit block encodings of the Fermi-Hubbard model on open chains and rectangular lattices within the Fast One-Qubit Controlled Select LCU (FOQCS-LCU) framework. By encoding Pauli operators directly rather than their term indices, we reduce the SELECT oracle to two Clifford layers and exploit the structure of the fermionic Hamiltonian for efficient ancilla state preparation. Assuming all-to-all connectivity and parallel execution of disjoint gates, our block encodings for an $N$-site model achieve $O(\\log N)$ depth on $O(N)$ qubits, reducing the space-time volume per query from $Θ(N^2)$ for conventional unary-iteration LCU constructions to $O(N\\log N)$ while retaining comparable normalization factors. The circuits require $O(N)$ CNOT gates and $O(N)$ T gates, excluding the synthesis cost of only 8 arbitrary single-qubit rotations, independent of the system size. We give explicit, non-asymptotic resource counts and demonstrate how the modular construction extends to inhomogeneous couplings, long-range hopping, and nearest-neighbor density interactions. Our results demonstrate a systematic approach to exploiting the structure of fermionic Hamiltonians to construct efficient block encodings.",
+ "comment": "42 pages, 9 figures, 9 tables",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.39759",
+  "pdf": "https://arxiv.org/pdf/2612.39759",
+  "html": "https://arxiv.org/html/2612.39759"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-24T14:15:27.951Z",
+  "hook": "New block encodings slash the Fermi-Hubbard quantum simulation circuit depth from quadratic down to logarithmic.",
+  "tldr": [
+   "Constructed explicit block encodings for the Fermi-Hubbard model on chains and rectangular lattices.",
+   "Encoded Pauli operators directly to compress the SELECT oracle into just two Clifford layers using FOQCS-LCU.",
+   "Reduced circuit depth to O(log N) and space-time volume to O(N log N) using only O(N) CNOT and T gates."
+  ],
+  "whyItMatters": "The Fermi-Hubbard model is a cornerstone of condensed matter physics and high-temperature superconductivity; reducing its quantum simulation cost brings practical calculations much closer.",
+  "eli5": "To simulate how electrons hop around a material on a quantum computer, you typically need to stack gates in very long lines. This approach organizes the steps in parallel, turning a tall tower of instructions into a fast, shallow pyramid.",
+  "keyNumbers": [
+   {
+    "value": "O(log N)",
+    "label": "Circuit depth",
+    "context": "Depth achieved for an N-site model with all-to-all connectivity and parallel disjoint gates"
+   },
+   {
+    "value": "O(N log N)",
+    "label": "Space-time volume",
+    "context": "Space-time volume per query, reduced from Θ(N^2)"
+   },
+   {
+    "value": "8",
+    "label": "Single-qubit rotations",
+    "context": "Arbitrary single-qubit rotations requiring synthesis, independent of system size N"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Block Encoding",
+    "shortDef": "Embedding a non-unitary matrix into a sub-block of a larger unitary matrix suitable for quantum circuits.",
+    "eli5Def": "A trick to fit general physics matrices into quantum computers, which strictly require reversible unitary steps.",
+    "wikiTitle": "Block encoding"
+   },
+   {
+    "term": "Fermi-Hubbard Model",
+    "shortDef": "A lattice model of interacting fermions used to explore electron correlation and superconductivity.",
+    "eli5Def": "A simplified grid game where electrons jump between neighboring spots and repel when sharing a spot.",
+    "wikiTitle": "Hubbard model"
+   },
+   {
+    "term": "LCU",
+    "shortDef": "Linear Combination of Unitaries; decomposing an operator as a sum of unitaries implemented via ancilla qubits.",
+    "eli5Def": "Building a complicated quantum transformation by adding up simpler valid quantum actions.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Clifford Layer",
+    "shortDef": "A circuit stage consisting exclusively of Clifford group operations (e.g., CNOT, Hadamard, Phase).",
+    "eli5Def": "A quick slice of quantum instructions that are relatively easy to protect against hardware noise.",
+    "wikiTitle": "Clifford gates"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

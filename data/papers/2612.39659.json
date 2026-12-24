@@ -1,0 +1,79 @@
+{
+ "id": "2612.39659",
+ "version": 1,
+ "title": "Universal multi-time correlations in non-conventional fluctuating hydrodynamics",
+ "authors": [
+  {
+   "name": "Arnau Lira-Solanilla"
+  },
+  {
+   "name": "Leonardo Biagetti"
+  },
+  {
+   "name": "Michael Knap"
+  },
+  {
+   "name": "Silvia Pappalardi"
+  }
+ ],
+ "categories": [
+  "cond-mat.stat-mech",
+  "cond-mat.quant-gas",
+  "cond-mat.str-el",
+  "hep-th",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.stat-mech",
+ "published": "2026-12-23T18:15:53Z",
+ "updated": "2026-12-23T18:15:53Z",
+ "abstract": "Time-ordered multi-time correlators characterize nonlinear response and higher-order fluctuations in quantum many-body systems and are now directly accessible in a variety of experimental platforms. At late times, multi-time cumulants of conserved densities are governed by classical hydrodynamics and display universal behavior, as recently obtained using effective field theory. Here, we show how to derive this behavior for time-ordered correlations directly from fluctuating hydrodynamics, beyond ordinary diffusion and for generic non-Gaussian initial states. As an illustrative example, we consider systems that conserve multipole moments of a charge, which exhibit subdiffusive hydrodynamics. We determine the universal decay of generic time-ordered multi-time cumulants of the local charge and the full scaling function of the three-point correlator, in which initial-state cumulants enter at the same order as the transport nonlinearities. We test our findings using classically simulable automaton circuits with dipole and quadrupole conservation.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.39659",
+  "pdf": "https://arxiv.org/pdf/2612.39659",
+  "html": "https://arxiv.org/html/2612.39659"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.39659v1/cn_asymm.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-24T14:15:27.951Z",
+  "hook": "We derive universal multi-time correlations for non-conventional fluctuating hydrodynamics beyond ordinary diffusion.",
+  "tldr": [
+   "Derived universal behavior for time-ordered multi-time correlations directly from fluctuating hydrodynamics.",
+   "Analyzed systems conserving multipole moments of a charge, determining universal decay of multi-time cumulants.",
+   "Tested the analytical findings using classically simulable automaton circuits with dipole and quadrupole conservation."
+  ],
+  "whyItMatters": "Fluctuating hydrodynamics helps scientists model complex macroscopic systems, from ultra-cold quantum gases to exotic materials, improving how we track fluctuations over time.",
+  "eli5": "Think of watching ripples spread across a pond after dropping multiple stones at different times. This paper figures out the universal mathematical rules that govern how these overlapping waves fade away and interact in unusual systems.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Fluctuating hydrodynamics",
+    "shortDef": "A hydrodynamic framework that incorporates thermal fluctuations into fluid equations.",
+    "eli5Def": "The math used to study fluids while accounting for tiny, random wiggles caused by heat.",
+    "wikiTitle": "Fluctuating hydrodynamics"
+   },
+   {
+    "term": "Subdiffusive",
+    "shortDef": "Transport process where the variance of particle displacement grows slower than linear time.",
+    "eli5Def": "Spreading out much slower than standard random wandering because something is holding the particles back.",
+    "wikiTitle": "Anomalous diffusion"
+   },
+   {
+    "term": "Cumulants",
+    "shortDef": "Alternative measures to moments that describe the shape and fluctuations of a probability distribution.",
+    "eli5Def": "Mathematical tools used to measure the intensity of random variations and clusters in a system.",
+    "wikiTitle": "Cumulant"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

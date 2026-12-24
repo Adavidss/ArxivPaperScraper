@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T14:13:15.407Z",
+ "generatedAt": "2026-12-24T14:15:27.951Z",
  "suggestions": [
   {
    "name": "Sabre kais",
@@ -60,6 +60,26 @@
     "Low-Field J-Coupling Spectroscopy Measured with a Diamond Nitrogen Vacancy Spectrometer"
    ],
    "paperCount": 1
+  },
+  {
+   "name": "M. Cerezo",
+   "slug": "m-cerezo",
+   "score": 4,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.39709",
+    "2612.17309",
+    "2612.17283"
+   ],
+   "recentTitles": [
+    "Classical Simulation of Quantum Annealing via Coherent Cores",
+    "Coherent-core simulation for quantum dynamics"
+   ],
+   "paperCount": 4
   },
   {
    "name": "Susanne F. Yelin",
@@ -143,6 +163,26 @@
    "paperCount": 4
   },
   {
+   "name": "Pablo Bermejo",
+   "slug": "pablo-bermejo",
+   "score": 3,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.39709",
+    "2612.17309",
+    "2612.17283"
+   ],
+   "recentTitles": [
+    "Classical Simulation of Quantum Annealing via Coherent Cores",
+    "Coherent-core simulation for quantum dynamics"
+   ],
+   "paperCount": 3
+  },
+  {
    "name": "Wonyong Chung",
    "slug": "wonyong-chung",
    "score": 3,
@@ -160,46 +200,6 @@
    "recentTitles": [
     "Quantum phase-space lithography",
     "Squeezing and upconversion with adiabatic guiding-center control"
-   ],
-   "paperCount": 3
-  },
-  {
-   "name": "Huangjun Zhu",
-   "slug": "huangjun-zhu",
-   "score": 3,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2612.17315",
-    "2611.17288",
-    "2611.17281"
-   ],
-   "recentTitles": [
-    "Optimal Verification of Graph States with Minimal Measurement Settings",
-    "Sharp Uniform Fisher Information Bounds from Projective Designs"
-   ],
-   "paperCount": 3
-  },
-  {
-   "name": "M. Cerezo",
-   "slug": "m-cerezo",
-   "score": 3,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2612.17309",
-    "2612.17283",
-    "2610.37589"
-   ],
-   "recentTitles": [
-    "Coherent-core simulation for quantum dynamics",
-    "Coherent-core simulation of out-of-time-order correlators"
    ],
    "paperCount": 3
   }

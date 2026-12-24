@@ -1,0 +1,76 @@
+{
+ "id": "2612.39675",
+ "version": 1,
+ "title": "Where does the charge go? Encrypted quantum cloning under a conservation law",
+ "authors": [
+  {
+   "name": "Nalan Kandirmaz"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-23T18:25:15Z",
+ "updated": "2026-12-23T18:25:15Z",
+ "abstract": "Encrypted quantum cloning distributes an unknown qubit among several encrypted signals, each recoverable with a shared key. We ask what quantum confidentiality costs when the encoder must respect a conservation law and so be covariant under a $U(1)$ symmetry with a transversal charge, and answer it by following where the logical charge goes. A charge budget set by the access structure shows that perfect recovery confines the input-dependent charge to the intersection of the authorized sets, which in encrypted cloning is the key; covariance, perfect recovery and a secret key are therefore incompatible. Perfect secrecy of every individual share instead forces the whole logical charge into a discarded reservoir, rules out isometric encoders, and limits the recovery fidelity to $F_e\\le\\frac12[1+\\sqrt{1-(ΔT_L/ΔT_R)^2}]$. For two clones and a two-qubit key we construct explicit covariant encoders and decoders from the Higuchi-Sudbery state: one keeps every output qubit secret, the other keeps the whole key and every signal secret, by pairing that state with its complex conjugate so that the key's coherences cancel, and pays for it in fidelity. A concave relaxation bounds every scheme from above; evaluated numerically, it gives evidence that enlarging the key improves the attainable fidelity for three clones under qubit secrecy. Dropping covariance, secrecy still leaves an exact imprint on any charge-conserving implementation driven by a control field: the discarded degrees of freedom hold on average one quantum more for input $|1\\rangle$ than for $|0\\rangle$, and their energy fluctuations limit recovery. For a coherent field of $\\bar N$ photons this gives $1-F_e\\gtrsim1/(16\\bar N)$, whose leading coefficient an explicit scheme attains asymptotically. Encoding the qubit within a single charge sector, as in dual-rail qubits, removes the obstruction.",
+ "comment": "10 pages, 4 figures, 1 table. Submitted for publication 17 December 2026",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.39675",
+  "pdf": "https://arxiv.org/pdf/2612.39675",
+  "html": "https://arxiv.org/html/2612.39675"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-24T14:15:27.951Z",
+  "hook": "Symmetry conservation laws make perfect encrypted quantum cloning strictly impossible without leaking charge into a reservoir.",
+  "tldr": [
+   "Investigated the trade-offs of encrypted quantum cloning under U(1) charge conservation laws.",
+   "Tracked the flow of logical charge to show that secrecy and covariance unavoidably cap clone fidelity.",
+   "Derived fundamental fidelity bounds and demonstrated that dual-rail encoding circumvents the obstruction entirely."
+  ],
+  "whyItMatters": "Quantum cryptosystems must operate on physical hardware that obeys natural conservation laws like energy and charge; this work identifies when physical symmetries inherently degrade cryptographic security.",
+  "eli5": "If you try to copy a secret message into pieces while strictly obeying the rule that total electric charge can never change, the secret's charge has to sneak out into an unread waste bin, blurring your copies.",
+  "keyNumbers": [
+   {
+    "value": "1 - Fe ≳ 1/(16 N̄)",
+    "label": "Fidelity deficit bound",
+    "context": "Infidelity bound when driven by a coherent control field of N̄ photons"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Quantum Cloning",
+    "shortDef": "The theoretical process of copying an arbitrary unknown quantum state, constrained by the no-cloning theorem.",
+    "eli5Def": "Trying to make an exact duplicate of a fragile quantum state without destroying the original.",
+    "wikiTitle": "No-cloning theorem"
+   },
+   {
+    "term": "U(1) Symmetry",
+    "shortDef": "A continuous unitary phase symmetry associated with a conserved additive physical charge.",
+    "eli5Def": "A physics rule saying turning a phase dial does not change the physical laws, forcing charge to be conserved.",
+    "wikiTitle": "Circle group"
+   },
+   {
+    "term": "Dual-Rail Qubit",
+    "shortDef": "A qubit encoded by the presence of a single photon across two distinct spatial or polarization modes.",
+    "eli5Def": "Representing a 0 or 1 based on which of two tracks a single particle travels down.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Fidelity",
+    "shortDef": "A measure of the geometric closeness or overlap between two quantum states, ranging from 0 to 1.",
+    "eli5Def": "A score from 0% to 100% measuring how accurately a copied state matches the intended original.",
+    "wikiTitle": "Fidelity of quantum states"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

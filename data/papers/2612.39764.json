@@ -1,0 +1,81 @@
+{
+ "id": "2612.39764",
+ "version": 1,
+ "title": "Morita Equivalence and Quantum Complementarity in M2-Branes",
+ "authors": [
+  {
+   "name": "Fabián Caro-Pérez"
+  },
+  {
+   "name": "María Pilar García del Moral"
+  },
+  {
+   "name": "Álvaro Restuccia"
+  }
+ ],
+ "categories": [
+  "hep-th",
+  "math-ph",
+  "math.CT",
+  "quant-ph"
+ ],
+ "primaryCategory": "hep-th",
+ "published": "2026-12-23T18:59:41Z",
+ "updated": "2026-12-23T18:59:41Z",
+ "abstract": "A perfect finite pairing associated with a level-restricted torsion in compactified M2-branes determines a marked Weyl--Heisenberg $*$-algebra. We establish its isomorphism with the Weyl algebra of the MUF formalism and construct explicit invertible Morita bimodules. The correspondence preserves correlators and quantum complementarity, yielding arithmetic constraints on MUB and real SIC fiducials. Tannakian reconstruction recovers the finite central extension and its tensor structure. Subgroup projection modifies holonomy observables and quantum overlaps while preserving ordinary Morita equivalence. We further obtain a sufficient criterion for torsion-induced spectral multiplicities in a physical realization of the reduced algebra.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.39764",
+  "pdf": "https://arxiv.org/pdf/2612.39764",
+  "html": "https://arxiv.org/html/2612.39764"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.39764v1/torsional_polarizations.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-24T14:15:27.951Z",
+  "hook": "Torsion in compactified M-theory membranes maps directly to foundational quantum information structures via Morita equivalence.",
+  "tldr": [
+   "Studied algebraic structures arising from level-restricted torsion in compactified M2-branes.",
+   "Built explicit invertible Morita bimodules linking the brane's Weyl-Heisenberg algebra to the MUF formalism.",
+   "Proved this correspondence preserves correlators and complementarity while yielding constraints on MUBs and SICs."
+  ],
+  "whyItMatters": "This bridge connects string theory's high-energy mathematics directly to quantum information theory, offering new geometric tools to classify optimal measurement bases.",
+  "eli5": "Imagine two people describe the same complex geometry puzzle using completely different mathematical vocabularies. This paper shows a translation dictionary that turns membrane vibrations in string theory into optimal quantum measurement rules.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "M2-brane",
+    "shortDef": "A two-dimensional membrane-like object appearing in 11-dimensional M-theory.",
+    "eli5Def": "A stretchy 2D sheet moving through higher-dimensional spacetime in string theory.",
+    "wikiTitle": "Membrane (M-theory)"
+   },
+   {
+    "term": "Morita Equivalence",
+    "shortDef": "A relationship between mathematical rings/algebras that share essentially identical module representation theories.",
+    "eli5Def": "A way of saying two mathematical toolboxes look different on the outside but solve the exact same problems inside.",
+    "wikiTitle": "Morita equivalence"
+   },
+   {
+    "term": "MUB",
+    "shortDef": "Mutually unbiased bases; measurement bases where knowing the state in one gives completely random results in another.",
+    "eli5Def": "Two ruler sets designed so that if a particle is perfectly measured by one, the other gets a totally random guess.",
+    "wikiTitle": "Mutually unbiased bases"
+   },
+   {
+    "term": "SIC",
+    "shortDef": "Symmetric informationally complete positive-operator-valued measure, a set of equiangular quantum states.",
+    "eli5Def": "A set of evenly spaced quantum probe vectors that can reconstruct any quantum state with minimal bias.",
+    "wikiTitle": "SIC-POVM"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 50
+ }
+}

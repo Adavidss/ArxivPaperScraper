@@ -1,0 +1,82 @@
+{
+ "id": "2612.39674",
+ "version": 1,
+ "title": "Complexity of Real-Time Quantum Impurity Dynamics",
+ "authors": [
+  {
+   "name": "Aaron Trowbridge"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.str-el",
+  "cs.CC"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-23T18:22:57Z",
+ "updated": "2026-12-23T18:22:57Z",
+ "abstract": "Static properties of quantum impurity models are classically polynomial-time, whereas general real-time evolution is BQP-complete. We locate the boundary for real-time correlators in the correlated thermal state. For O(1) orbitals and piecewise-analytic fermionic baths, we give a $2^{O(\\log^2((t+β)/δ))}$-time algorithm at all temperatures (including driven models) and an $Ω(\\log^2)$ gapless $T=0$ mode lower bound. Contractive Bethe-lattice DMFT runs unconditionally--without smooth iterates, which fail at $U=0$--in time $((1+Λ_{\\mathrm{imp}}+t_*)L_{\\mathcal{C}}/δ)^{O(\\log(1/δ)/\\log\\log(1/δ))}$. The cost is polynomial for gapped $T=0$ baths, Gaussian baths at any fixed $β\\ge 0$, and short-time discrete baths, and quasipolynomial for gapped discrete ground states. For bounded impurities in smooth bosonic baths, we give a $2^{O(\\log^3 X)}$ algorithm for quenches, statics ($r>0$), and correlated dynamics ($r\\ge 1$). Conversely, for time-independent $L$-level Hamiltonians at $β=\\mathrm{poly}(L)$, equilibrium Green's functions are BQP-complete already for the single-orbital Anderson model ($N_{\\mathrm{orb}}=1$, $U n_\\uparrow n_\\downarrow$, even with $E/Δ=\\mathrm{poly}(L)$ and $1/\\mathrm{poly}(L)$-wide Lorentzians) and a $\\le 4$-wave $12$-mode bosonic impurity; at $β=0$ they are DQC1-complete with $O(\\log L)$ orbitals. Smooth baths are NP-/QMA-hard in $N_{\\mathrm{orb}}$ at low $T$ and BQP-complete for many-fold OTOCs or aperiodic drives. All theorems, algorithms, runtimes, and hardness proofs are verified in Lean 4.",
+ "comment": "60 pages, 5 figures, 3 tables. All theorems, algorithms, runtimes, and hardness proofs are formally verified in Lean 4 (1,002 unique audited theorems across 421 modules, zero sorry, standard axioms only): https://github.com/aarontrowbridge/ImpurityComplexity",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.39674",
+  "pdf": "https://arxiv.org/pdf/2612.39674",
+  "html": "https://arxiv.org/html/2612.39674"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-24T14:15:27.951Z",
+  "hook": "We map the computational complexity boundary for real-time quantum impurity dynamics, backed by 1,002 Lean 4 theorems.",
+  "tldr": [
+   "Mapped the computational complexity boundary for real-time quantum impurity dynamics across various temperatures and bath types.",
+   "Proved new algorithms with quasi-polynomial or polynomial runtimes for specific conditions and established BQP- and NP-hardness bounds.",
+   "Formally verified all theorems, algorithms, runtimes, and hardness proofs in Lean 4 across 421 modules with zero 'sorry'."
+  ],
+  "whyItMatters": "Understanding the limits of what classical computers can simulate regarding quantum materials helps scientists know when they truly need a quantum computer.",
+  "eli5": "Imagine trying to predict how a single drop of ink behaves inside a chaotic, swirling ocean. This paper figures out exactly how hard different versions of that prediction puzzle are for a computer, like sorting out which mazes can be solved quickly and which ones take forever.",
+  "keyNumbers": [
+   {
+    "value": "1,002",
+    "label": "Audited theorems",
+    "context": "Total number of unique audited theorems verified in Lean 4."
+   },
+   {
+    "value": "421",
+    "label": "Modules",
+    "context": "Number of Lean 4 modules used to formally verify the proofs."
+   },
+   {
+    "value": "60",
+    "label": "Pages",
+    "context": "Total length of the research manuscript."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "BQP-complete",
+    "shortDef": "The class of decision problems solvable by a quantum computer in polynomial time with high probability.",
+    "eli5Def": "Problems so tricky that only a powerful quantum computer can solve them efficiently.",
+    "wikiTitle": "BQP"
+   },
+   {
+    "term": "Anderson model",
+    "shortDef": "A mathematical model describing electrons in a solid lattice with random potential impurities.",
+    "eli5Def": "A grid-like toy model used to study how electrons get stuck or move around impurities in materials.",
+    "wikiTitle": "Anderson localization"
+   },
+   {
+    "term": "Lean 4",
+    "shortDef": "An interactive theorem prover and programming language used for formal mathematical verification.",
+    "eli5Def": "A strict digital referee that checks computer code and math proofs to make sure they are 100% bug-free.",
+    "wikiTitle": "Lean (proof assistant)"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 60
+ }
+}

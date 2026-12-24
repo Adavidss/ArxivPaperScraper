@@ -1,0 +1,94 @@
+{
+ "id": "2612.39709",
+ "version": 1,
+ "title": "Classical Simulation of Quantum Annealing via Coherent Cores",
+ "authors": [
+  {
+   "name": "Federico Tomás B. Pérez"
+  },
+  {
+   "name": "Pablo Bermejo"
+  },
+  {
+   "name": "M. Cerezo"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.str-el"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-23T18:38:07Z",
+ "updated": "2026-12-23T18:38:07Z",
+ "abstract": "We employ coherent-core simulation (CCS) to study the dynamics of disordered quantum Ising magnets realized on D-Wave's Advantage2 processor. The idea behind CCS is that predicting a physical quantity may only require retaining a subset of the quantum correlations generated during the evolution. Here, we investigate to what extent spin correlations can be recovered from the quantum dynamics of smaller regions of the lattice. At short annealing times, we reconstruct the correlators from independent simulations of overlapping regions by exploiting representations in which the correlations exhibit a more local structure. For a 64-spin lattice at annealing times of 2 and 7ns, we obtain mean relative errors below $0.43\\%$ with respect to high-bond-dimension matrix product state reference calculations performed on supercomputers. At longer annealing times, we find it beneficial to couple the regions through compressed quantum baths, obtaining mean relative errors between $1.05\\%$ and $1.67\\%$ across three lattices. Remarkably, all our simulations are performed on a laptop, with representative calculations taking less than 16 seconds at short annealing times and less than 36 minutes at longer times, recorded peak host memory usage below 500MiB, and estimated speedups of up to 184-fold over previously reported tensor-network techniques. Across all five benchmarks and every disorder realization, our predictions are closer to the reference calculations than the measurements obtained with Advantage2. Our results establish CCS as a promising framework for simulating quantum annealing and highlight the importance of quantity-specific simulation techniques when assessing claims of quantum advantage.",
+ "comment": "8+11 pages, 5+2 figures, 4 tables",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.39709",
+  "pdf": "https://arxiv.org/pdf/2612.39709",
+  "html": "https://arxiv.org/html/2612.39709"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.39709v1/figures/figS2_correlations.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-24T14:15:27.951Z",
+  "hook": "A laptop beat D-Wave's Advantage2 processor on quantum annealing simulations, hitting sub-0.43% errors in 16 seconds.",
+  "tldr": [
+   "Simulated disordered quantum Ising dynamics of D-Wave's Advantage2 processor using coherent-core simulation (CCS).",
+   "Split lattices into overlapping coherent cores, simulating short times locally and long times via compressed baths.",
+   "Achieved <0.43% relative error at short times on a laptop, beating real Advantage2 measurements in accuracy."
+  ],
+  "whyItMatters": "It demonstrates that classical computers can outmatch multi-qubit quantum annealers by selectively simulating only the physical correlations that matter, raising the bar for quantum advantage claims.",
+  "eli5": "Instead of keeping track of every single quantum butterfly flapping its wings across a huge grid, the researchers only tracked local clusters of spins. By ignoring irrelevant distant noise, a regular laptop outperformed a massive quantum super-machine.",
+  "keyNumbers": [
+   {
+    "value": "<0.43%",
+    "label": "Mean relative error",
+    "context": "Error for a 64-spin lattice at 2 ns and 7 ns annealing times versus supercomputer MPS references"
+   },
+   {
+    "value": "<16 seconds",
+    "label": "Runtime",
+    "context": "Laptop execution time for representative calculations at short annealing times"
+   },
+   {
+    "value": "<500 MiB",
+    "label": "Peak memory",
+    "context": "Peak host memory consumed during all laptop simulations"
+   },
+   {
+    "value": "184-fold",
+    "label": "Speedup",
+    "context": "Estimated speedup over previously reported tensor-network methods"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Quantum Annealing",
+    "shortDef": "An optimization process using quantum fluctuations to find the ground state of a Hamiltonian.",
+    "eli5Def": "Using quantum tunneling to gently nudge particles down a bumpy landscape into the lowest valley.",
+    "wikiTitle": "Quantum annealing"
+   },
+   {
+    "term": "Quantum Ising Magnet",
+    "shortDef": "A model of magnetic spins interacting with neighbors subject to transverse quantum fields.",
+    "eli5Def": "A grid of tiny microscopic compass needles that attract or repel each other under quantum laws.",
+    "wikiTitle": "Transverse-field Ising model"
+   },
+   {
+    "term": "Matrix Product State",
+    "shortDef": "A tensor-network ansatz representing 1D quantum states with bounded entanglement.",
+    "eli5Def": "A smart mathematical chain representation that tracks quantum connections without exponential memory.",
+    "wikiTitle": "Matrix product state"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 55
+ }
+}

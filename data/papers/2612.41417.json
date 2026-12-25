@@ -1,0 +1,85 @@
+{
+ "id": "2612.41417",
+ "version": 1,
+ "title": "Continuous Symmetry Breaking and Multi-partite Entanglement Witness",
+ "authors": [
+  {
+   "name": "Fang Xie"
+  },
+  {
+   "name": "Yuan Fang"
+  },
+  {
+   "name": "Michael Arshawsky"
+  },
+  {
+   "name": "Nicolas Pardave"
+  },
+  {
+   "name": "Xiangyi Meng"
+  },
+  {
+   "name": "Cameron Cogburn"
+  },
+  {
+   "name": "Qimiao Si"
+  }
+ ],
+ "categories": [
+  "cond-mat.str-el",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.str-el",
+ "published": "2026-12-24T18:50:37Z",
+ "updated": "2026-12-24T18:50:37Z",
+ "abstract": "Quantum Fisher information (QFI) has emerged as a key quantum information tool to characterize multi-partite entanglement in condensed matter systems. In this work, we investigate the properties of QFI in ground states with spontaneously broken continuous symmetries. We derive a rigorous lower bound of the QFI, relating it directly to the dispersion of Goldstone modes. We show how this nonperturbative bound guides numerical calculations on finite-size clusters. This is done using two exemplary antiferromagnetic Heisenberg models, respectively defined on the square lattice and a one-dimentional comb lattice. Our results demonstrate a systematic way of finding local observables that maximize the normalized QFI. We also study a cluster Kondo model and show how the competing interactions of the spins to fermionic degrees of freedom affect the QFI. General implications of our results for systems with more complex collective excitations are discussed. Our findings are expected to motivate spectroscopic experiments on entanglement witnesses in different types of ordered quantum materials, elucidate the nature of low-energy excitations in realistic systems such as heavy fermion metals, and guide future studies of quantum Fisher information on quantum processors.",
+ "comment": "8 + 24 pages; 4 + 8 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.41417",
+  "pdf": "https://arxiv.org/pdf/2612.41417",
+  "html": "https://arxiv.org/html/2612.41417"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.41417v1/models.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-25T14:12:41.294Z",
+  "hook": "We derive a rigorous lower bound of quantum Fisher information, relating it directly to Goldstone modes.",
+  "tldr": [
+   "Investigated properties of quantum Fisher information (QFI) in ground states with spontaneously broken continuous symmetries.",
+   "Derived a rigorous lower bound of QFI related directly to the dispersion of Goldstone modes.",
+   "Demonstrated systematic ways to find local observables maximizing normalized QFI in Heisenberg and Kondo models."
+  ],
+  "whyItMatters": "Finding multi-partite entanglement in complex quantum materials is experimentally difficult. Linking quantum Fisher information to collective excitations gives scientists a direct roadmap to measure entanglement in labs.",
+  "eli5": "Scientists want to prove when a material's atoms are deeply entangled in a quantum network. This paper links a mathematical entanglement score directly to the wobbly sound waves rippling through the material.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Quantum Fisher information",
+    "shortDef": "A metric quantifying the sensitivity of a quantum state to parameter changes, signaling entanglement.",
+    "eli5Def": "A mathematical ruler that measures how tightly bound and synchronized a group of quantum particles is.",
+    "wikiTitle": "Quantum Fisher information"
+   },
+   {
+    "term": "Goldstone modes",
+    "shortDef": "Massless collective excitations arising when a continuous symmetry is spontaneously broken.",
+    "eli5Def": "Easy, frictionless ripples that naturally form when a symmetric system settles into a lopsided state.",
+    "wikiTitle": "Goldstone boson"
+   },
+   {
+    "term": "Heisenberg models",
+    "shortDef": "Mathematical models of magnetism based on interacting quantum spins.",
+    "eli5Def": "A grid of tiny atomic magnets interacting with their neighbors to study magnetic materials.",
+    "wikiTitle": "Heisenberg model (quantum)"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 50
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "id": "2612.41374",
+ "version": 1,
+ "title": "Particle-based partial transpose and negativity for indistinguishable particles",
+ "authors": [
+  {
+   "name": "Federico Petrovich"
+  },
+  {
+   "name": "R. Rossignoli"
+  },
+  {
+   "name": "M. Cerezo"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-24T18:25:26Z",
+ "updated": "2026-12-24T18:25:26Z",
+ "abstract": "We introduce a particle-based negativity for indistinguishable bosons and fermions that certifies correlations beyond convex mixtures of condensates or Slater determinants directly from few-body reduced density matrices (RDMs). We establish bounds on the negativity that account for particle statistics and the particle number of the parent many-body state. For pure states, we relate the full particle negativity to the Rényi-$1/2$ entropy of the corresponding RDM, proving that both are uniquely minimized by condensates and Slater determinants, respectively. The entropy result extends to all Rényi orders $0\\leqα\\leq1/2$. We further prove strong monotonicity under particle-number-preserving passive fermionic linear optics and characterize the occupation and coherent pair-transfer contributions to the two-body negativity of paired states.",
+ "comment": "5+1 pages, 1 figure, includes Supplemental Material",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.41374",
+  "pdf": "https://arxiv.org/pdf/2612.41374",
+  "html": "https://arxiv.org/html/2612.41374"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-25T14:12:41.294Z",
+  "hook": "New particle-based negativity measures quantum correlations in indistinguishable bosons and fermions.",
+  "tldr": [
+   "The authors introduced a particle-based negativity to certify correlations beyond condensates or Slater determinants.",
+   "They established bounds accounting for particle statistics and linked pure-state particle negativity to Rényi entropy.",
+   "They proved strong monotonicity under passive fermionic linear optics and analyzed paired-state contributions."
+  ],
+  "whyItMatters": "Understanding entanglement and correlations in identical particles like electrons or atoms is fundamental to quantum physics and chemistry, but standard tools assume distinguishable parts.",
+  "eli5": "Think of identical twins in a crowd where you cannot tell who is who just by looking. This research gives physicists a mathematical magnifying glass to measure how connected these indistinguishable particles are, even when their identities blend together.",
+  "keyNumbers": [
+   {
+    "value": "1/2",
+    "label": "Rényi order",
+    "context": "The upper bound for Rényi entropy orders evaluated in the study."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Negativity",
+    "shortDef": "A computable measure of quantum entanglement derived from the partial transpose of a density matrix.",
+    "eli5Def": "A score that tells scientists how strongly entangled or connected two quantum things are.",
+    "wikiTitle": "Negativity (quantum mechanics)"
+   },
+   {
+    "term": "Bosons and fermions",
+    "shortDef": "The two fundamental classes of elementary particles that make up all matter and force carriers.",
+    "eli5Def": "The two basic teams that all particles in the universe belong to, which follow different social rules.",
+    "wikiTitle": "Identical particles"
+   },
+   {
+    "term": "Slater determinant",
+    "shortDef": "An expression that describes the wave function of multi-fermion systems satisfying exchange antisymmetry.",
+    "eli5Def": "A mathematical formula used to describe how multiple identical matter particles arrange themselves.",
+    "wikiTitle": "Slater determinant"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

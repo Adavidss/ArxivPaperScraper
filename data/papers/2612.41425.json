@@ -1,0 +1,85 @@
+{
+ "id": "2612.41425",
+ "version": 1,
+ "title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
+ "authors": [
+  {
+   "name": "Zian Wang"
+  },
+  {
+   "name": "Himanshu Gupta"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-24T18:54:45Z",
+ "updated": "2026-12-24T18:54:45Z",
+ "abstract": "Coherent errors can accumulate rapidly in quantum circuits; effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen diagnostics and hand-derived correction rules that may require redesign when hardware changes. We present a learning-based quantum compiler that jointly learns what to measure on the hardware and how to use those measurements to correct a target circuit. For a given circuit, a learned selector chooses a bounded set of short probes, and a graph neural network combines their measured responses with circuit structure to select legal correction actions and angles. The model supports end-to-end training from measured circuit-quality feedback, without requiring noise-model parameters or oracle probe/correction labels. Its learned policy is device-specific but shared across target circuits, amortizing training across workloads and enabling correction of unseen circuits without per-circuit retraining. We evaluate the full method using hardware-derived local training followed by fixed-weight deployment on three IBM Heron r2 QPUs under later hardware states. On 32 held-out 11-qubit circuits per device, the method reduces mean residual state infidelity by factors of $1.7\\times$ to $3.0\\times$ relative to no correction and achieves higher mean fidelity than dynamical decoupling and the tested CA-EC implementation. Separately, a reduced-budget experiment demonstrates that live QPU measurements can train the model from random initialization, improving fidelity over no correction on all 32 held-out circuits.",
+ "comment": "22 pages, 7 figures, 10 tables",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.41425",
+  "pdf": "https://arxiv.org/pdf/2612.41425",
+  "html": "https://arxiv.org/html/2612.41425"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.41425v1/inference_pipeline.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-25T14:12:41.294Z",
+  "hook": "A learned quantum compiler reduces mean residual state infidelity by factors of 1.7x to 3.0x on IBM QPUs.",
+  "tldr": [
+   "Developed a learning-based quantum compiler to automatically handle coherent errors in quantum circuits.",
+   "Combined a learned selector for short probes with a graph neural network to select correction actions and angles.",
+   "Evaluated on IBM Heron r2 QPUs, reducing residual state infidelity by 1.7x to 3.0x over uncorrected circuits."
+  ],
+  "whyItMatters": "Coherent errors build up fast and ruin quantum computations, and manual hardware tuning doesn't scale. Automating error correction via machine learning makes quantum computers vastly more reliable.",
+  "eli5": "Quantum computers make tiny, repeating calculation mistakes because the hardware isn't perfect. The authors built an AI program that watches how the computer messes up and automatically fixes the recipe for future calculations.",
+  "keyNumbers": [
+   {
+    "value": "1.7x to 3.0x",
+    "label": "Infidelity reduction",
+    "context": "Reduction in mean residual state infidelity relative to no correction across three IBM Heron r2 QPUs."
+   },
+   {
+    "value": "32",
+    "label": "Test circuits",
+    "context": "Number of held-out 11-qubit circuits evaluated per device."
+   },
+   {
+    "value": "11",
+    "label": "Qubits",
+    "context": "Size of the held-out circuits used to benchmark the quantum compiler."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Coherent errors",
+    "shortDef": "Predictable, systematic mistakes in quantum gates that accumulate over time.",
+    "eli5Def": "A tiny, consistent miscalibration in a machine that makes it drift further off target with every step.",
+    "wikiTitle": "Quantum error correction"
+   },
+   {
+    "term": "Graph neural network",
+    "shortDef": "An AI architecture designed to process data structured as nodes and edges.",
+    "eli5Def": "A computer brain that is naturally good at understanding maps, webs, and connected networks.",
+    "wikiTitle": "Graph neural network"
+   },
+   {
+    "term": "Dynamical decoupling",
+    "shortDef": "A pulse sequence technique used to protect quantum systems from environmental noise.",
+    "eli5Def": "Wagging a quantum bit back and forth rapidly to cancel out background static.",
+    "wikiTitle": "Dynamical decoupling"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 60
+ }
+}

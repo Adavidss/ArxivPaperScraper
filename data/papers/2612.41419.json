@@ -1,0 +1,65 @@
+{
+ "id": "2612.41419",
+ "version": 1,
+ "title": "Classical Obfuscation of Quantum Channels",
+ "authors": [
+  {
+   "name": "Atul Mantri"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.CR"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-24T18:51:44Z",
+ "updated": "2026-12-24T18:51:44Z",
+ "abstract": "We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions. An obfuscated program consists of a public string and hidden classical functions queried in superposition. Evaluation applies the circuit's channel with exponentially small error, even on entangled inputs, and needs no quantum memory between uses. Prior obfuscators for general quantum circuits output a quantum state holding authenticated magic states. Our evaluator instead prepares a circuit-independent state by querying the classical functions and teleports every gate, including non-Clifford gates, through Bell pairs, with the measurements performed by further queries. We prove simulation-based security relative to an ideal functionality that answers forward, inverse, and complex-conjugate queries to a random Stinespring dilation of the channel. This implies indistinguishability obfuscation (iO) for circuits with negligibly close channels. Such queries are inherent to classical programs, whose evaluation can be repeated, inverted, and complex-conjugated. Indeed, we prove unconditionally that the programs of any correct classical obfuscator, with or without classical oracles, can be used to implement this functionality efficiently. Under our assumption, our obfuscator thus satisfies an oracle-model analogue of best-possible obfuscation among classical programs. In the classical oracle model, a reusable quantum state of superlogarithmic size is necessary and sufficient to achieve security without conjugate queries, assuming post-quantum one-way functions. In the plain model, even with conjugate queries, no correct classical obfuscator achieves simulation-based security for an explicit family of one-qubit phase gates. For this family, correct plain-model iO implies post-quantum one-way functions.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.41419",
+  "pdf": "https://arxiv.org/pdf/2612.41419",
+  "html": "https://arxiv.org/html/2612.41419"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-25T14:12:41.294Z",
+  "hook": "We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits.",
+  "tldr": [
+   "Constructed a reusable, non-interactive classical obfuscator for polynomial-size quantum circuits using classical oracles.",
+   "Used a mechanism where an evaluator prepares a circuit-independent state and teleports gates through Bell pairs.",
+   "Proved simulation-based security assuming post-quantum one-way functions while evaluating channels with exponentially small error."
+  ],
+  "whyItMatters": "Protecting the logic of quantum algorithms without revealing their inner workings is crucial for secure cloud-based quantum computing. This work shows how to hide quantum programs using classical data structures.",
+  "eli5": "Imagine trying to lock up a top-secret computer program so nobody can reverse-engineer how it works, even if they can run it. The author figures out how to disguise a quantum program inside an ordinary classical box.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Obfuscation",
+    "shortDef": "Transforming a program to make it impossible or hard to understand while preserving its function.",
+    "eli5Def": "Rewriting a secret recipe in a messy code language so nobody can copy it, even if they bake the cake.",
+    "wikiTitle": "Obfuscation (software)"
+   },
+   {
+    "term": "Stinespring dilation",
+    "shortDef": "A mathematical theorem embedding any quantum channel into a larger closed system.",
+    "eli5Def": "A trick that turns a leaky quantum process into a perfect, closed-door system by adding invisible parts.",
+    "wikiTitle": "Stinespring's dilation theorem"
+   },
+   {
+    "term": "Bell pairs",
+    "shortDef": "Pairs of qubits that are maximally entangled in quantum mechanics.",
+    "eli5Def": "Two magic dice linked across space so that whatever one rolls, the other instantly matches.",
+    "wikiTitle": "Bell state"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 60
+ }
+}

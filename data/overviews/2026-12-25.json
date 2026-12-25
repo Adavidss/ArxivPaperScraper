@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T14:12:41.294Z",
+ "model": "gemini-flash-lite-latest",
+ "headline": "Advances in Quantum Hardware, Compilation, and Theory",
+ "summary": "Today's research explores foundational quantum theory, error correction, and hardware compilation. Together, these works push the boundaries of quantum state manipulation, entanglement characterization, and fault-tolerant architecture.",
+ "themes": [
+  {
+   "title": "Quantum Error Correction & Compilation",
+   "body": "New methodologies improve quantum circuit execution and fault tolerance. One paper introduces a learned quantum compiler to reduce state infidelity on IBM QPUs, while another classifies transversal non-Clifford gates for quantum LDPC codes using cohomology.",
+   "paperIds": [
+    "2612.41425",
+    "2612.41411"
+   ]
+  },
+  {
+   "title": "Many-Body Entanglement & Quantum Optics",
+   "body": "Researchers investigate fundamental limits of quantum correlations and excitations in many-body systems. Studies examine clean excitations in quantum magnets, continuous symmetry breaking via Goldstone modes, and particle-based negativity for indistinguishable particles.",
+   "paperIds": [
+    "2612.41438",
+    "2612.41417",
+    "2612.41374"
+   ]
+  },
+  {
+   "title": "Quantum Cryptography",
+   "body": "A novel framework presents a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits, securing quantum channels using classical oracles and post-quantum one-way functions.",
+   "paperIds": [
+    "2612.41419"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "body": "Both the investigation of continuous symmetry breaking and the study of quantum magnets explore the properties of critical or ordered quantum many-body systems and their collective excitations.",
+   "paperIds": [
+    "2612.41438",
+    "2612.41417"
+   ]
+  }
+ ],
+ "paperIds": [
+  "2612.41438",
+  "2612.41425",
+  "2612.41419",
+  "2612.41417",
+  "2612.41411",
+  "2612.41374"
+ ]
+}

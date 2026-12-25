@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T14:15:27.951Z",
+ "generatedAt": "2026-12-25T14:12:41.294Z",
  "suggestions": [
   {
    "name": "Sabre kais",
@@ -18,6 +18,26 @@
    "recentTitles": [
     "Physical Response and Predictive Information in Quantum Approximate Optimization",
     "Machine-learned active spaces enable quantum calculations of spin-state energetics of transition-metal complexes on quantum hardware"
+   ],
+   "paperCount": 5
+  },
+  {
+   "name": "M. Cerezo",
+   "slug": "m-cerezo",
+   "score": 5,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.41374",
+    "2612.39709",
+    "2612.17309"
+   ],
+   "recentTitles": [
+    "Particle-based partial transpose and negativity for indistinguishable particles",
+    "Classical Simulation of Quantum Annealing via Coherent Cores"
    ],
    "paperCount": 5
   },
@@ -60,26 +80,6 @@
     "Low-Field J-Coupling Spectroscopy Measured with a Diamond Nitrogen Vacancy Spectrometer"
    ],
    "paperCount": 1
-  },
-  {
-   "name": "M. Cerezo",
-   "slug": "m-cerezo",
-   "score": 4,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2612.39709",
-    "2612.17309",
-    "2612.17283"
-   ],
-   "recentTitles": [
-    "Classical Simulation of Quantum Annealing via Coherent Cores",
-    "Coherent-core simulation for quantum dynamics"
-   ],
-   "paperCount": 4
   },
   {
    "name": "Susanne F. Yelin",

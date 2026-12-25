@@ -1,0 +1,85 @@
+{
+ "id": "2612.41411",
+ "version": 1,
+ "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
+ "authors": [
+  {
+   "name": "Po-Shen Hsin"
+  },
+  {
+   "name": "Ryohei Kobayashi"
+  },
+  {
+   "name": "Guanyu Zhu"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.str-el",
+  "cs.IT",
+  "hep-th",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-24T18:45:31Z",
+ "updated": "2026-12-24T18:45:31Z",
+ "abstract": "We develop a classification of the constant-depth logical gates of quantum low-density parity-check (qLDPC) codes that arise from cohomology operations and topology. Its guiding principle is that a gate is determined by two pieces of data: the cohomology operation, which fixes the operator and the type of intersection of logical membranes that it counts, and the underlying topology. The topology enters through a topological primitive, a simple manifold on which the gate is read off, and a \\emph{morphism}, an intersection-preserving map that carries the primitive into a code complex including a sheaf complex originated from category theory. We carry out the program for the higher Pontryagin powers discovered in arXiv:2411.15848, which count the self-intersection of a single logical membrane and whose primitive is the projective space $CP^n=Sym^n(S^2)$, equivalent to the symmetric product of $n$ spheres. Replacing the sphere by a product of two classical expander codes gives symmetric product codes: qLDPC codes of length $N$ in which constant-depth circuits on a single code block implement every diagonal gate of level $k+1$ of the Clifford hierarchy on the set of encoded logical qubits and hence generate the full diagonal Clifford hierarchy. For $k=2$, this gives rise to individually addressable $T$, $CS$, and $CCZ$ gates on all $Θ(N^{1/4})$ logical qubits, arbitrary pairs, and arbitrary triples with $X$-distance $d_X=Θ(N^{3/4})$ and $Z$-distance $d_Z=Θ(N^{1/4})$ which generates the full 3rd level of diagonal Clifford hierarchy. When generalizing to a balanced symmetric product construction, for every $ε>0$, almost-good qLDPC codes with $N^{1-ε}$ individually addressable logical $T$ and $CS$ gates and distances $d=Ω(N/\\log^3N)$. A similar generalization to asymptotically good codes is presented in a companion paper.",
+ "comment": "63 pages",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.41411",
+  "pdf": "https://arxiv.org/pdf/2612.41411",
+  "html": "https://arxiv.org/html/2612.41411"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-25T14:12:41.294Z",
+  "hook": "New quantum error-correcting codes implement the full diagonal Clifford hierarchy using symmetric product codes.",
+  "tldr": [
+   "The authors developed a classification of constant-depth logical gates for quantum LDPC codes using topology and cohomology.",
+   "They used topological primitives and morphisms to map primitives into code complexes, focusing on higher Pontryagin powers.",
+   "The resulting codes implement every diagonal gate of level k+1 of the Clifford hierarchy on encoded logical qubits."
+  ],
+  "whyItMatters": "Fault-tolerant quantum computing requires complex logical gates that are notoriously hard to implement cleanly. This work provides a systematic way to build quantum error-correcting codes that natively support these advanced gates.",
+  "eli5": "Imagine trying to untangle a complex knot of string using only gentle pushes instead of cutting it. Researchers found a mathematical blueprint that lets quantum computers perform advanced operations smoothly without destroying the fragile data inside.",
+  "keyNumbers": [
+   {
+    "value": "63",
+    "label": "Pages",
+    "context": "Total length of the research manuscript."
+   },
+   {
+    "value": "3",
+    "label": "Level",
+    "context": "The level of the diagonal Clifford hierarchy generated for k=2."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Quantum LDPC codes",
+    "shortDef": "Error-correcting codes with sparse parity checks designed to protect quantum data efficiently.",
+    "eli5Def": "A smart way to back up quantum information so that tiny errors don't ruin the whole calculation.",
+    "wikiTitle": "Low-density parity-check code"
+   },
+   {
+    "term": "Cohomology",
+    "shortDef": "A mathematical tool using algebraic structures to measure holes and topological features in spaces.",
+    "eli5Def": "A mathematical way of counting and classifying shapes and holes in complex spaces.",
+    "wikiTitle": "Cohomology"
+   },
+   {
+    "term": "Clifford hierarchy",
+    "shortDef": "A nested sequence of sets of quantum gates vital for fault-tolerant quantum error correction.",
+    "eli5Def": "A family of special operations you can safely perform on quantum bits without breaking them.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 75
+ }
+}

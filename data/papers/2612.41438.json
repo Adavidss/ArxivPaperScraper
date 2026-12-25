@@ -1,0 +1,77 @@
+{
+ "id": "2612.41438",
+ "version": 1,
+ "title": "Quantum optics with native excitations of a quantum magnet",
+ "authors": [
+  {
+   "name": "Evgeny Pyshkin"
+  },
+  {
+   "name": "Nikolai Pechuritsa"
+  },
+  {
+   "name": "Yaromir Pizanov"
+  },
+  {
+   "name": "Vladislav Poliakov"
+  },
+  {
+   "name": "Leonid Levitov"
+  }
+ ],
+ "categories": [
+  "cond-mat.quant-gas",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.quant-gas",
+ "published": "2026-12-24T18:58:18Z",
+ "updated": "2026-12-24T18:58:18Z",
+ "abstract": "Controlled quantum excitations offer a way to investigate the dynamics of correlated matter. We construct a source of clean, propagating excitations native to a quantum-critical spin chain by driving a local Zeeman defect. In the ideal continuum theory, we show that a linear Zeeman-ramp protocol produces linear superpositions of outgoing Majorana modes propagating to the right and left. These modes represent clean excitations that are minimally entangled with the Majorana sea, namely, they do not leave behind additional particle--hole excitations. The long-range coherence and entanglement of these modes can enable nonclassical quantum-optical probes of spin dynamics. We determine driving protocols suitable for probing long-range entanglement and correlations of spin observables, and illustrate them with the quantum Ising spin chain at criticality.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.41438",
+  "pdf": "https://arxiv.org/pdf/2612.41438",
+  "html": "https://arxiv.org/html/2612.41438"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-25T14:12:41.294Z",
+  "hook": "We construct a source of clean excitations in a quantum-critical spin chain by driving a local Zeeman defect.",
+  "tldr": [
+   "Constructed a source of clean, propagating excitations in a quantum-critical spin chain by driving a local Zeeman defect.",
+   "Used a linear Zeeman-ramp protocol in the ideal continuum theory to produce linear superpositions of outgoing Majorana modes.",
+   "Found that these modes are minimally entangled with the Majorana sea, leaving behind no additional particle-hole excitations."
+  ],
+  "whyItMatters": "Controllable quantum excitations allow researchers to probe the hidden dynamics of correlated matter. This work outlines specific driving protocols that could enable new optical probes of quantum spin chains.",
+  "eli5": "Imagine a tightly linked row of spinning compass needles. By poking one specific spot with a magnetic nudge, the researchers created a pure wave of disturbance that ripples down the line without messing up the background.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Spin chain",
+    "shortDef": "A mathematical model of interacting magnetic moments arranged along a line or lattice.",
+    "eli5Def": "A long row of tiny atomic magnets that all influence each other's pointing direction.",
+    "wikiTitle": "Spin chain"
+   },
+   {
+    "term": "Majorana modes",
+    "shortDef": "Excitations that are their own antiparticles, often studied in condensed matter physics.",
+    "eli5Def": "Special quantum wave packets that act as their own exact mirror opposites.",
+    "wikiTitle": "Majorana fermion"
+   },
+   {
+    "term": "Zeeman defect",
+    "shortDef": "A localized magnetic field perturbation applied to a quantum system.",
+    "eli5Def": "A localized magnetic push applied to just one spot in a grid of particles.",
+    "wikiTitle": "Zeeman effect"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

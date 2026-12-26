@@ -1,0 +1,67 @@
+{
+ "id": "2612.41314",
+ "version": 1,
+ "title": "No Liouvillian Formula for the Relative Entropy of Entanglement of Two Qubits",
+ "authors": [
+  {
+   "name": "Xiao-Lan Zong"
+  },
+  {
+   "name": "Wei Song"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-24T17:41:08Z",
+ "updated": "2026-12-24T17:41:08Z",
+ "abstract": "For almost all full-rank two-qubit entangled states, within any nonempty open interval in which the state remains entangled, the relative entropy of entanglement as a function of the white-noise fraction admits no Liouvillian expression. We rotate a Bell-diagonal state while keeping its spectrum fixed. On a fixed entangled interval, the relative entropy of entanglement is an elementary function of the white-noise fraction at zero rotation. For any sufficiently small nonzero rotation parameter, it is non-Liouvillian. Nevertheless, the Taylor series in the rotation parameter still converges, and the coefficients of all orders are elementary functions of the white-noise fraction. When two qubits share one excitation, no matter how weak the amplitude damping is, it makes the dependence of the relative entropy of entanglement on the initial population of $\\ket{01}$ non-Liouvillian, whereas the entanglement of formation remains an elementary function of the initial population.",
+ "comment": "5+12 pages",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.41314",
+  "pdf": "https://arxiv.org/pdf/2612.41314",
+  "html": "https://arxiv.org/html/2612.41314"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-26T13:37:15.434Z",
+  "hook": "For almost all two-qubit entangled states, the relative entropy of entanglement has no Liouvillian expression.",
+  "tldr": [
+   "Investigated whether the relative entropy of entanglement admits Liouvillian expressions when varying white-noise or rotation parameters.",
+   "Rotated a Bell-diagonal state while keeping its spectrum fixed and analyzed the resulting functions of the white-noise fraction.",
+   "Found that nonzero rotations or amplitude damping make the relative entropy of entanglement non-Liouvillian, unlike entanglement of formation."
+  ],
+  "whyItMatters": "Understanding the mathematical properties of quantum entanglement helps physicists classify and manipulate quantum states reliably, impacting quantum communication and information theory.",
+  "eli5": "Think of trying to write a recipe using only basic kitchen math versus needing advanced calculus. Even when a quantum property looks simple at first glance, tweaking it slightly turns the underlying math into something that cannot be written down using standard elementary formulas.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Relative entropy of entanglement",
+    "shortDef": "A measure of how distinguishable an entangled state is from the closest unentangled state.",
+    "eli5Def": "A mathematical distance score telling you how far a tangled quantum pair is from being completely normal and unlinked.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Liouvillian expression",
+    "shortDef": "An expression built using elementary functions and integrals of them.",
+    "eli5Def": "A clean math formula made out of standard operations like additions, multiplications, and basic functions.",
+    "wikiTitle": "Liouvillian function"
+   },
+   {
+    "term": "Bell-diagonal state",
+    "shortDef": "A specific type of two-qubit quantum state diagonal in the Bell basis.",
+    "eli5Def": "A standard mixture of two-particle quantum states that is symmetric and easy to analyze mathematically.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 50
+ }
+}

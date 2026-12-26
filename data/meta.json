@@ -1,12 +1,13 @@
 {
  "schemaVersion": 1,
- "lastUpdated": "2026-12-25T14:12:41.294Z",
- "buildId": "20261225T141241Z",
+ "lastUpdated": "2026-12-26T13:37:15.434Z",
+ "buildId": "20261226T133715Z",
  "lastRunStatus": "ok",
- "paperCount": 396,
+ "paperCount": 402,
  "pendingBites": 0,
- "latestOverview": "2026-12-25",
+ "latestOverview": "2026-12-26",
  "overviewDates": [
+  "2026-12-26",
   "2026-12-25",
   "2026-12-24",
   "2026-12-23",
@@ -70,8 +71,7 @@
   "2026-10-15",
   "2026-10-14",
   "2026-10-13",
-  "2026-10-12",
-  "2026-10-11"
+  "2026-10-12"
  ],
  "windowDays": 75
 }

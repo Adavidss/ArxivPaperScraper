@@ -1,0 +1,75 @@
+{
+ "id": "2612.41324",
+ "version": 1,
+ "title": "Trading qubit count for runtime in fermionic quantum computation and simulation",
+ "authors": [
+  {
+   "name": "Marc Langer"
+  },
+  {
+   "name": "Shachar Fraenkel"
+  },
+  {
+   "name": "Frank Pollmann"
+  },
+  {
+   "name": "Barbara Kraus"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-24T17:49:04Z",
+ "updated": "2026-12-24T17:49:04Z",
+ "abstract": "Quantum computation and many-body simulation are limited by the number of qubits available in current quantum devices, making it highly desirable to reduce the number of qubits that quantum algorithms require. In this work, we consider circuits of matchgates (equivalent to non-interacting fermionic evolutions) supplemented with non-Gaussian gates acting on the first two qubits, which constitute a universal model of quantum computation. We propose two methods that remove qubits from such circuits (i.e., reduce their width) with the help of efficient classical processing. The first method identifies and removes all qubits that the non-Gaussianity does not reach under operator spreading. The second method, which is utilized to determine expectation values, eliminates $k$ further qubits at a sampling overhead controlled by the robustness of non-Gaussianity. This overhead is at most exponential in $k$. For local observables, this method extends to circuits with non-Gaussian gates acting anywhere, at an overhead at most exponential in $k^2$. Both methods can be adapted, with a rigorously bounded approximation error, to digital and analog quantum simulation of quench dynamics under fermionic Hamiltonians with an interacting impurity. Our scheme trades fermionic non-Gaussianity for runtime, in analogy to the trading of magic in Pauli-based computation, to extend the effective simulation scale reachable by near-term quantum devices.",
+ "comment": "37 pages, 11 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.41324",
+  "pdf": "https://arxiv.org/pdf/2612.41324",
+  "html": "https://arxiv.org/html/2612.41324"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.41324v1/numerics_width_eps.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-26T13:37:15.434Z",
+  "hook": "We can trade qubit count for runtime in fermionic quantum computers by swapping non-Gaussianity for computational overhead.",
+  "tldr": [
+   "Proposed two methods to remove qubits from matchgate circuits supplemented with non-Gaussian gates using efficient classical processing.",
+   "The first method removes untouched qubits under operator spreading; the second eliminates k qubits at an overhead controlled by non-Gaussianity.",
+   "The scheme trades fermionic non-Gaussianity for runtime to extend simulation reach on near-term hardware with bounded error."
+  ],
+  "whyItMatters": "Current quantum computers are severely limited by the number of available qubits. By trading extra runtime for fewer required qubits, this work makes complex quantum chemistry and physics simulations feasible on near-term hardware.",
+  "eli5": "Imagine trying to build a massive puzzle, but your table is too small. Instead of a bigger table, you can solve smaller pieces one at a time and keep track of the results on a notepad, taking a bit longer overall but letting you finish a puzzle that wouldn't fit otherwise.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Matchgates",
+    "shortDef": "Special quantum gates equivalent to non-interacting fermionic evolutions.",
+    "eli5Def": "Basic building blocks for quantum circuits that act like particles passing through each other without bumping.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Non-Gaussian gates",
+    "shortDef": "Quantum operations that add computational power beyond simple linear systems.",
+    "eli5Def": "Special sauce operations that turn a boring predictable quantum circuit into a fully powerful universal computer.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Fermionic Hamiltonians",
+    "shortDef": "Mathematical descriptions of energy for particles like electrons.",
+    "eli5Def": "Rules that govern how matter particles like electrons interact and move around each other.",
+    "wikiTitle": "Hamiltonian (quantum mechanics)"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

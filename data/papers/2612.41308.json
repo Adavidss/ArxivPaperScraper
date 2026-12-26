@@ -1,0 +1,70 @@
+{
+ "id": "2612.41308",
+ "version": 1,
+ "title": "Conditional Entanglement of Mutual Information is Dimension-Independent Faithful",
+ "authors": [
+  {
+   "name": "Dong Yang"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-24T17:37:49Z",
+ "updated": "2026-12-24T17:37:49Z",
+ "abstract": "Let $T$ denote half the trace-norm distance from a bipartite state $ρ$ to the separable set. We prove that the conditional entanglement of mutual information in bits satisfies $E_I(ρ)\\ge T^2/\\ln 2$. The constant is optimal uniformly in dimension. In fact, $2E_I$ dominates the measured relative entropy of entanglement with unrestricted measurements. The main step is a weighted Hilbert--Schmidt inequality which retains the two auxiliary marginals in the definition of $E_I$. Its proof combines a cyclic trace identity for completely positive maps with a tensor-power theorem of Nilsson. We compute $E_I$ on the normalized antisymmetric projector and on an interval of Werner states. The ratio to squashed entanglement on the antisymmetric state is asymptotic to $(\\ln 2)d/4$. For repeated binary tests we bound both the mean score and the probability of exceeding a threshold in terms of the total $E_I$ of the input. At product value $1/2$ the resulting asymptotic tradeoff is sharp. We also explain how the bound completes the entanglement-measure argument of Aaronson et al. for reducing multiple unentangled witnesses to two.",
+ "comment": "a draft with 17 pages, 0 figure",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.41308",
+  "pdf": "https://arxiv.org/pdf/2612.41308",
+  "html": "https://arxiv.org/html/2612.41308"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-26T13:37:15.434Z",
+  "hook": "The conditional entanglement of mutual information satisfies EI ≥ T^2 / ln 2 with a constant optimal in dimension.",
+  "tldr": [
+   "Proved a lower bound on the conditional entanglement of mutual information in terms of the trace-norm distance to the separable set.",
+   "Combined a cyclic trace identity for completely positive maps with a tensor-power theorem of Nilsson via a weighted Hilbert-Schmidt inequality.",
+   "Computed the measure on antisymmetric projectors and Werner states, showing tight asymptotic bounds and applications to entanglement witnesses."
+  ],
+  "whyItMatters": "Quantum entanglement measures are vital for quantum cryptography and information processing. Proving universal dimension-independent bounds gives theorists sharper tools to verify and quantify multi-party entanglement.",
+  "eli5": "Imagine trying to measure how tightly two puzzle pieces are glued together regardless of how big the puzzle board is. Researchers found a universal mathematical ruler that works reliably no matter how large the system gets.",
+  "keyNumbers": [
+   {
+    "value": "1/2",
+    "label": "Product value",
+    "context": "The product value where the resulting asymptotic tradeoff is sharp."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Trace-norm distance",
+    "shortDef": "A mathematical distance measure between quantum states.",
+    "eli5Def": "A way to calculate how different two quantum states look when you compare all their possible measurements.",
+    "wikiTitle": "Trace class"
+   },
+   {
+    "term": "Separable set",
+    "shortDef": "The set of quantum states that are not entangled.",
+    "eli5Def": "A group of quantum states where everything is completely independent and unlinked.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Werner states",
+    "shortDef": "A family of mixed quantum states invariant under joint unitary transformations.",
+    "eli5Def": "A standard set of test quantum states used by physicists to study symmetry and entanglement.",
+    "wikiTitle": "Werner state"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 55
+ }
+}

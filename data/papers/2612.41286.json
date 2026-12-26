@@ -1,0 +1,87 @@
+{
+ "id": "2612.41286",
+ "version": 1,
+ "title": "Exact Locality Bound for Two-Qubit Werner States",
+ "authors": [
+  {
+   "name": "Yujie Zhang"
+  },
+  {
+   "name": "Allen Zang"
+  },
+  {
+   "name": "Xinyi Bai"
+  },
+  {
+   "name": "Yixiong Chen"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-24T17:18:12Z",
+ "updated": "2026-12-24T17:18:12Z",
+ "abstract": "Whether general quantum measurements can reveal Bell nonlocality in states that are local under projective measurements is a long-standing open question. We prove that they cannot for two-qubit Werner states: a local hidden-variable (LHV) model for arbitrary positive operator-valued measures (POVMs) on both parties exists if and only if the visibility satisfies $v \\leq 1/K_G(3)$, the exact projective threshold, where $K_G(3)$ is the Grothendieck constant of order three. These are the first entangled states whose nontrivial Bell-locality threshold is proved unchanged under POVMs. Our proof first explicitly lifts any projective LHV model, at the same visibility, to one in which one party performs arbitrary POVMs and even certain nonphysical pseudo-POVMs while the other performs projective measurements. A computer-assisted geometric proof then uses these lifted models to establish the existence of an LHV model for arbitrary POVMs on both parties.",
+ "comment": "Comments are welcome",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.41286",
+  "pdf": "https://arxiv.org/pdf/2612.41286",
+  "html": "https://arxiv.org/html/2612.41286"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.41286v1/Wernerbound.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-26T13:37:15.434Z",
+  "hook": "We prove that general quantum measurements cannot reveal Bell nonlocality in two-qubit Werner states beyond the projective threshold.",
+  "tldr": [
+   "Proved whether general quantum measurements can reveal Bell nonlocality in states local under projective measurements.",
+   "Used a lifted local hidden-variable model and a computer-assisted geometric proof.",
+   "Found a local hidden-variable model exists if and only if the visibility satisfies v <= 1/K_G(3)."
+  ],
+  "whyItMatters": "This resolves a long-standing open question about quantum entanglement, proving that fancier measurement tools cannot magically extract hidden nonlocality from these specific states.",
+  "eli5": "Think of two linked puzzle boxes. Scientists proved that using fancier flashlights to look at them still won't reveal any secret spooky connections beyond what basic tools already show.",
+  "keyNumbers": [
+   {
+    "value": "1/K_G(3)",
+    "label": "Visibility threshold",
+    "context": "The exact visibility limit for local hidden-variable models under arbitrary POVMs."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Werner states",
+    "shortDef": "A specific family of mixed quantum states important in entanglement theory.",
+    "eli5Def": "A standard recipe for mixing up pairs of quantum bits to study how tangled they are.",
+    "wikiTitle": "Werner state"
+   },
+   {
+    "term": "POVMs",
+    "shortDef": "Positive operator-valued measures, the most general formulation of quantum measurements.",
+    "eli5Def": "The fanciest and most flexible way to look at or measure a quantum object.",
+    "wikiTitle": "POVM"
+   },
+   {
+    "term": "Grothendieck constant of order three",
+    "shortDef": "A mathematical constant arising from inequalities involving tensor norms.",
+    "eli5Def": "A specific fixed number from advanced math that shows up when calculating quantum limits.",
+    "wikiTitle": "Grothendieck's inequality"
+   },
+   {
+    "term": "Local hidden-variable model",
+    "shortDef": "A classical description of quantum correlations using pre-existing hidden instructions.",
+    "eli5Def": "An attempt to explain quantum weirdness using ordinary, common-sense rules instead of spooky action.",
+    "wikiTitle": "Local hidden variable theory"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 40
+ }
+}

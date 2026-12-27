@@ -1,0 +1,65 @@
+{
+ "id": "2612.41271",
+ "version": 1,
+ "title": "And spacetime emerges as already being",
+ "authors": [
+  {
+   "name": "O. C. Stoica"
+  }
+ ],
+ "categories": [
+  "gr-qc",
+  "quant-ph"
+ ],
+ "primaryCategory": "gr-qc",
+ "published": "2026-12-24T17:08:57Z",
+ "updated": "2026-12-24T17:08:57Z",
+ "abstract": "Relativistic spacetime has incredible explanatory power and survived all experiments up to date. But when one tries to combine it with quantum theory, internal tensions of quantum theory seem to be amplified in the context of a block universe, eg. superpositions involving different spacetime geometries, the wavefunction collapse, and the value-indefiniteness due to quantum contextuality. At the Fifth Spacetime Conference I proposed that the 4D spacetime is post-determined so that all past and future measurements have globally consistent results. This seems controversial since in the temporal picture it appears as requiring a conspiratorial fine tuning of the initial conditions. Apparently unrelated to this, in the previous Minkowski Meeting I presented an underdeterminacy between observables and their physical meanings, showing that to resolve it we have to go beyond pure relations and admit that the nature of the relata privileges certain observables as pertaining to spacetime, and that this nature is also responsible for our sentience. Now I propose that the observer's role entailed by this finding can post-determine the block universe without affecting the past structure, but only the assignment of physical meaning to the observables during observations. This results in a new unitary-evolution-only interpretation of quantum mechanics that doesn't require collapse, many-worlds, extra variables or a conspiratorial fine tuning of the initial conditions. It also entails a new kind of free-will that doesn't break causality or the block universe, being both libertarian and compatibilist. In this new framework, spacetime is still post-determined, but it appears as already being.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.41271",
+  "pdf": "https://arxiv.org/pdf/2612.41271",
+  "html": "https://arxiv.org/html/2612.41271"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-27T13:50:56.711Z",
+  "hook": "A new unitary-only interpretation of quantum mechanics resolves wave function collapse without adding extra variables.",
+  "tldr": [
+   "Proposed a new quantum interpretation where the block universe is post-determined to yield globally consistent results.",
+   "Used observer roles and underdeterminacy between observables and physical meanings to constrain physical reality.",
+   "Found that this approach eliminates the need for wavefunction collapse, many-worlds, or conspiratorial fine tuning."
+  ],
+  "whyItMatters": "Resolving long-standing paradoxes between general relativity and quantum mechanics without inventing unobservable multiverses brings us closer to a unified physics.",
+  "eli5": "Instead of a movie reel that has to be filmed strictly forward step-by-step, imagine a movie where the whole plot is written so that the ending and beginning always make sense together. The observers just figure out what the scenes mean as they watch.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Block universe",
+    "shortDef": "A 4D spacetime view where past, present, and future all exist simultaneously.",
+    "eli5Def": "Viewing all of time like a giant loaf of bread where every single second forever is already baked and sitting there.",
+    "wikiTitle": "Block universe"
+   },
+   {
+    "term": "Quantum contextuality",
+    "shortDef": "The feature that the outcome of a measurement depends on what other measurements are made.",
+    "eli5Def": "How a toy's color might magically change depending on what other toys you decide to play with at the exact same time.",
+    "wikiTitle": "Quantum contextuality"
+   },
+   {
+    "term": "Wavefunction collapse",
+    "shortDef": "The abrupt transition where a quantum system drops into a single definite state upon measurement.",
+    "eli5Def": "When a spinning coin suddenly slams down flat as heads the exact second you slap your hand over it.",
+    "wikiTitle": "Wavefunction collapse"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 50
+ }
+}

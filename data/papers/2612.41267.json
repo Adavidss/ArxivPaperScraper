@@ -1,0 +1,93 @@
+{
+ "id": "2612.41267",
+ "version": 1,
+ "title": "Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates",
+ "authors": [
+  {
+   "name": "Luojia Xu"
+  },
+  {
+   "name": "Haifeng Yu"
+  },
+  {
+   "name": "Xuegang Li"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-24T17:07:56Z",
+ "updated": "2026-12-24T17:07:56Z",
+ "abstract": "The superconducting platform is a leading candidate for fault-tolerant quantum computing (FTQC), where tunable couplers are key to fast, high-fidelity two-qubit gates. Conventional tunable couplers require a dedicated control line, adding crosstalk, wiring and packaging complexity, and calibration overhead. Here we propose a mutual-inductance coupling model whose effective coupling is tuned by the qubit frequency rather than the coupler frequency, eliminating the coupler's control line. A simple stepwise optimization suffices to identify the controlled-Z operating point, and the simulated gate reaches a fidelity exceeding 99.99\\% within 47.5 ns in the absence of decoherence. Moreover, at the decoupling point the XY coupling and the residual ZZ interaction vanish simultaneously, as required for high-fidelity single-qubit operations. The same principle further yields an XYZ line scheme whose drive coupling is also tuned by the qubit frequency. Because FTQC requires scaling to large qubit arrays under tight wiring and crosstalk budgets, this scheme provides a direct scalability advantage for large-scale superconducting processors.",
+ "comment": "18 pages, 8 figures, including Supplemental Material",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.41267",
+  "pdf": "https://arxiv.org/pdf/2612.41267",
+  "html": "https://arxiv.org/html/2612.41267"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.41267v1/FIG1.jpg"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-27T13:50:56.711Z",
+  "hook": "A new control-free coupler design achieves a simulated two-qubit gate fidelity exceeding 99.99% within 47.5 ns.",
+  "tldr": [
+   "Proposed a mutual-inductance coupling model for superconducting quantum processors that eliminates the coupler's control line.",
+   "Used qubit frequency rather than coupler frequency to tune effective coupling, optimized via a simple stepwise scheme.",
+   "Found that simulated gate fidelity exceeds 99.99% while successfully banishing residual ZZ interactions at the decoupling point."
+  ],
+  "whyItMatters": "Removing physical control lines from quantum chip couplers dramatically cuts down wiring clutter and crosstalk, making large-scale quantum computers much easier to build.",
+  "eli5": "Normally, hooking up adjustable bridges between quantum computers requires running extra wires to every single bridge, creating a tangled mess. By making the bridge adjust itself based on the main computer bits instead, you throw away all the extra wires.",
+  "keyNumbers": [
+   {
+    "value": "99.99%",
+    "label": "Gate fidelity",
+    "context": "Simulated fidelity of the two-qubit gate achieved in the absence of decoherence."
+   },
+   {
+    "value": "47.5 ns",
+    "label": "Gate time",
+    "context": "Duration required to execute the simulated two-qubit gate."
+   },
+   {
+    "value": "18",
+    "label": "Pages",
+    "context": "Total page length of the paper and its supplemental material."
+   },
+   {
+    "value": "8",
+    "label": "Figures",
+    "context": "Number of illustrative figures included in the study."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Tunable coupler",
+    "shortDef": "A hardware device used to switch interactions between qubits on and off.",
+    "eli5Def": "An adjustable electronic gate that lets two quantum bits talk to each other or ignore each other on command.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Decoherence",
+    "shortDef": "The loss of quantum coherence due to interaction with the external environment.",
+    "eli5Def": "When fragile quantum information gets ruined because the outside world accidentally bumps into it.",
+    "wikiTitle": "Quantum decoherence"
+   },
+   {
+    "term": "Crosstalk",
+    "shortDef": "Unwanted signal leakage from one communication channel or control line into another.",
+    "eli5Def": "When talking on your phone causes you to accidentally hear static or voices from your neighbor's call.",
+    "wikiTitle": "Crosstalk"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 40
+ }
+}

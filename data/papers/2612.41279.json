@@ -1,0 +1,85 @@
+{
+ "id": "2612.41279",
+ "version": 1,
+ "title": "Quantum theory from correlations",
+ "authors": [
+  {
+   "name": "Alexander Streltsov"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-24T17:14:10Z",
+ "updated": "2026-12-24T17:14:10Z",
+ "abstract": "Quantum mechanics describes nature through an abstract mathematical formalism, yet experiments record only the statistics of their outcomes. Do these statistics force the formalism, or could a different theory reproduce them? Here we show that the correlations of a single experiment can certify that a theory contains quantum mechanics. We work in a finite-dimensional framework in which a theory allows any deterministic operation it can approximate to arbitrary accuracy. We also assume information causality, under which the information a receiver can gain about independent random bits, summed over all possible requests, cannot exceed the number of bits sent. If such a theory reproduces the quantum predictions for one network experiment exactly, with seven laboratories and eight independent sources, then it contains systems that behave like quantum bits: alone and in any number, their states, measurements and transformations are precisely those of quantum mechanics. The certification is device-independent: these systems are built from the tested devices, about whose inner workings nothing is assumed. The theory then reproduces every correlation that quantum mechanics predicts for finite-dimensional systems.",
+ "comment": "52 pages, 12 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.41279",
+  "pdf": "https://arxiv.org/pdf/2612.41279",
+  "html": "https://arxiv.org/html/2612.41279"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-27T13:50:56.711Z",
+  "hook": "A single network experiment with seven labs and eight sources can mathematically certify that a theory is quantum.",
+  "tldr": [
+   "Tested whether specific measurement statistics from a single experiment can force a physical theory to contain quantum mechanics.",
+   "Used a finite-dimensional framework assuming information causality and exact reproduction of quantum predictions for one network experiment.",
+   "Found that matching quantum predictions across seven labs and eight sources proves the theory contains exact quantum bits."
+  ],
+  "whyItMatters": "Understanding whether quantum mechanics is uniquely forced by basic rules of information helps physicists grasp why our universe follows quantum laws rather than something else.",
+  "eli5": "Imagine trying to prove a mystery box contains a specific magical deck of cards without ever opening it. By running a very specific test with seven different rooms and eight separate clues, scientists can prove the box must use quantum rules.",
+  "keyNumbers": [
+   {
+    "value": "7",
+    "label": "Laboratories",
+    "context": "Number of laboratories involved in the network experiment."
+   },
+   {
+    "value": "8",
+    "label": "Independent sources",
+    "context": "Number of independent sources used in the network experiment."
+   },
+   {
+    "value": "52",
+    "label": "Pages",
+    "context": "Length of the original research manuscript."
+   },
+   {
+    "value": "12",
+    "label": "Figures",
+    "context": "Number of figures included in the paper."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Information causality",
+    "shortDef": "Principle that gained information cannot exceed the number of bits sent.",
+    "eli5Def": "The rule that you cannot magically pull more secrets out of a message than the sender actually put into it.",
+    "wikiTitle": "Information causality"
+   },
+   {
+    "term": "Device-independent",
+    "shortDef": "Certification methods that assume nothing about the inner workings of the tested devices.",
+    "eli5Def": "Testing how a gadget works purely by looking at its buttons and lights without needing to peek inside its circuit board.",
+    "wikiTitle": "Device-independent quantum key distribution"
+   },
+   {
+    "term": "Quantum bit",
+    "shortDef": "The basic unit of quantum information, capable of existing in superpositions.",
+    "eli5Def": "A magical coin that can be heads, tails, or spinning as both at the same time until you look at it.",
+    "wikiTitle": "Qubit"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

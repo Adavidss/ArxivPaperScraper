@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:37:15.434Z",
+ "generatedAt": "2026-12-27T13:50:56.711Z",
  "windowDays": 75,
  "items": [
   {
@@ -201,6 +201,57 @@
    "primaryCategory": "quant-ph",
    "published": "2026-12-24",
    "difficulty": 4,
+   "readSeconds": 40,
+   "source": "foryou",
+   "biteStatus": "ok",
+   "withdrawn": false
+  },
+  {
+   "id": "2612.41279",
+   "title": "Quantum theory from correlations",
+   "hook": "A single network experiment with seven labs and eight sources can mathematically certify that a theory is quantum.",
+   "authorsLine": "Streltsov",
+   "followedIds": [],
+   "matchedKeywords": [],
+   "figureUrl": null,
+   "firstSeen": "2026-12-27",
+   "primaryCategory": "quant-ph",
+   "published": "2026-12-24",
+   "difficulty": 4,
+   "readSeconds": 45,
+   "source": "foryou",
+   "biteStatus": "ok",
+   "withdrawn": false
+  },
+  {
+   "id": "2612.41271",
+   "title": "And spacetime emerges as already being",
+   "hook": "A new unitary-only interpretation of quantum mechanics resolves wave function collapse without adding extra variables.",
+   "authorsLine": "Stoica",
+   "followedIds": [],
+   "matchedKeywords": [],
+   "figureUrl": null,
+   "firstSeen": "2026-12-27",
+   "primaryCategory": "gr-qc",
+   "published": "2026-12-24",
+   "difficulty": 5,
+   "readSeconds": 50,
+   "source": "foryou",
+   "biteStatus": "ok",
+   "withdrawn": false
+  },
+  {
+   "id": "2612.41267",
+   "title": "Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates",
+   "hook": "A new control-free coupler design achieves a simulated two-qubit gate fidelity exceeding 99.99% within 47.5 ns.",
+   "authorsLine": "Xu, Yu +1",
+   "followedIds": [],
+   "matchedKeywords": [],
+   "figureUrl": "https://arxiv.org/html/2612.41267v1/FIG1.jpg",
+   "firstSeen": "2026-12-27",
+   "primaryCategory": "quant-ph",
+   "published": "2026-12-24",
+   "difficulty": 3,
    "readSeconds": 40,
    "source": "foryou",
    "biteStatus": "ok",
@@ -6846,46 +6897,6 @@
    "difficulty": 4,
    "readSeconds": 60,
    "source": "foryou",
-   "biteStatus": "ok",
-   "withdrawn": false
-  },
-  {
-   "id": "2610.17193",
-   "title": "Principles and Techniques for Agentic Research in Experimental Physics",
-   "hook": "AI research agents tuned an NMR spectrometer to ~1 Hz precision and bested published physics models across 6 labs tasks.",
-   "authorsLine": "Walsworth, Blanchard +5",
-   "followedIds": [
-    "ronald-walsworth",
-    "john-w-blanchard",
-    "daniel-g-ang"
-   ],
-   "matchedKeywords": [],
-   "figureUrl": "https://arxiv.org/html/2610.17193v1/fig_current_reconstruction.png",
-   "firstSeen": "2026-10-14",
-   "primaryCategory": "physics.comp-ph",
-   "published": "2026-10-12",
-   "difficulty": 3,
-   "readSeconds": 50,
-   "source": "follow",
-   "biteStatus": "ok",
-   "withdrawn": false
-  },
-  {
-   "id": "2610.15998",
-   "title": "A 4-Qubit Variational Quantum Classifier for Sequence-Specific Classification of DNMT3A and DNMT3B Flanking Methylation Preferences",
-   "hook": "A compact 4-qubit quantum classifier achieved 0.661 ROC-AUC distinguishing DNA methylation preferences across 4,096 motifs.",
-   "authorsLine": "Isik, Moinuddin +2",
-   "followedIds": [],
-   "matchedKeywords": [
-    "SABRE"
-   ],
-   "figureUrl": "https://arxiv.org/html/2610.15998v1/figure-1.png",
-   "firstSeen": "2026-10-14",
-   "primaryCategory": "cs.LG",
-   "published": "2026-10-12",
-   "difficulty": 3,
-   "readSeconds": 55,
-   "source": "follow",
    "biteStatus": "ok",
    "withdrawn": false
   }

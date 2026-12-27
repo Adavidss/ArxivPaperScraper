@@ -1,15 +1,5 @@
 {
  "processed": {
-  "2610.17193": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-14"
-  },
-  "2610.15998": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-14"
-  },
   "2610.18827": {
    "version": 1,
    "summarizedVersion": 1,
@@ -2009,13 +1999,28 @@
    "version": 1,
    "summarizedVersion": 1,
    "firstSeen": "2026-12-26"
+  },
+  "2612.41279": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-27"
+  },
+  "2612.41271": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-27"
+  },
+  "2612.41267": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-27"
   }
  },
  "retryQueue": [],
  "lastRun": {
-  "at": "2026-12-26T13:37:15.434Z",
+  "at": "2026-12-27T13:50:56.711Z",
   "geminiCalls": 8,
-  "newPapers": 6,
+  "newPapers": 3,
   "quotaExhausted": false
  }
 }

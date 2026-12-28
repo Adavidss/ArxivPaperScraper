@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-27T13:50:56.711Z",
+ "generatedAt": "2026-12-28T17:08:37.113Z",
  "suggestions": [
   {
    "name": "Sabre kais",
    "slug": "sabre-kais",
-   "score": 10,
+   "score": 8,
    "coAuthoredWith": [],
    "viaKeywords": [
     "SABRE"
@@ -19,7 +19,7 @@
     "Physical Response and Predictive Information in Quantum Approximate Optimization",
     "Machine-learned active spaces enable quantum calculations of spin-state energetics of transition-metal complexes on quantum hardware"
    ],
-   "paperCount": 5
+   "paperCount": 4
   },
   {
    "name": "M. Cerezo",

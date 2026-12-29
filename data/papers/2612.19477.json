@@ -1,6 +1,6 @@
 {
  "id": "2612.19477",
- "version": 2,
+ "version": 4,
  "title": "Infinite-dimensional integration by parts for conditioned diffusions and applications to barrier option Greeks",
  "authors": [
   {
@@ -12,9 +12,9 @@
  ],
  "primaryCategory": "math.PR",
  "published": "2026-12-11T23:14:40Z",
- "updated": "2026-12-18T23:21:59Z",
- "abstract": "We study two differentiation problems for diffusions confined to moving domains. For a diffusion or a diffusion bridge, we express the expectation of a path derivative of any finite order by symmetric differences. Under additional hypotheses we obtain an integration-by-parts formula in which each boundary term involves a single contact time and position. For covariance-preserving fields supported away from the endpoints, the geometric hypotheses may vary from one boundary patch to another. For Brownian paths between two curves we also give a second-order formula with two contact times. The segment joining opposite walls is a Brownian house-moving up to reflection. For parameter derivatives we construct noise directions that cancel the variation of a finite-dimensional observation. Under suitable integrability and boundary conditions, the weighted observation law is differentiable in total variation. We treat terminal observations on moving domains with corners. We then derive barrier option Greeks in the Black--Scholes, positive Heston and shifted SABR models for bounded Borel payoffs depending jointly on the terminal log-price, the average log-price and the average price. A numerical comparison illustrates the computation of Delta and Gamma.",
- "comment": "309 pages",
+ "updated": "2026-12-25T10:41:03Z",
+ "abstract": "We study integration by parts for diffusions and diffusion bridges restricted to moving domains. We express the expectation of a path derivative of any finite order as a limit of symmetric differences. Under additional hypotheses, each boundary term is an integral over a single contact time and position. For covariance-preserving fields supported away from the endpoints, the geometric conditions may vary from one boundary patch to another. For Brownian motion and Brownian bridges between two sufficiently smooth curves, we also give a second-order formula with two contact times. Up to reflection, the segment joining opposite walls has the law of Brownian house-moving. In a second formula we deform the path in both the survival indicator and the observations. For finitely many observation times, we give conditions under which the resulting measure is differentiable in total variation and its derivative has an integrable density with respect to the original measure. The same weight thus works for all bounded Borel payoffs of these observations. We treat uniformly elliptic and possibly degenerate diffusions separately. For flows that preserve the covariance, a condition on the drift gives a weight for functionals of the entire path. We apply these formulae to barrier option Greeks in the Black--Scholes, positive Heston and shifted SABR models.",
+ "comment": "212 pages",
  "doi": null,
  "links": {
   "abs": "https://arxiv.org/abs/2612.19477",
@@ -30,46 +30,40 @@
  "biteStatus": "ok",
  "bite": {
   "model": "gemini-flash-lite-latest",
-  "generatedAt": "2026-12-22T14:29:43.798Z",
-  "hook": "New calculus for moving boundaries yields precise barrier option sensitivities in complex financial models.",
+  "generatedAt": "2026-12-29T15:20:54.143Z",
+  "hook": "New infinite-dimensional integration by parts formulas are derived for conditioned diffusions and barrier options.",
   "tldr": [
-   "Studied differentiation problems for diffusions confined to moving domains using symmetric differences.",
-   "Obtained integration-by-parts formulas and constructed noise directions to make weighted observation laws differentiable.",
-   "Derived barrier option Greeks for Black--Scholes, positive Heston, and shifted SABR models."
+   "Studied integration by parts for diffusions and diffusion bridges restricted to moving domains.",
+   "Expressed path derivative expectations as limits of symmetric differences and derived boundary terms.",
+   "Applied the resulting formulas to evaluate barrier option Greeks in Black-Scholes, positive Heston, and shifted SABR models."
   ],
-  "whyItMatters": "Risk managers in finance must constantly calculate how option values change when market conditions shift near critical barriers. Better mathematical formulas make these calculations more accurate.",
-  "eli5": "Think of tracking a particle bouncing inside a room whose walls are constantly sliding inward. This paper figures out strict mathematical rules to calculate how hitting those moving walls changes the final outcome.",
+  "whyItMatters": "These advanced mathematical tools help financial engineers price complex barrier options more accurately by calculating sensitivities known as Greeks.",
+  "eli5": "Think of tracking a random walker trapped between two moving walls. This math figures out how the rules of the walker's journey change when you impose strict boundaries.",
   "keyNumbers": [
    {
-    "value": "309",
+    "value": "212",
     "label": "Pages",
-    "context": "Total length of the mathematical study manuscript."
+    "context": "Length of the mathematical paper manuscript."
    }
   ],
   "glossary": [
    {
-    "term": "Barrier option",
-    "shortDef": "A type of option whose payoff depends on whether the underlying asset's price reaches a predetermined barrier.",
-    "eli5Def": "A financial bet that instantly activates or gets canceled if the stock price hits a specific danger line.",
-    "wikiTitle": "Barrier option"
+    "term": "integration by parts",
+    "shortDef": "A calculus rule that transforms the integral of products of functions into other integrals.",
+    "eli5Def": "A clever math trick that lets you swap a difficult calculation for an easier one by working backwards from a product rule.",
+    "wikiTitle": "Integration by parts"
    },
    {
-    "term": "Greeks",
-    "shortDef": "Quantities representing the sensitivity of the price of derivatives to a change in underlying parameters.",
-    "eli5Def": "A dashboard of risk meters that tell traders how fast their investments will lose or gain value when the market shifts.",
-    "wikiTitle": "Greeks (finance)"
-   },
-   {
-    "term": "Diffusion",
-    "shortDef": "A random process modeling continuous motion subject to fluctuations.",
-    "eli5Def": "The erratic, jittery path a speck of dust takes as it bounces around in water.",
+    "term": "diffusion",
+    "shortDef": "A random continuous stochastic process modeling particles or financial prices.",
+    "eli5Def": "The jittery, random path a speck of dust takes as it bounces around in water.",
     "wikiTitle": "Diffusion process"
    },
    {
-    "term": "Integration by parts",
-    "shortDef": "A calculus rule that transforms the integral of products of functions into other integrals.",
-    "eli5Def": "A clever algebraic trick in advanced math that lets you swap a difficult problem for an easier one.",
-    "wikiTitle": "Integration by parts"
+    "term": "barrier option Greeks",
+    "shortDef": "Risk sensitivities for financial options that become active or inactive past a barrier price.",
+    "eli5Def": "Calculations that tell financial traders how much risk they face when a stock price hits a specific trigger level.",
+    "wikiTitle": "Greeks (finance)"
    }
   ],
   "difficulty": 5,

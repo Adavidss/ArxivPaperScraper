@@ -1,0 +1,76 @@
+{
+ "id": "2612.45321",
+ "version": 1,
+ "title": "The Maximum Purity Conjecture for Absolutely PPT States",
+ "authors": [
+  {
+   "name": "Anh T. Tran"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-28T18:32:15Z",
+ "updated": "2026-12-28T18:32:15Z",
+ "abstract": "A bipartite state is absolutely PPT if every unitary conjugate has positive partial transpose. The maximum purity conjecture of Ahiable, Kothakonda, and Winter asserts that the maximum of $\\mathrm{Tr}(ρ^2)$ over all absolutely PPT states $ρ$ is attained at one of two prescribed spectra. We prove that for $2\\le m\\le n$ and $n>2$ the conjecture fails on $\\mathbb{C}^m\\otimes\\mathbb{C}^n$ if and only if $m\\ge10$ and \\[ \\min\\left\\{\\frac{262m-729}{5m},\\,28+\\frac{570}{m}\\right\\} \\le n\\le\\frac{m(m-2)(m+4)}{4(m-3)} . \\] For each such pair $(m,n)$, we construct an absolutely PPT state with three distinct eigenvalues and purity greater than that of either candidate. In all other cases, the maximizing spectrum is unique and every maximizer is absolutely separable.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.45321",
+  "pdf": "https://arxiv.org/pdf/2612.45321",
+  "html": "https://arxiv.org/html/2612.45321"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-29T15:20:54.143Z",
+  "hook": "The maximum purity conjecture fails for certain dimensions, disproving a previous hypothesis about absolutely PPT states.",
+  "tldr": [
+   "Investigated the maximum purity conjecture of Ahiable, Kothakonda, and Winter for absolutely PPT quantum states.",
+   "Proved that the conjecture fails on specific complex vector space dimensions if and only if m >= 10 and a certain inequality holds.",
+   "Constructed explicit absolutely PPT states with three distinct eigenvalues and purity greater than previous candidates."
+  ],
+  "whyItMatters": "Quantum entanglement and state separability are foundational concepts for quantum information theory; finding counterexamples refines our mathematical maps of quantum reality.",
+  "eli5": "Scientists had a rule guessing what the maximum order or purity could be for a specific type of quantum state. It turns out that rule breaks down in higher dimensions, and they built explicit counterexamples to prove it.",
+  "keyNumbers": [
+   {
+    "value": "2 <= m <= n",
+    "label": "State Dimensions",
+    "context": "For 2 <= m <= n and n > 2 the conjecture fails on complex spaces."
+   },
+   {
+    "value": "m >= 10",
+    "label": "Minimum Dimension",
+    "context": "Fails if and only if m >= 10 and the stated inequality holds."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Positive partial transpose",
+    "shortDef": "A necessary condition for a quantum state to be separable, often abbreviated as PPT.",
+    "eli5Def": "A mathematical test to see if parts of a quantum system are tangled together.",
+    "wikiTitle": "Peres–Horodecki criterion"
+   },
+   {
+    "term": "Purity",
+    "shortDef": "A scalar measure of how close a quantum state is to being a pure state rather than a statistical mixture.",
+    "eli5Def": "A score of how undisturbed and organized a quantum system is.",
+    "wikiTitle": "Quantum purity"
+   },
+   {
+    "term": "Bipartite state",
+    "shortDef": "A quantum system composed of two distinct subsystems or parts.",
+    "eli5Def": "A pair of quantum objects linked together as a single system.",
+    "wikiTitle": "Bipartite state"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 60
+ }
+}

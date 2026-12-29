@@ -1,0 +1,90 @@
+{
+ "id": "2612.45339",
+ "version": 1,
+ "title": "Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning",
+ "authors": [
+  {
+   "name": "Yassine Hamoudi"
+  },
+  {
+   "name": "Frédéric Magniez"
+  },
+  {
+   "name": "Thomas Vidick"
+  },
+  {
+   "name": "Pei Wu"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.CC"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-28T18:38:36Z",
+ "updated": "2026-12-28T18:38:36Z",
+ "abstract": "We study the problem of learning an unknown string $x\\in\\mathbb{F}_2^n$ from a stream of classical samples, each a random linear equation $a\\cdot x=b$ satisfied by $x$. We prove that a learner whose memory consists of at most $n^2/10$ qubits in total finds $x$ with exponentially small probability, even after observing $2^{cn}$ samples, for a constant $c>0$. Previously, such a quadratic lower bound on the memory was known only for classical memory, by a theorem of Raz (FOCS 2016, JACM 2019), and for classical-quantum hybrid memory with at most $δn$ qubits for a small constant $δ>0$, by a result of Liu, Raz and Zhan (STOC 2023). Our proof treats classical and quantum memory alike. It compares the learner with a simulated process in which the memory could have been prepared from a hidden system of at most $n/4$ linear equations satisfied by $x$. Before each sample, the simulated process forgets some of the equations and redraws $x$ among the solutions of the rest, in order to make room in the hidden system for the next sample. We show that the joint state of $x$ and the memory remains exponentially close in the two processes. Since in the simulated process the memory depends on $x$ only through the hidden system, and $x$ is uniform over at least $2^{3n/4}$ candidates conditioned on this system, the learner outputs $x$ with exponentially small probability.",
+ "comment": "18 pages, 2 figures. Lean 4 formalization: https://github.com/archeart/parity-learning-lean",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.45339",
+  "pdf": "https://arxiv.org/pdf/2612.45339",
+  "html": "https://arxiv.org/html/2612.45339"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-29T15:20:54.143Z",
+  "hook": "A learner needs at most n^2/10 qubits of memory to find an unknown string, proving a tight time-space lower bound.",
+  "tldr": [
+   "Studied the problem of learning an unknown string from a stream of random linear equation samples.",
+   "Proved that a learner with at most n^2/10 qubits of total memory fails to find the string with exponentially small probability.",
+   "Compared the learner with a simulated process where memory is prepared from a hidden system of linear equations."
+  ],
+  "whyItMatters": "Understanding the fundamental limits of quantum memory helps computer scientists design better algorithms and cryptography protocols.",
+  "eli5": "Just like a person can only remember so many phone numbers at once, a quantum computer has memory limits. Scientists proved a strict mathematical rule for how much memory is required to solve hidden secret codes.",
+  "keyNumbers": [
+   {
+    "value": "n^2/10",
+    "label": "Qubit Memory Limit",
+    "context": "Memory consisting of at most n^2/10 qubits in total finds x with exponentially small probability."
+   },
+   {
+    "value": "2^{cn}",
+    "label": "Sample Complexity",
+    "context": "Even after observing 2^{cn} samples, for a constant c > 0."
+   },
+   {
+    "value": "n/4",
+    "label": "Hidden System Limit",
+    "context": "A hidden system of at most n/4 linear equations satisfied by x."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Qubit",
+    "shortDef": "The basic unit of quantum information, analogous to a classical bit but capable of superposition.",
+    "eli5Def": "A quantum coin that can be heads, tails, or a combination of both at the same time.",
+    "wikiTitle": "Qubit"
+   },
+   {
+    "term": "Parity learning",
+    "shortDef": "A fundamental computational problem involving the recovery of a hidden bit string from linear parity measurements.",
+    "eli5Def": "Trying to guess a secret combination lock code based on clues that only tell you if the sum of certain numbers is even or odd.",
+    "wikiTitle": "Learning parity with noise"
+   },
+   {
+    "term": "Lower bound",
+    "shortDef": "A mathematical proof showing that a problem requires at least a certain amount of resources.",
+    "eli5Def": "A proven speed limit or resource minimum that nobody can beat.",
+    "wikiTitle": "Lower bound"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 75
+ }
+}

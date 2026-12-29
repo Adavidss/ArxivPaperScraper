@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-28T17:08:37.113Z",
+ "generatedAt": "2026-12-29T15:20:54.143Z",
  "suggestions": [
   {
-   "name": "Sabre kais",
+   "name": "Sabre Kais",
    "slug": "sabre-kais",
-   "score": 8,
+   "score": 10,
    "coAuthoredWith": [],
    "viaKeywords": [
     "SABRE"
    ],
    "viaCategories": [],
    "paperIds": [
+    "2612.44489",
     "2611.39649",
-    "2611.19049",
-    "2611.18457"
+    "2611.19049"
    ],
    "recentTitles": [
-    "Physical Response and Predictive Information in Quantum Approximate Optimization",
-    "Machine-learned active spaces enable quantum calculations of spin-state energetics of transition-metal complexes on quantum hardware"
+    "Hidden structure of decoherence fluctuations in superconducting qubits",
+    "Physical Response and Predictive Information in Quantum Approximate Optimization"
    ],
-   "paperCount": 4
+   "paperCount": 5
   },
   {
    "name": "M. Cerezo",
@@ -102,26 +102,6 @@
    "paperCount": 4
   },
   {
-   "name": "Mark M. Wilde",
-   "slug": "mark-m-wilde",
-   "score": 4,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2612.06260",
-    "2610.37589",
-    "2610.31501"
-   ],
-   "recentTitles": [
-    "Sampling from Pauli Representations of Quantum States",
-    "Dynamical quantum simulations as laboratories for quantum information"
-   ],
-   "paperCount": 4
-  },
-  {
    "name": "Jong Yeon Lee",
    "slug": "jong-yeon-lee",
    "score": 4,
@@ -143,24 +123,23 @@
    "paperCount": 4
   },
   {
-   "name": "Matteo Fadel",
-   "slug": "matteo-fadel",
+   "name": "Manas Sajjan",
+   "slug": "manas-sajjan",
    "score": 4,
    "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
+   "viaKeywords": [
+    "SABRE"
    ],
+   "viaCategories": [],
    "paperIds": [
-    "2611.17260",
-    "2611.06893",
-    "2610.18778"
+    "2612.44489",
+    "2610.41782"
    ],
    "recentTitles": [
-    "Non-interferometric tests of gravitational decoherence models with mechanical oscillators",
-    "Probing gravity at megahertz frequencies with levitated rotors"
+    "Hidden structure of decoherence fluctuations in superconducting qubits",
+    "Chiral Torsional Double Wells: Tunneling and Polarizability"
    ],
-   "paperCount": 4
+   "paperCount": 2
   },
   {
    "name": "Pablo Bermejo",
@@ -200,6 +179,26 @@
    "recentTitles": [
     "Quantum phase-space lithography",
     "Squeezing and upconversion with adiabatic guiding-center control"
+   ],
+   "paperCount": 3
+  },
+  {
+   "name": "Huangjun Zhu",
+   "slug": "huangjun-zhu",
+   "score": 3,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.17315",
+    "2611.17288",
+    "2611.17281"
+   ],
+   "recentTitles": [
+    "Optimal Verification of Graph States with Minimal Measurement Settings",
+    "Sharp Uniform Fisher Information Bounds from Projective Designs"
    ],
    "paperCount": 3
   }

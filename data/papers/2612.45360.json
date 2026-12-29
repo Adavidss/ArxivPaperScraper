@@ -1,0 +1,70 @@
+{
+ "id": "2612.45360",
+ "version": 1,
+ "title": "Emergence of Programmable Hydrodynamics from Qubit Decoherence",
+ "authors": [
+  {
+   "name": "Xiantao Li"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-28T18:50:34Z",
+ "updated": "2026-12-28T18:50:34Z",
+ "abstract": "In simulating dissipative flows on a quantum computer, one may expend considerable effort suppressing dissipation in the processor only to reproduce it through unitary gates and postselection. We show how kinetic transport emerges naturally in a superconducting qubit, with the hardware itself supplying the required dissipation. Experiments on IBM Chicago, together with an analysis of the underlying Lindblad dynamics, reveal a family of discrete-velocity kinetic equations in which coherent rotations implement streaming and decoherence supplies the collisions. Remarkably, the coherence that survives each collision makes the resulting transport properties programmable. Measurements of shear-wave decay and momentum flux support a predicted variation in viscosity exceeding an order of magnitude at fixed hardware relaxation rates.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.45360",
+  "pdf": "https://arxiv.org/pdf/2612.45360",
+  "html": "https://arxiv.org/html/2612.45360"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-29T15:20:54.143Z",
+  "hook": "Superconducting hardware noise can naturally supply the required dissipation to simulate programmable hydrodynamics.",
+  "tldr": [
+   "Demonstrated how kinetic transport emerges naturally in a superconducting qubit using hardware-supplied dissipation.",
+   "Conducted experiments on IBM Chicago and analyzed underlying Lindblad dynamics to reveal discrete-velocity kinetic equations.",
+   "Measured shear-wave decay and momentum flux supporting a viscosity variation exceeding an order of magnitude."
+  ],
+  "whyItMatters": "Instead of fighting the natural noise and imperfections of quantum computers, this approach uses them as a feature to simulate complex fluid dynamics.",
+  "eli5": "Instead of trying to keep a quantum computer perfectly quiet, scientists used the computer's natural static and errors to simulate how liquids flow and swirl like water.",
+  "keyNumbers": [
+   {
+    "value": "order of magnitude",
+    "label": "Viscosity Variation",
+    "context": "Variation in viscosity exceeding an order of magnitude at fixed hardware relaxation rates."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Decoherence",
+    "shortDef": "The loss of quantum coherence, causing a quantum system to interact with its environment and lose quantum behavior.",
+    "eli5Def": "When a fragile quantum state gets disrupted by the outside world and acts normal again.",
+    "wikiTitle": "Quantum decoherence"
+   },
+   {
+    "term": "Lindblad dynamics",
+    "shortDef": "A mathematical framework used to describe the open, dissipative evolution of quantum systems.",
+    "eli5Def": "Math equations used to track how quantum systems leak energy into their surroundings.",
+    "wikiTitle": "Master equation"
+   },
+   {
+    "term": "Superconducting qubit",
+    "shortDef": "A circuit-based quantum bit made from superconducting materials operating at very low temperatures.",
+    "eli5Def": "An artificial atom made from wires that have zero electrical resistance when super cold.",
+    "wikiTitle": "Superconducting qubit"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

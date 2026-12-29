@@ -1,0 +1,79 @@
+{
+ "id": "2612.45378",
+ "version": 1,
+ "title": "A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials",
+ "authors": [
+  {
+   "name": "Shakir M. Nagiyev"
+  },
+  {
+   "name": "Rashid Hafizov"
+  },
+  {
+   "name": "Sevda Suleymanova"
+  },
+  {
+   "name": "Narmin Nasibova"
+  },
+  {
+   "name": "Mirbaba M. Babayev"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-28T18:57:23Z",
+ "updated": "2026-12-28T18:57:23Z",
+ "abstract": "We constructed a new exactly solvable model of the non-relativistic quantum linear harmonic oscillator with a position-dependent mass $M(x) = m_{0}\\exp( - αx)$. For this model, we solved the Schrödinger equation in the absence and presence of a deformed external homogeneous field. It is shown that, in both cases, the wave functions of the bound states are expressed in terms of Laguerre polynomials, and the corresponding energy spectra are equidistant. It is also demonstrated that, in the limit $α\\rightarrow 0$ the wave functions and energy spectra reduce to the corresponding expressions for the linear harmonic oscillator with the constant mass $m_{0}$ in the absence and presence of an external homogeneous field. Furthermore, a new limit relation is presented, which allows for the reduction of Laguerre polynomials directly to Hermite polynomials with shifted argument.",
+ "comment": "13 pages",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.45378",
+  "pdf": "https://arxiv.org/pdf/2612.45378",
+  "html": "https://arxiv.org/html/2612.45378"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.45378v1/image1.jpeg"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-29T15:20:54.143Z",
+  "hook": "We solved a new quantum oscillator model where mass varies with position, yielding equidistant energy spectra.",
+  "tldr": [
+   "Constructed a new exactly solvable model of a non-relativistic quantum linear harmonic oscillator with position-dependent mass.",
+   "Solved the Schrödinger equation both with and without a deformed external homogeneous field.",
+   "Showed wave functions are expressed via Laguerre polynomials and energy spectra reduce to constant-mass cases when alpha goes to zero."
+  ],
+  "whyItMatters": "Exact solutions in quantum mechanics are rare and invaluable tools that help physicists understand complex systems without resorting to approximations.",
+  "eli5": "Imagine a guitar string whose weight changes smoothly from one end to the other. Physicists figured out exact equations for how a quantum particle bounces back and forth on such an uneven string.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Laguerre polynomials",
+    "shortDef": "A sequence of orthogonal polynomials that frequently appear in quantum mechanics problems like the hydrogen atom.",
+    "eli5Def": "Special mathematical building blocks that physicists use to describe the shapes of waves in quantum systems.",
+    "wikiTitle": "Laguerre polynomials"
+   },
+   {
+    "term": "Schrödinger equation",
+    "shortDef": "The fundamental equation in quantum mechanics that describes how the quantum state of a physical system changes over time.",
+    "eli5Def": "The master rulebook for predicting how quantum particles move and behave.",
+    "wikiTitle": "Schrödinger equation"
+   },
+   {
+    "term": "Linear harmonic oscillator",
+    "shortDef": "A system that experiences a restoring force proportional to displacement, serving as a foundational model in physics.",
+    "eli5Def": "A weight on a perfect spring that oscillates back and forth forever.",
+    "wikiTitle": "Quantum harmonic oscillator"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 50
+ }
+}

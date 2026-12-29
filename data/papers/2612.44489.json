@@ -1,0 +1,84 @@
+{
+ "id": "2612.44489",
+ "version": 1,
+ "title": "Hidden structure of decoherence fluctuations in superconducting qubits",
+ "authors": [
+  {
+   "name": "Dominik Szczȩśniak"
+  },
+  {
+   "name": "Katarzyna Pluta"
+  },
+  {
+   "name": "Johann Gil"
+  },
+  {
+   "name": "Ewa A. Drzazga-Szczȩśniak"
+  },
+  {
+   "name": "Manas Sajjan"
+  },
+  {
+   "name": "Sabre Kais"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "physics.data-an"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-28T08:35:47Z",
+ "updated": "2026-12-28T08:35:47Z",
+ "abstract": "Decoherence of superconducting qubits is governed by complex mechanisms that yield temporal fluctuations in their relaxation and dephasing properties. However, it is unclear to what extent the environmental dynamics manifest itself in these fluctuations. Here, this question is addressed by investigating informational and temporal structure of long-term empirical relaxation and dephasing times for IBM superconducting quantum processors. The analysis reveals that IBM platform exhibit pronounced decoherence fluctuations with stationary character manifested predominantly during short observational windows. This stochastic behavior is next found to be naturally well-captured by the concept of entropy that describes fluctuations beyond the conventional variability picture. In particular, entropy appears to not only indicate existence of the fluctuations, demonstrating substantial diversity in the effective decoherence conditions, but also allows for tracking changes in the associated environmental configurations. Furthermore, the extension of the entropy based formalism toward conditional mutual information reveals signatures of temporal memory in decoherence times, in line with the observed appreciable autocorrelations. Together, these findings demonstrate that routinely measured decoherence observables may provide extended information on the underlying physical processes, allowing to probe them with open quantum systems {\\it e.g.} toward adaptive quantum error mitigation strategies.",
+ "comment": "10 pages, 5 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.44489",
+  "pdf": "https://arxiv.org/pdf/2612.44489",
+  "html": "https://arxiv.org/html/2612.44489"
+ },
+ "source": "follow",
+ "matchedKeywords": [
+  "SABRE"
+ ],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.44489v1/fig01.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-29T15:20:54.143Z",
+  "hook": "IBM quantum processors reveal pronounced stationary decoherence fluctuations with clear temporal memory.",
+  "tldr": [
+   "Analyzed long-term empirical relaxation and dephasing times for IBM superconducting quantum processors.",
+   "Applied entropy-based formalism and conditional mutual information to track environmental configurations and temporal memory.",
+   "Found that routinely measured observables show stationary fluctuations and temporal memory, aiding adaptive quantum error mitigation."
+  ],
+  "whyItMatters": "Understanding how quantum computers lose their fragile quantum states over time is crucial for building reliable quantum hardware and better error correction.",
+  "eli5": "Imagine a guitar string that keeps slightly changing how fast it stops vibrating because of tiny drafts in the room. By measuring these changes carefully, scientists can figure out what the room is doing and fix the music before it gets ruined.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "decoherence",
+    "shortDef": "The loss of quantum coherence, causing a system to lose its quantum properties.",
+    "eli5Def": "When a fragile quantum system interacts with the outside world and loses its special quantum powers.",
+    "wikiTitle": "Quantum decoherence"
+   },
+   {
+    "term": "superconducting qubits",
+    "shortDef": "Artificial atoms made of superconducting circuits used as basic units of quantum information.",
+    "eli5Def": "Tiny electronic circuits cooled down close to absolute zero that act like memory bits for quantum computers.",
+    "wikiTitle": "Superconducting qubit"
+   },
+   {
+    "term": "conditional mutual information",
+    "shortDef": "A measure of how much information two variables share given a third variable.",
+    "eli5Def": "A mathematical way to see if knowing one event helps you predict another event after accounting for background noise.",
+    "wikiTitle": "Conditional mutual information"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 45
+ }
+}

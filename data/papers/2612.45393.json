@@ -1,0 +1,90 @@
+{
+ "id": "2612.45393",
+ "version": 1,
+ "title": "Bigger Polygons, Better Holography: Qudit Error-Correcting Codes from Graph States",
+ "authors": [
+  {
+   "name": "Arjun D. Shettigar"
+  },
+  {
+   "name": "Sourin Das"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-28T18:59:52Z",
+ "updated": "2026-12-28T18:59:52Z",
+ "abstract": "In the AdS/CFT correspondence, an operator at the centre of the bulk can be reconstructed from any connected region covering more than half of the boundary, wherever it lies. Perfect tensor-network models reproduce this only roughly. In the HaPPY code, the required fraction varies from $0.524$ to $0.724$ with the position of the region. Here we construct qudit holographic codes in which this fraction is less dependent on the position. The building blocks are absolutely maximally entangled (AME) graph states of $2m$ qudits of prime dimension $p$, chosen so that the codewords of the associated $[[2m-1,1]]_p$ code are invariant under cyclic permutations, matching the symmetry of the tiling. We derive the necessary and sufficient condition for this symmetry and prove that no such AME graph states exist for $2m=4,8,10,12$. We find solutions for $2m=6$ for every prime $p$, and for $2m=14$ and $18$ for $p=5,7,11$. The latter yield codes on the $\\{13,4\\}$ and $\\{17,4\\}$ hyperbolic tilings, where the fraction varies only from $0.469$ to $0.546$ and from $0.475$ to $0.534$, respectively. The worst case value is closer to $0.5$ as compared to the HaPPY code and the difference between the best and worst case, which signifies the positional dependence of the boundary region, is also smaller. No-cloning requires the best and worst-case fractions to sum to more than 1. Our codes reach $1.016$ and $1.008$, hence satisfying it. Unlike the HaPPY code, both have a nonzero erasure threshold, with lower bounds of $1/70$ and $1/117$ and a failure probability that falls doubly exponentially with the number of layers.",
+ "comment": "29 pages, 11 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.45393",
+  "pdf": "https://arxiv.org/pdf/2612.45393",
+  "html": "https://arxiv.org/html/2612.45393"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.45393v1/pentagon.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-29T15:20:54.143Z",
+  "hook": "New qudit holographic codes on hyperbolic tilings achieve a boundary fraction range of just 0.469 to 0.546.",
+  "tldr": [
+   "Constructed qudit holographic codes using absolutely maximally entangled graph states of 2m qudits.",
+   "Derived symmetry conditions and found solutions for specific dimensions on hyperbolic tilings.",
+   "Demonstrated codes with a narrow positional dependence range, nonzero erasure thresholds, and doubly exponential failure drops."
+  ],
+  "whyItMatters": "Better holographic error-correcting codes bridge quantum information theory and gravity, improving our understanding of quantum gravity models like AdS/CFT.",
+  "eli5": "Imagine wrapping a complex 3D shape in a 2D sheet of wrapping paper so perfectly that information is safe even if parts of the paper get torn or erased.",
+  "keyNumbers": [
+   {
+    "value": "0.524 to 0.724",
+    "label": "HaPPY code fraction",
+    "context": "The required boundary fraction range for previous HaPPY tensor-network models."
+   },
+   {
+    "value": "0.469 to 0.546",
+    "label": "New code fraction",
+    "context": "The improved narrower boundary fraction range for the 2m=14 hyperbolic tiling code."
+   },
+   {
+    "value": "1/70",
+    "label": "Erasure threshold lower bound",
+    "context": "Lower bound for the erasure threshold of the first new code configuration."
+   },
+   {
+    "value": "1/117",
+    "label": "Erasure threshold lower bound",
+    "context": "Lower bound for the erasure threshold of the second new code configuration."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "AdS/CFT correspondence",
+    "shortDef": "A conjectured relationship between a gravitational theory in anti-de Sitter space and a conformal field theory.",
+    "eli5Def": "A mathematical bridge showing how a 3D gravitational universe can be completely described by a 2D physics puzzle on its boundary.",
+    "wikiTitle": "AdS/CFT correspondence"
+   },
+   {
+    "term": "qudit",
+    "shortDef": "A quantum system with d-dimensional state space, generalizing the binary qubit.",
+    "eli5Def": "A quantum version of a multi-sided die, holding more options than a simple yes-or-no coin flip.",
+    "wikiTitle": "Qudit"
+   },
+   {
+    "term": "graph state",
+    "shortDef": "A special type of multipartite quantum entangled state represented by a mathematical graph.",
+    "eli5Def": "A web of connected quantum particles where each connection ties their fates together through entanglement.",
+    "wikiTitle": "Graph state"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 60
+ }
+}

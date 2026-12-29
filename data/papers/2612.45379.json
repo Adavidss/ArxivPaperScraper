@@ -1,0 +1,67 @@
+{
+ "id": "2612.45379",
+ "version": 1,
+ "title": "Arbitrated quantum digital signature based on a secret sharing protocol",
+ "authors": [
+  {
+   "name": "Hristo Tonchev"
+  },
+  {
+   "name": "Petar Danev"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-28T18:57:34Z",
+ "updated": "2026-12-28T18:57:34Z",
+ "abstract": "In this work we propose a new quantum digital signature protocol based on the quantum secret sharing protocol and Grover's search. We describe the protocol in detail and analyze its security against disavowal and forgery attacks. Our analytical and numerical calculations show that the protocol is secure against both types of attacks for sufficiently long keys.",
+ "comment": "31 pages, 8 figures, 3 tables",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.45379",
+  "pdf": "https://arxiv.org/pdf/2612.45379",
+  "html": "https://arxiv.org/html/2612.45379"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-29T15:20:54.143Z",
+  "hook": "A novel quantum digital signature protocol combines quantum secret sharing and Grover's search for security.",
+  "tldr": [
+   "Proposed a new quantum digital signature protocol utilizing quantum secret sharing and Grover's search.",
+   "Described the protocol architecture and analyzed its theoretical and numerical security.",
+   "Demonstrated via calculations that the protocol successfully resists both disavowal and forgery attacks with long enough keys."
+  ],
+  "whyItMatters": "As classical encryption faces threats from quantum computers, robust quantum-secure digital signatures are vital for secure future communications.",
+  "eli5": "Like adding an unbreakable digital wax seal to a message using quantum physics, ensuring nobody can forge your signature or deny they sent it.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "quantum digital signature",
+    "shortDef": "A cryptographic primitive using quantum mechanics to sign digital messages securely.",
+    "eli5Def": "An unforgeable digital stamp backed by the laws of quantum physics instead of traditional math passwords.",
+    "wikiTitle": "Quantum digital signature"
+   },
+   {
+    "term": "quantum secret sharing",
+    "shortDef": "Distributing a quantum secret among multiple parties so only a combined quorum can reconstruct it.",
+    "eli5Def": "Cutting a secret treasure map into multiple pieces and handing them to different friends so nobody can open the chest alone.",
+    "wikiTitle": "Quantum secret sharing"
+   },
+   {
+    "term": "Grover's search",
+    "shortDef": "A quantum algorithm that provides a quadratic speedup for unstructured search problems.",
+    "eli5Def": "A super-efficient quantum search algorithm that finds a needle in a haystack much faster than a regular computer.",
+    "wikiTitle": "Grover's algorithm"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 40
+ }
+}

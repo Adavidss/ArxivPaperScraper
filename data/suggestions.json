@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T15:20:54.143Z",
+ "generatedAt": "2026-12-30T14:38:56.772Z",
  "suggestions": [
   {
    "name": "Sabre Kais",
@@ -102,27 +102,6 @@
    "paperCount": 4
   },
   {
-   "name": "Jong Yeon Lee",
-   "slug": "jong-yeon-lee",
-   "score": 4,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph",
-    "cond-mat.stat-mech"
-   ],
-   "paperIds": [
-    "2611.26626",
-    "2610.40651",
-    "2610.22357"
-   ],
-   "recentTitles": [
-    "High-temperature Gibbs states are uniformly Markovian and trivial",
-    "Renormalization for Robust Memory without Synchronization"
-   ],
-   "paperCount": 4
-  },
-  {
    "name": "Manas Sajjan",
    "slug": "manas-sajjan",
    "score": 4,
@@ -140,6 +119,26 @@
     "Chiral Torsional Double Wells: Tunneling and Polarizability"
    ],
    "paperCount": 2
+  },
+  {
+   "name": "Xiantao Li",
+   "slug": "xiantao-li",
+   "score": 3,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.47144",
+    "2612.45360",
+    "2610.35824"
+   ],
+   "recentTitles": [
+    "Query-Optimal Simulation of Non-Unitary Dynamics with Noncommuting Transport and Dissipation via Passive Quantum Feedback",
+    "Emergence of Programmable Hydrodynamics from Qubit Decoherence"
+   ],
+   "paperCount": 3
   },
   {
    "name": "Pablo Bermejo",

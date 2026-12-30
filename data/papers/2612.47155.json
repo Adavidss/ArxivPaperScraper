@@ -1,0 +1,91 @@
+{
+ "id": "2612.47155",
+ "version": 1,
+ "title": "Page entanglement without ergodicity: exact results for sparse and multifractal random states",
+ "authors": [
+  {
+   "name": "Giuseppe De Tomasi"
+  },
+  {
+   "name": "Ivan M. Khaymovich"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.dis-nn",
+  "cond-mat.stat-mech",
+  "cond-mat.str-el"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-29T18:47:45Z",
+ "updated": "2026-12-29T18:47:45Z",
+ "abstract": "In this work, we compute the entanglement of random non-ergodic fractal states, extending the results of [Phys. Rev. Lett. 124, 200602 (2020)]. For sparse random pure states, which are random on a support of $N^D$ out of $N$ configurations, and a generic bipartition, $N_A = N^{1/s}$, the state is almost maximally entangled, as Haar-random states, for $D > 1/s$, i.e. as long as its support is larger than the smaller subsystem, while for $D < 1/s$ its entanglement is bounded by the support. For instance, for a bipartition into two halves, $s = 2$, the Rényi entropies are $S_q \\simeq \\log N_A - \\log C_q/(q-1)$ for $D > 1/2$, where $C_q$ are the Catalan numbers, and $S_q \\simeq D \\log N - \\log q!/(q-1)$ for $D < 1/2$. Correspondingly, the entanglement spectrum crosses over from the Marchenko-Pastur law to an exponential distribution, and the von Neumann entropy from the Page value, $\\log N_A - 1/2$, to $\\simeq D \\log N$, up to a constant set by the distribution of the amplitudes. Above the threshold, the entanglement is universal, i.e. independent of the distribution of the amplitudes, so that fractality is invisible to it. We then generalize these results to multifractal states, characterized by a set of fractal dimensions $D_q$, for which the purity interpolates between the Page value and the inverse participation ratio, $\\mathbb{E}\\, I_q \\simeq C_q N_A^{-(q-1)} + \\mathbb{E}\\, \\mathrm{IPR}_q$, with a threshold at $D_q = 1/2$ for the Rényi entropy of order $q$. Finally, we apply our results to the long-time saturation value of the entanglement of multifractal product states evolved by random permutation circuits.",
+ "comment": "14 pages, 10 figures. Comments are welcome",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.47155",
+  "pdf": "https://arxiv.org/pdf/2612.47155",
+  "html": "https://arxiv.org/html/2612.47155"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-30T14:38:56.772Z",
+  "hook": "Sparse random states can be almost maximally entangled even when their support is much smaller than the system.",
+  "tldr": [
+   "Computed the exact entanglement of random non-ergodic fractal states across generic bipartitions.",
+   "Found that sparse random states achieve Page-like maximal entanglement when their support exceeds the subsystem size.",
+   "Generalized results to multifractal states governed by a set of fractal dimensions."
+  ],
+  "whyItMatters": "Entanglement is the core resource driving quantum computing advantages and modern statistical mechanics. Understanding how non-ergodic and fractal states entangle reshapes our fundamental view of quantum chaos.",
+  "eli5": "Imagine trying to share secrets across two groups of locked boxes. Even if the information is only painted onto a tiny fraction of the possible hiding spots, it can still act completely linked and scrambled as long as those spots cover enough ground.",
+  "keyNumbers": [
+   {
+    "value": "124",
+    "label": "PRL Volume",
+    "context": "Reference physical review letters volume for prior related work"
+   },
+   {
+    "value": "200602",
+    "label": "PRL Article ID",
+    "context": "Reference article identifier for prior related work"
+   },
+   {
+    "value": "2020",
+    "label": "Publication Year",
+    "context": "Publication year of the prior related study"
+   },
+   {
+    "value": "2",
+    "label": "Bipartition parameter s",
+    "context": "Parameter value for a system split directly into two halves"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Ergodicity",
+    "shortDef": "A property where a system explores all parts of its available phase space equally over time.",
+    "eli5Def": "Like a bouncing ball that eventually rolls into every single corner of a messy room instead of getting stuck in one spot.",
+    "wikiTitle": "Ergodicity"
+   },
+   {
+    "term": "Entanglement spectrum",
+    "shortDef": "The complete set of eigenvalues derived from the reduced density matrix of a subsystem.",
+    "eli5Def": "A barcode that tells you exactly how deeply linked two separate parts of a quantum system are.",
+    "wikiTitle": "Entanglement entropy"
+   },
+   {
+    "term": "Multifractal states",
+    "shortDef": "Quantum states whose spatial distributions require a spectrum of dimensions to characterize their scaling.",
+    "eli5Def": "Patterns that look equally intricate and patchy no matter how far in or out you zoom.",
+    "wikiTitle": "Multifractal system"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

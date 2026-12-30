@@ -1,0 +1,97 @@
+{
+ "id": "2612.47183",
+ "version": 1,
+ "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian",
+ "authors": [
+  {
+   "name": "Rishabh Bhardwaj"
+  },
+  {
+   "name": "Cianan Conefrey-Shinozaki"
+  },
+  {
+   "name": "Alexander Kunitsa"
+  },
+  {
+   "name": "Diksha Dhawan"
+  },
+  {
+   "name": "Torin F. Stetina"
+  },
+  {
+   "name": "John Golden"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-29T18:59:14Z",
+ "updated": "2026-12-29T18:59:14Z",
+ "abstract": "Quantum algorithms for chemistry have mostly targeted the nonrelativistic Coulomb Hamiltonian, which fails for heavy elements, where strong correlation and spin-orbit coupling require a nonperturbative treatment. The exact two-component (X2C) Hamiltonian captures relativistic effects but breaks $S^2$ and $S_z$ symmetry, requires complex-valued algebra, and reduces two-electron integral symmetry from eightfold to fourfold. These changes heavily penalize classical multireference solvers but add no qubits under standard fermion-to-qubit mappings such as Jordan-Wigner. This favors quantum simulation if compact representations and efficient algorithms keep gate counts low. We generalize block-invariant symmetry shifts (BLISS) and double factorization to complex two-electron integrals that need not be positive semidefinite. We develop signed complex double factorization ($\\mathbb{C}$-XDF) for qubitization and complex compressed double factorization ($\\mathbb{C}$-CDF) for near-integrable Trotterization ($\\mathbb{C}$-PRINT). We also adapt fully and partially randomized Pauli evolution using a novel shared phase-gradient register. Each method absorbs the reduced symmetry at modest constant-factor cost. Using PennyLane's resource-estimation tools, we benchmark these methods for estimating the ground-state energy of the uranium dimer (U$_2$) to chemical accuracy in a classically demanding CAS(12, 52) active space. We find complementary space-time tradeoffs: qubitization minimizes total gate count ($3.30 \\times 10^{10}$ Toffolis, 355 logical qubits), $\\mathbb{C}$-PRINT minimizes qubit count (130 qubits, $1.53 \\times 10^{11}$ Toffolis), and partial randomization minimizes coherent circuit depth (longest circuit $5.02 \\times 10^8$ Toffolis, total $1.58 \\times 10^{11}$, 131 qubits). U$_2$ thus emerges as a classically challenging yet cost-effective benchmark for fault-tolerant quantum computing.",
+ "comment": "28+42 pages, 16 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.47183",
+  "pdf": "https://arxiv.org/pdf/2612.47183",
+  "html": "https://arxiv.org/html/2612.47183"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.47183v1/Figures/u2_cdf_scaled_convergence.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-30T14:38:56.772Z",
+  "hook": "Simulating heavy elements like uranium requires custom quantum algorithms that balance gate counts and qubits.",
+  "tldr": [
+   "Generalized block-invariant symmetry shifts and double factorization to complex two-electron integrals.",
+   "Developed new algorithmic variants including complex double factorization and randomized Pauli evolution.",
+   "Benchmarked methods for the uranium dimer to chemical accuracy using resource-estimation tools."
+  ],
+  "whyItMatters": "Heavy elements have complex relativistic behaviors that standard quantum chemistry tools cannot simulate accurately. This work paves the way for fault-tolerant quantum computers to solve challenging real-world chemistry problems.",
+  "eli5": "Simulating heavy atoms like uranium on a computer is like trying to model a complex dance troupe where everyone moves at nearly the speed of light. Researchers built special mathematical shortcuts so quantum computers can calculate these complex dances without running out of memory or time.",
+  "keyNumbers": [
+   {
+    "value": "3.30 \\times 10^{10}",
+    "label": "Toffoli gates",
+    "context": "Total Toffoli count required by the qubitization method"
+   },
+   {
+    "value": "355",
+    "label": "Logical qubits",
+    "context": "Qubit count used for the qubitization benchmark"
+   },
+   {
+    "value": "130",
+    "label": "Qubits",
+    "context": "Minimum qubit count achieved using the C-PRINT method"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "X2C Hamiltonian",
+    "shortDef": "An equation used to calculate relativistic effects in heavy atoms without losing accuracy.",
+    "eli5Def": "A special physics rulebook that includes Einstein's relativity when dealing with heavy, fast-moving electrons.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Trotterization",
+    "shortDef": "An approximation method that breaks a complex quantum evolution down into smaller, manageable steps.",
+    "eli5Def": "Breaking down a long, complicated movie into a flipbook of individual pictures so a computer can draw it.",
+    "wikiTitle": "Trotter-Kato theorem"
+   },
+   {
+    "term": "CAS active space",
+    "shortDef": "A subset of electrons and orbitals chosen as most important for precise quantum chemical calculations.",
+    "eli5Def": "Focusing only on the most important players on a sports field to make the strategy easier to calculate.",
+    "wikiTitle": "Complete active space"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 60
+ }
+}

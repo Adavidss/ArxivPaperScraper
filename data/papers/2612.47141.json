@@ -1,0 +1,82 @@
+{
+ "id": "2612.47141",
+ "version": 1,
+ "title": "Exact multiplicativity under conjugate pairing: $\\mathsf{QMA}(k)$ parallel repetition, channel norms, and entanglement",
+ "authors": [
+  {
+   "name": "Naixu Guo"
+  },
+  {
+   "name": "Penghui Yao"
+  },
+  {
+   "name": "Haigang Zhou"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.IT"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-29T18:41:10Z",
+ "updated": "2026-12-29T18:41:10Z",
+ "abstract": "When unentangled parties repeat a test or a sender reuses a channel, entangling inputs across copies breaks multiplicativity of acceptance probabilities and additivity of output entropies. Pairing a channel or operator with its complex conjugate yields the strongest known violations, yet we prove that the separable support function $h_{\\mathrm{sep}}$, the maximum separable expectation, is multiplicative across conjugate test pairs. For multipartite tests, this gives weak multiplicativity of $h_{\\mathrm{sep}}$ with sharp exponent $1/2$, optimal threshold repetition, and direct $\\mathsf{QMA}(k)$ amplification without a product test. Via integer output moments and interpolation, we settle Montanaro's question by establishing weak multiplicativity of maximum output Schatten $p$-norms and, equivalently, weak superadditivity of minimum output Rényi entropies for all $1<p\\le\\infty$. On conjugate channel pairs $\\mathcal{N} \\otimes \\overline{\\mathcal{N}}$, minimum output Rényi entropy is additive at integers $p \\ge 2$ and infinity, while at and near $p = 1$ we disprove Hastings' two-letter conjecture with unbounded two-copy violations. Through complex interpolation, paired multiplicativity gives a lower bound on conditional entanglement of multipartite information (CEMI). This resolves Lancien and Winter's conjecture for any number of parties, bounding CEMI below by $1/4$ of the squared trace distance to separable states and separating it from squashed entanglement on antisymmetric states by a factor linear in dimension. Regularizing this bound gives an additive, strongly superadditive measure $B$, non-lockable on bipartite states, between CEMI and half the regularized relative entropy of entanglement. Random real projectors show that half the binary relative entropy gives both the optimal repetition exponent and the exact minimum of these measures at fixed acceptance.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.47141",
+  "pdf": "https://arxiv.org/pdf/2612.47141",
+  "html": "https://arxiv.org/html/2612.47141"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-30T14:38:56.772Z",
+  "hook": "We prove that the separable support function is multiplicative across conjugate test pairs for multipartite tests.",
+  "tldr": [
+   "Investigated multiplicativity properties of acceptance probabilities and channel norms when pairing operators with complex conjugates.",
+   "Used integer output moments and complex interpolation to analyze Schatten p-norms and Rényi entropies.",
+   "Resolved long-standing conjectures by proving weak multiplicativity, disproving Hastings' conjecture, and bounding CEMI."
+  ],
+  "whyItMatters": "Understanding how quantum channels and entanglement behave when combined across multiple copies is fundamental to quantum information theory and cryptography. This paper settles several major open questions regarding channel capacities and quantum proof systems.",
+  "eli5": "Think of sending secret messages through two mirror-image quantum tubes at the same time. This paper figures out exact mathematical rules for how much information or chaos survives the trip when those mirror tubes interact.",
+  "keyNumbers": [
+   {
+    "value": "1/2",
+    "label": "Sharp exponent",
+    "context": "Weak multiplicativity exponent for multipartite tests"
+   },
+   {
+    "value": "1/4",
+    "label": "CEMI lower bound",
+    "context": "Lower bound of conditional entanglement of multipartite information"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Rényi Entropy",
+    "shortDef": "A family of measures used to quantify the diversity, uncertainty, or randomness of a system.",
+    "eli5Def": "A mathematical ruler that measures how messy or unpredictable a group of data or quantum states is.",
+    "wikiTitle": "Rényi entropy"
+   },
+   {
+    "term": "Schatten p-norms",
+    "shortDef": "Matrix norms applied to the singular values of a linear operator.",
+    "eli5Def": "Different ways of measuring the 'size' or 'strength' of a mathematical grid of numbers.",
+    "wikiTitle": "Schatten norm"
+   },
+   {
+    "term": "Multipartite",
+    "shortDef": "Involving three or more separate quantum systems or parties.",
+    "eli5Def": "A game played by three or more people instead of just two.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 75
+ }
+}

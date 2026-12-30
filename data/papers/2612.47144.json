@@ -1,0 +1,80 @@
+{
+ "id": "2612.47144",
+ "version": 1,
+ "title": "Query-Optimal Simulation of Non-Unitary Dynamics with Noncommuting Transport and Dissipation via Passive Quantum Feedback",
+ "authors": [
+  {
+   "name": "Xiantao Li"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-29T18:42:59Z",
+ "updated": "2026-12-29T18:42:59Z",
+ "abstract": "Real-time evolution $e^{-iHT}$ and imaginary-time evolution $e^{-KT}$ each admit efficient quantum algorithms. Can a single circuit simulate $e^{-(iH+K)T}$ while retaining their individual query complexities when $H$ and $K$ do not commute? Low and Somma [arXiv:2508.19238] posed whether a linear combination of Hamiltonian simulations can achieve a square-root dependence on the dissipation scale given square-root access to $K$. Using passive quantum feedback, we attain their proposed query bound and sharpen its precision dependence, even for time-dependent generators. For Hermitian $H(t)$ with $\\|H(t)\\|\\leα$ and $0\\preceq K(t)\\preceqβI$, we block encode the propagator of $-iH(t)-K(t)$ with unit normalization and error $\\varepsilon$. At fixed accuracy, our circuit uses $O(1+αT)$ queries to $H/α$ and $O(1+\\sqrt{βT})$ queries to $I-K/β$ or $C/\\sqrtβ$ with $K=C^\\dagger C$. Both bounds are individually optimal for scales of at least one. For standard advection-diffusion discretizations, both costs grow at most linearly with the inverse mesh spacing. We also prove the bounded polynomial approximation degree $Θ(βT\\log(1/\\varepsilon))$ predicted by Low and Somma, establishing the optimal total query complexity $Θ(αT+βT\\log(1/\\varepsilon))$ for ordinary $K/β$ access at normalization two when $βT\\ge1$. Finally, for coupling to a sector with prescribed decay $Γ=γI$, we characterize the crossover between coherent and dissipative query costs.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.47144",
+  "pdf": "https://arxiv.org/pdf/2612.47144",
+  "html": "https://arxiv.org/html/2612.47144"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-30T14:38:56.772Z",
+  "hook": "We achieve query-optimal simulation for noncommuting transport and dissipation using passive quantum feedback.",
+  "tldr": [
+   "Simulated the combined real-time and imaginary-time quantum evolution of noncommuting generators $H$ and $K$.",
+   "Used passive quantum feedback and block encoding to match proposed query bounds and sharpen precision dependence.",
+   "Proved optimal query complexity bounds for $H$ and $K$ along with linear cost growth for advection-diffusion discretizations."
+  ],
+  "whyItMatters": "Simulating open quantum systems with both movement and energy loss is notoriously difficult. This work provides the most efficient possible quantum circuits for the task, paving the way for better simulations in physics and chemistry.",
+  "eli5": "Imagine trying to predict a spinning top that is both moving across a table and slowing down due to friction. Because the motion and the friction fight each other in a complex way, it is hard to calculate. This paper figures out the absolute fastest way for a quantum computer to simulate that mixed chaos.",
+  "keyNumbers": [
+   {
+    "value": "O(1+αT)",
+    "label": "H/α queries",
+    "context": "Circuit query cost for Hermitian generator H(t)"
+   },
+   {
+    "value": "O(1+\\sqrt{βT})",
+    "label": "I-K/β queries",
+    "context": "Circuit query cost for dissipation operator K"
+   },
+   {
+    "value": "Θ(αT+βT\\log(1/\\varepsilon))",
+    "label": "Total query complexity",
+    "context": "Optimal total query complexity for ordinary K/beta access"
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Dissipation",
+    "shortDef": "The loss of energy or coherence from a quantum system to its environment.",
+    "eli5Def": "Like a hot cup of coffee losing its heat to the room over time.",
+    "wikiTitle": "Dissipation"
+   },
+   {
+    "term": "Block Encoding",
+    "shortDef": "A mathematical technique to embed a non-unitary matrix inside a larger unitary matrix.",
+    "eli5Def": "Hiding a messy, shrinking puzzle piece inside a clean, perfect larger puzzle.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Advection-Diffusion",
+    "shortDef": "Equations describing how physical quantities are transported and spread out by a fluid.",
+    "eli5Def": "Like dropping a drop of food coloring into a flowing river and watching it drift and blur.",
+    "wikiTitle": "Advection–diffusion equation"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

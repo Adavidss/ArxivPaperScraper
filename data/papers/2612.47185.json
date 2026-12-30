@@ -1,0 +1,78 @@
+{
+ "id": "2612.47185",
+ "version": 1,
+ "title": "Bound states and non-Hermitian skin effects on ordinary lattice defects",
+ "authors": [
+  {
+   "name": "Aiden J. Mains"
+  },
+  {
+   "name": "Jiaxin Zhong"
+  },
+  {
+   "name": "Yun Jing"
+  },
+  {
+   "name": "Bitan Roy"
+  }
+ ],
+ "categories": [
+  "cond-mat.mes-hall",
+  "cond-mat.dis-nn",
+  "cond-mat.mtrl-sci",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.mes-hall",
+ "published": "2026-12-29T18:59:33Z",
+ "updated": "2026-12-29T18:59:33Z",
+ "abstract": "Crystalline defects are ubiquitous in real materials. Yet their role in non-Hermitian (NH) systems remains largely unexplored. Here, combining theoretical analysis with acoustic lattice-based experiments, we showcase that ordinary lattice defects can host both topological bound states and NH skin effects. We investigate five common defect configurations, namely vacancies, Schottky pairs, substitutions, interstitials, and Frenkel pairs, and uncover a remarkable localization phenomenon: the entire spectrum can accumulate around a defect, even under periodic boundary conditions. Beyond the conventional directional (asymmetric) NH skin effect, we reveal an unconventional symmetric variant in which spectral weight accumulates around defects without a preferred spatial direction. Fascinatingly, such phenomena persist even when topological bound states are absent, highlighting the distinct origins of defect-bound states and NH skin accumulation. We experimentally validate these predictions using programmable NH acoustic lattices, demonstrating the characteristic spectral rearrangements and spatial localization patterns across all five defect configurations. Our findings establish ordinary lattice defects as versatile localization centers in NH systems and open avenues for exploring NH phenomena in experimentally accessible platforms.",
+ "comment": "23 Pages and 18 Figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.47185",
+  "pdf": "https://arxiv.org/pdf/2612.47185",
+  "html": "https://arxiv.org/html/2612.47185"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.47185v1/square_nh.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-30T14:38:56.772Z",
+  "hook": "Ordinary lattice defects can accumulate entire quantum and wave spectra, creating a new non-Hermitian skin effect.",
+  "tldr": [
+   "Investigated five common defect configurations, including vacancies, Schottky pairs, substitutions, interstitials, and Frenkel pairs.",
+   "Combined theoretical analysis with experiments using programmable non-Hermitian acoustic lattices.",
+   "Uncovered a symmetric skin effect where spectral weight accumulates around defects without a preferred spatial direction."
+  ],
+  "whyItMatters": "Crystalline defects are unavoidable in real-world materials. Understanding how they trap wave spectra in non-Hermitian systems opens up new ways to control waves and design advanced materials.",
+  "eli5": "Imagine a guitar string that usually vibrates evenly all over, but if you put tiny flaws or knots in it, all the sound energy gets sucked and trapped right around those flaws. This paper shows that wave systems can trap energy at ordinary defects in completely unexpected directions.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Non-Hermitian systems",
+    "shortDef": "Physical systems that can gain or lose energy with their environment, often showing unusual wave behavior.",
+    "eli5Def": "Like a game where players can magically gain or lose points constantly, breaking the usual rules of balance.",
+    "wikiTitle": "Non-Hermitian quantum mechanics"
+   },
+   {
+    "term": "Schottky pairs",
+    "shortDef": "A type of crystal defect consisting of a pair of missing positive and negative ions.",
+    "eli5Def": "A missing pair of puzzle pieces in a repeating grid that leaves empty spots behind.",
+    "wikiTitle": "Schottky defect"
+   },
+   {
+    "term": "Frenkel pairs",
+    "shortDef": "Defects where an atom leaves its normal spot and squeezes into an empty space nearby.",
+    "eli5Def": "When someone stands up from their assigned chair in a classroom and sits on the floor instead, leaving two adjacent spots messed up.",
+    "wikiTitle": "Frenkel defect"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

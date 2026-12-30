@@ -1,85 +1,5 @@
 {
  "processed": {
-  "2610.21841": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-16"
-  },
-  "2610.22367": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-16"
-  },
-  "2610.22357": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-16"
-  },
-  "2610.22318": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-16"
-  },
-  "2610.22315": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-16"
-  },
-  "2610.22308": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-16"
-  },
-  "2610.22284": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-16"
-  },
-  "2610.22275": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-17"
-  },
-  "2610.22223": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-17"
-  },
-  "2610.22220": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-17"
-  },
-  "2610.22207": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-17"
-  },
-  "2610.22205": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-17"
-  },
-  "2610.22199": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-17"
-  },
-  "2610.22190": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-18"
-  },
-  "2610.22145": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-18"
-  },
-  "2610.22134": {
-   "version": 1,
-   "summarizedVersion": 1,
-   "firstSeen": "2026-10-18"
-  },
   "2610.23840": {
    "version": 1,
    "summarizedVersion": 1,
@@ -1989,13 +1909,43 @@
    "version": 1,
    "summarizedVersion": 1,
    "firstSeen": "2026-12-29"
+  },
+  "2612.47185": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-30"
+  },
+  "2612.47183": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-30"
+  },
+  "2612.47182": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-30"
+  },
+  "2612.47155": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-30"
+  },
+  "2612.47144": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-30"
+  },
+  "2612.47141": {
+   "version": 1,
+   "summarizedVersion": 1,
+   "firstSeen": "2026-12-30"
   }
  },
  "retryQueue": [],
  "lastRun": {
-  "at": "2026-12-29T15:20:54.143Z",
-  "geminiCalls": 8,
-  "newPapers": 7,
+  "at": "2026-12-30T14:38:56.772Z",
+  "geminiCalls": 10,
+  "newPapers": 6,
   "quotaExhausted": false
  }
 }

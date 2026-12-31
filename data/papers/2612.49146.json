@@ -1,0 +1,84 @@
+{
+ "id": "2612.49146",
+ "version": 1,
+ "title": "Agentic exploration of topological quantum matter",
+ "authors": [
+  {
+   "name": "Qicheng Tang"
+  },
+  {
+   "name": "Liangdong Hu"
+  },
+  {
+   "name": "Naixu Guo"
+  },
+  {
+   "name": "Wei Zhu"
+  },
+  {
+   "name": "Jiaqi Cai"
+  }
+ ],
+ "categories": [
+  "cond-mat.str-el",
+  "math-ph",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.str-el",
+ "published": "2026-12-30T18:57:32Z",
+ "updated": "2026-12-30T18:57:32Z",
+ "abstract": "Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such categories systematically and identifying microscopic interactions that realize a target topological order remain challenging. Here, we couple large language model agents with rule-based verification and numerical investigation to guide method development and candidate construction. We demonstrate the power of this system via several breakthroughs in topological quantum matter. In category research, we resolve an open categorification problem and derive the associated topological orders, in which every non-Abelian anyon type supports qutrit encoding for universal quantum computing by braiding. In lattice research, we address the long-standing challenge of realizing pure chiral Fibonacci topological order with short-range spin interactions. In particular, we identify a candidate realization in a bilayer spin model, supported by finite-size numerical evidence. Our work demonstrates how agentic exploration can advance discovery in topological quantum matter and illustrates a framework for investigating open-ended scientific problems.",
+ "comment": "46 pages, 5 figures, 2 tables, including Methods and Supplementary Information. Comments are welcome",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.49146",
+  "pdf": "https://arxiv.org/pdf/2612.49146",
+  "html": "https://arxiv.org/html/2612.49146"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-31T14:49:45.944Z",
+  "hook": "AI agents crack open-ended challenges in topological matter, finding a candidate bilayer model for chiral anyons.",
+  "tldr": [
+   "Created an LLM-agent framework coupled to rule-based verification and numerical tools to solve topological quantum problems.",
+   "Discovered a new tensor category where non-Abelian anyons encode qutrits for universal braiding quantum computation.",
+   "Identified a bilayer spin model that provides the first candidate realization of pure chiral Fibonacci topological order."
+  ],
+  "whyItMatters": "It demonstrates that autonomous LLM agents can crack longstanding physics open problems, pinpointing physical models needed to build topological quantum computers.",
+  "eli5": "Scientists teamed up smart AI programs with math checkers to design exotic quantum particles called anyons. The AI successfully solved an unsolved math puzzle and designed a realistic magnet blueprint that could help build error-free quantum computers.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Anyon",
+    "shortDef": "A quasi-particle in 2D systems with braiding statistics that are neither pure bosons nor fermions.",
+    "eli5Def": "A strange particle in two dimensions that remembers the exact paths other particles take around it.",
+    "wikiTitle": "Anyon"
+   },
+   {
+    "term": "Fibonacci topological order",
+    "shortDef": "A non-Abelian topological phase whose anyons enable universal quantum computation by braiding alone.",
+    "eli5Def": "A special state of matter hosting particles whose weaving patterns can perform any quantum calculation.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Tensor category",
+    "shortDef": "A rigorous algebraic framework governing the fusion and braiding rules of anyonic topological charges.",
+    "eli5Def": "A math rulebook that describes how quantum particles combine and swap places.",
+    "wikiTitle": "Monoidal category"
+   },
+   {
+    "term": "Categorification",
+    "shortDef": "The process of replacing set-theoretic mathematical structures with category-theoretic analogues.",
+    "eli5Def": "Upgrading simpler mathematical numbers and equations into rich networks of objects and rules.",
+    "wikiTitle": "Categorification"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

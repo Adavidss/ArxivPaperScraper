@@ -1,0 +1,85 @@
+{
+ "id": "2612.49158",
+ "version": 1,
+ "title": "Azimuthal Hanbury Brown--Twiss effect",
+ "authors": [
+  {
+   "name": "Panagiotis S. Karavelas"
+  },
+  {
+   "name": "Alexandros Spiliotis"
+  },
+  {
+   "name": "Jacob Ngaha"
+  },
+  {
+   "name": "Daniel E. Salazar"
+  },
+  {
+   "name": "Natalia Armaou"
+  },
+  {
+   "name": "Pavlos G. Savvidis"
+  },
+  {
+   "name": "Fabrice P. Laussy"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "physics.optics"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-30T18:59:53Z",
+ "updated": "2026-12-30T18:59:53Z",
+ "abstract": "We provide a comprehensive description of the founding effect of quantum optics---the Hanbury Brown--Twiss (HBT) effect of photon bunching from thermal light---in terms of a coalition of statistical confounders, as opposed to the textbook picture of bosonic correlations. Relying on the rich topology of vortices, we do so for the particular case of angular correlations of photons detected on the rim of a donut produced by admixing optical vortices of varying orbital angular momentum. This leads us to express the Azimuthal HBT (AHBT) as a product of its Harsanyi dividends, i.e., identifying synergies in correlations played as a cooperative but classical game.",
+ "comment": "9 pages (with End Matter)",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.49158",
+  "pdf": "https://arxiv.org/pdf/2612.49158",
+  "html": "https://arxiv.org/html/2612.49158"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.49158v1/fig1.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-31T14:49:45.944Z",
+  "hook": "Quantum optics' founding photon-bunching effect can be recast as a classical cooperative game.",
+  "tldr": [
+   "Reexamined the Hanbury Brown-Twiss effect using optical vortices instead of the standard bosonic correlation picture.",
+   "Measured angular photon correlations on a donut beam rim and mapped them to Harsanyi dividends from game theory.",
+   "Showed the azimuthal HBT effect emerges from a coalition of classical statistical confounders with game-theoretic synergies."
+  ],
+  "whyItMatters": "It challenges the standard quantum textbook dogma by demonstrating that iconic photon-bunching signatures can be understood via classical statistical coalitions.",
+  "eli5": "Normally, physicists say light particles clump together due to strict quantum rules. Here, researchers show that swirling light behaves like players teaming up in a game, clumping together using classical cooperation rules instead.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Hanbury Brown–Twiss effect",
+    "shortDef": "A photon correlation phenomenon where thermal light particles arrive bunched together in detectors.",
+    "eli5Def": "A famous experiment showing that particles of chaotic light like to hit detectors in pairs rather than one by one.",
+    "wikiTitle": "Hanbury Brown and Twiss effect"
+   },
+   {
+    "term": "Optical vortex",
+    "shortDef": "A light beam carrying orbital angular momentum characterized by a central phase singularity.",
+    "eli5Def": "A beam of light that twists like a corkscrew around a dark hole in the middle.",
+    "wikiTitle": "Optical vortex"
+   },
+   {
+    "term": "Harsanyi dividend",
+    "shortDef": "A cooperative game theory value representing the unique synergy contributed by a specific coalition.",
+    "eli5Def": "A math score that shows exactly how much extra value a team produces beyond what the individual players could do alone.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

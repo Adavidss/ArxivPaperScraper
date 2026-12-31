@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T14:38:56.772Z",
+ "generatedAt": "2026-12-31T14:49:45.944Z",
  "suggestions": [
   {
    "name": "Sabre Kais",
@@ -82,26 +82,6 @@
    "paperCount": 1
   },
   {
-   "name": "Susanne F. Yelin",
-   "slug": "susanne-f-yelin",
-   "score": 4,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2612.35481",
-    "2611.26447",
-    "2610.37665"
-   ],
-   "recentTitles": [
-    "Super- to Subradiance - Catch and Release in a Programmable Atomic Array",
-    "Scaling classical hardware for accurate real-time quantum error correction"
-   ],
-   "paperCount": 4
-  },
-  {
    "name": "Manas Sajjan",
    "slug": "manas-sajjan",
    "score": 4,
@@ -119,6 +99,27 @@
     "Chiral Torsional Double Wells: Tunneling and Polarizability"
    ],
    "paperCount": 2
+  },
+  {
+   "name": "Naixu Guo",
+   "slug": "naixu-guo",
+   "score": 3,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "cond-mat.str-el",
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.49146",
+    "2612.47141",
+    "2612.15446"
+   ],
+   "recentTitles": [
+    "Agentic exploration of topological quantum matter",
+    "Exact multiplicativity under conjugate pairing: $\\mathsf{QMA}(k)$ parallel repetition, channel norms, and entanglement"
+   ],
+   "paperCount": 3
   },
   {
    "name": "Xiantao Li",
@@ -161,6 +162,26 @@
    "paperCount": 3
   },
   {
+   "name": "Susanne F. Yelin",
+   "slug": "susanne-f-yelin",
+   "score": 3,
+   "coAuthoredWith": [],
+   "viaKeywords": [],
+   "viaCategories": [
+    "quant-ph"
+   ],
+   "paperIds": [
+    "2612.35481",
+    "2611.26447",
+    "2610.37665"
+   ],
+   "recentTitles": [
+    "Super- to Subradiance - Catch and Release in a Programmable Atomic Array",
+    "Scaling classical hardware for accurate real-time quantum error correction"
+   ],
+   "paperCount": 3
+  },
+  {
    "name": "Wonyong Chung",
    "slug": "wonyong-chung",
    "score": 3,
@@ -178,26 +199,6 @@
    "recentTitles": [
     "Quantum phase-space lithography",
     "Squeezing and upconversion with adiabatic guiding-center control"
-   ],
-   "paperCount": 3
-  },
-  {
-   "name": "Huangjun Zhu",
-   "slug": "huangjun-zhu",
-   "score": 3,
-   "coAuthoredWith": [],
-   "viaKeywords": [],
-   "viaCategories": [
-    "quant-ph"
-   ],
-   "paperIds": [
-    "2612.17315",
-    "2611.17288",
-    "2611.17281"
-   ],
-   "recentTitles": [
-    "Optimal Verification of Graph States with Minimal Measurement Settings",
-    "Sharp Uniform Fisher Information Bounds from Projective Designs"
    ],
    "paperCount": 3
   }

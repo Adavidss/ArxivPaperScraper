@@ -1,0 +1,72 @@
+{
+ "id": "2612.49127",
+ "version": 1,
+ "title": "When Do Topological $\\mathbb Z_N$ CSS Codes Decompose into Toric Codes?",
+ "authors": [
+  {
+   "name": "Hao Song"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cond-mat.str-el",
+  "math-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-30T18:53:43Z",
+ "updated": "2026-12-30T18:53:43Z",
+ "abstract": "Under what conditions can a finite-depth local unitary (FDLU) circuit convert a translation-invariant topological Calderbank-Shor-Steane (CSS) code on cyclic $\\mathbb Z_N$ qudits into decoupled toric codes? We prove that whenever a stable decomposition exists, one can be chosen in which all circuit rounds and all toric factors preserve translations after a common finite coarse graining. Neither the original circuit nor the toric factors need be periodic. Such a decomposition exists if and only if every excitation layer in one Pauli sector is finite. A prescribed unit cell admits a translation-preserving decomposition precisely when its translations fix every excitation type and the integral excitation profile in one sector splits. We test this condition by comparing logical groups on two tori. Once translations fix all excitation types, we also determine the minimum universal cell volume for every $N$. More generally, matching integral profiles in one sector suffice for stable translation-invariant FDLU equivalence via on-site basis permutations and local modular additions. Yet the converse fails: a translation-preserving FDLU connects two six-dimensional qubit codes whose integral profiles differ even when both sectors are combined.",
+ "comment": "7+31 pages, 2 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.49127",
+  "pdf": "https://arxiv.org/pdf/2612.49127",
+  "html": "https://arxiv.org/html/2612.49127"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2026-12-31T14:49:45.944Z",
+  "hook": "A finite-depth local circuit can untangle topological CSS codes into decoupled toric codes under precise conditions.",
+  "tldr": [
+   "Investigated when topological CSS codes on cyclic qudits can be decomposed into decoupled toric codes via local circuits.",
+   "Proved a stable decomposition exists if and only if every excitation layer in one Pauli sector is finite.",
+   "Demonstrated matching integral profiles suffice for translation-invariant equivalence, though the converse fails in 6D qubit codes."
+  ],
+  "whyItMatters": "Understanding when complex topological quantum error-correcting codes reduce to standard toric codes helps physicists classify exotic phases of matter and design simpler quantum hardware.",
+  "eli5": "Imagine a complicated, tangled knot of quantum data. The author discovered exact mathematical rules for when this knot can be untangled into simple, parallel loops using only nearby, step-by-step moves.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "CSS code (Calderbank-Shor-Steane code)",
+    "shortDef": "A quantum error-correcting code constructed from two classical linear codes separating bit-flip and phase-flip errors.",
+    "eli5Def": "A quantum code that guards data by handling bit flips and phase flips as separate, tidy tasks.",
+    "wikiTitle": "CSS code"
+   },
+   {
+    "term": "Toric code",
+    "shortDef": "A foundational topological quantum error-correcting code defined on a 2D torus lattice.",
+    "eli5Def": "A simple grid-shaped quantum code that stores information non-locally across a surface like the skin of a donut.",
+    "wikiTitle": "Toric code"
+   },
+   {
+    "term": "FDLU (Finite-Depth Local Unitary)",
+    "shortDef": "A quantum circuit built from a constant number of layers of short-range interacting gates.",
+    "eli5Def": "A short, fast recipe of quantum operations where neighboring particles only interact with their immediate neighbors.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Qudit",
+    "shortDef": "A unit of quantum information existing in a d-dimensional Hilbert space (generalizing a 2-level qubit).",
+    "eli5Def": "A quantum switch with more than two positions, unlike a binary qubit which only has two.",
+    "wikiTitle": "Qudit"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 60
+ }
+}

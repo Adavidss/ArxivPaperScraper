@@ -1,0 +1,96 @@
+{
+ "id": "2612.51182",
+ "version": 1,
+ "title": "Asymptotically optimal sequential unitary transposition",
+ "authors": [
+  {
+   "name": "Dmitry Grinko"
+  },
+  {
+   "name": "Seiseki Akibue"
+  },
+  {
+   "name": "Michał Studziński"
+  },
+  {
+   "name": "Satoshi Yoshida"
+  },
+  {
+   "name": "Mio Murao"
+  },
+  {
+   "name": "Maris Ozols"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-31T18:57:09Z",
+ "updated": "2026-12-31T18:57:09Z",
+ "abstract": "How many forward queries to an unknown $d$-dimensional unitary are needed to implement its transpose? We prove that exact deterministic transposition requires $(1/4+o(1))d\\ln d$ sequential queries. Resetting all auxiliary registers raises the minimum to $(1/2+o(1))d\\ln d$. Every fixed positive Haar-average entanglement fidelity has the same leading cost as exact transposition. And with a fixed fraction fewer queries, the optimal fidelity decays polynomially in $d$. We express the optimal fidelity after $n$ queries as a maximum over probability flows on Bratteli diagram.",
+ "comment": "26 pages, 5 figures, 1 table. Exact certificates, Python verification scripts and a table of query counts are included as ancillary files",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.51182",
+  "pdf": "https://arxiv.org/pdf/2612.51182",
+  "html": "https://arxiv.org/html/2612.51182"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2027-01-01T15:16:26.210Z",
+  "hook": "Transposing an unknown d-dimensional quantum gate strictly requires (1/4 + o(1)) d ln d sequential queries.",
+  "tldr": [
+   "Determined the exact asymptotic query complexity needed to sequentially transpose an unknown unitary quantum operation.",
+   "Mapped the transposition protocol's maximum entanglement fidelity to optimal probability flows over Bratteli diagrams.",
+   "Proved deterministic transposition requires ~(1/4) d ln d queries, doubling to ~(1/2) d ln d if auxiliary registers are reset."
+  ],
+  "whyItMatters": "Inverting or transposing unknown quantum operations is fundamentally constrained by quantum physics; establishing exact query bounds reveals the absolute physical limits of quantum control and algorithm compilation.",
+  "eli5": "Imagine having a mystery black box that scrambles data in a certain way, and you want to build a new box that plays the sequence in reverse. This work mathematically proves the exact minimum number of times you must test the black box before you can perfectly flip it around.",
+  "keyNumbers": [
+   {
+    "value": "(1/4+o(1))d ln d",
+    "label": "Queries for exact transposition",
+    "context": "Sequential queries to an unknown d-dimensional unitary needed for deterministic transposition."
+   },
+   {
+    "value": "(1/2+o(1))d ln d",
+    "label": "Queries with reset ancillas",
+    "context": "Sequential queries required if all auxiliary quantum registers must be reset after use."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Unitary transposition",
+    "shortDef": "Applying the mathematical transpose of an unknown unitary matrix to a quantum state.",
+    "eli5Def": "Taking an unknown quantum operation and flipping its rules backwards.",
+    "wikiTitle": "Unitary operator"
+   },
+   {
+    "term": "Entanglement fidelity",
+    "shortDef": "A metric quantifying how accurately an operation preserves entanglement when acting on a quantum system.",
+    "eli5Def": "A score from 0 to 1 measuring how faithfully a quantum operation keeps two linked particles coordinated.",
+    "wikiTitle": "Fidelity of quantum states"
+   },
+   {
+    "term": "Bratteli diagram",
+    "shortDef": "An infinite graded directed graph used in operator algebra to represent sequences of finite-dimensional algebras.",
+    "eli5Def": "A branching flowchart used by mathematicians to track transformations across multiple steps.",
+    "wikiTitle": "Bratteli diagram"
+   },
+   {
+    "term": "Auxiliary registers",
+    "shortDef": "Extra helper qubits or qudits used temporarily to assist in implementing a quantum process.",
+    "eli5Def": "Scratchpad memory used to do intermediate math before reaching the final answer.",
+    "wikiTitle": "Ancilla bit"
+   }
+  ],
+  "difficulty": 5,
+  "readSeconds": 55
+ }
+}

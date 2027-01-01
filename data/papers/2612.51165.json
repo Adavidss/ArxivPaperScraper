@@ -1,0 +1,81 @@
+{
+ "id": "2612.51165",
+ "version": 1,
+ "title": "Activation of Network Steering for Two Qubits",
+ "authors": [
+  {
+   "name": "Samihr Hermes"
+  },
+  {
+   "name": "Ha Eum Kim"
+  },
+  {
+   "name": "Eric Chitambar"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-31T18:54:03Z",
+ "updated": "2026-12-31T18:54:03Z",
+ "abstract": "Quantum steering is a nonlocal effect that has recently been studied in networks with multiple entanglement sources. Interestingly, it is possible for the joint network state to be steered using source states that are unsteerable themselves, an effect known as activation of network steering. In this work, we show that network steering activation is possible even for the simplest case of two-qubit states. The canonical example is the isotropic state $w(v)$ which is unsteerable for visibility $v\\leq 1/2$, and yet we find that $w(v_1)\\otimes w(v_2)$ is network steerable whenever $v_{1}v_{2}\\leq (0.477)^2$. This provides the first robust example of network steering activation without entanglement swapping, demonstrating that the two are qualitatively distinct quantum phenomena.",
+ "comment": null,
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.51165",
+  "pdf": "https://arxiv.org/pdf/2612.51165",
+  "html": "https://arxiv.org/html/2612.51165"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2027-01-01T15:16:26.210Z",
+  "hook": "Two unsteerable qubit pairs can combine in a network to unlock quantum steering without entanglement swapping.",
+  "tldr": [
+   "Tested whether unsteerable two-qubit quantum states can unlock steering when combined in a network.",
+   "Analyzed tensor products of isotropic states across network configurations without using entanglement swapping.",
+   "Proved network steering activates when v₁v₂ ≤ (0.477)², showing activation is distinct from entanglement swapping."
+  ],
+  "whyItMatters": "It proves that seemingly useless quantum connections can team up to enable secure quantum coordination, even without the complex teleportation-like steps previously thought necessary.",
+  "eli5": "Imagine two walkie-talkie pairs that are too fuzzy on their own to prove they are quantum-linked. If you connect them together in a small network, their combined signals suddenly reveal clear, unmistakable quantum teamwork.",
+  "keyNumbers": [
+   {
+    "value": "1/2",
+    "label": "unsteerability threshold",
+    "context": "Visibility threshold v below which an individual isotropic state w(v) is unsteerable."
+   },
+   {
+    "value": "(0.477)^2",
+    "label": "activation bound",
+    "context": "Product threshold v₁v₂ below which w(v₁)⊗w(v₂) becomes network steerable."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Quantum steering",
+    "shortDef": "Nonlocal correlation where measuring one quantum particle directly alters the state of another.",
+    "eli5Def": "A quantum trick where measuring your particle immediately shapes your friend's particle in a way classical physics cannot mimic.",
+    "wikiTitle": "Quantum steering"
+   },
+   {
+    "term": "Entanglement swapping",
+    "shortDef": "Entangling two particles that never interacted by measuring intermediate entangled partners.",
+    "eli5Def": "Connecting two strangers through a mutual friend's measurement so the strangers become quantum partners.",
+    "wikiTitle": "Quantum teleportation"
+   },
+   {
+    "term": "Isotropic state",
+    "shortDef": "A mixed quantum state invariant under identical local unitary rotations on both subsystems.",
+    "eli5Def": "A noisy pair of qubits that looks the exact same no matter which direction you rotate both sides.",
+    "wikiTitle": null
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 55
+ }
+}

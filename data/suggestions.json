@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-31T14:49:45.944Z",
+ "generatedAt": "2027-01-01T15:16:26.210Z",
  "suggestions": [
   {
    "name": "Sabre Kais",
    "slug": "sabre-kais",
-   "score": 10,
+   "score": 12,
    "coAuthoredWith": [],
    "viaKeywords": [
     "SABRE"
    ],
    "viaCategories": [],
    "paperIds": [
+    "2612.49591",
     "2612.44489",
-    "2611.39649",
-    "2611.19049"
+    "2611.39649"
    ],
    "recentTitles": [
-    "Hidden structure of decoherence fluctuations in superconducting qubits",
-    "Physical Response and Predictive Information in Quantum Approximate Optimization"
+    "Photonic Quantum Computing: Architectures, Error Correction and Applications",
+    "Hidden structure of decoherence fluctuations in superconducting qubits"
    ],
-   "paperCount": 5
+   "paperCount": 6
   },
   {
    "name": "M. Cerezo",

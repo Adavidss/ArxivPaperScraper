@@ -1,0 +1,81 @@
+{
+ "id": "2612.51143",
+ "version": 1,
+ "title": "A Zero-Sum Characterization of Conference Key Distillation from Stabilizer Codes",
+ "authors": [
+  {
+   "name": "Daniel Alabi"
+  },
+  {
+   "name": "Lav R. Varshney"
+  }
+ ],
+ "categories": [
+  "quant-ph",
+  "cs.CR",
+  "cs.IT"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-31T18:50:20Z",
+ "updated": "2026-12-31T18:50:20Z",
+ "abstract": "We connect conference key distillation from stabilizer codes to zero-sum combinatorics, resolving two conjectures of Makuta, Kuzaka, and Augusiak on genuinely entangled stabilizer subspaces. For normalized projectors of pure distance-two quantum maximum distance separable (MDS) stabilizer codes of prime local dimension, we characterize positive conference key capacity through zero-sum subsets and construct an explicit local Greenberger--Horne--Zeilinger (GHZ) distillation protocol. We derive a sharp existence threshold and show that neither code parameters nor subsystem entropies determine key distillability. For products of such sources, we derive an exact activation criterion and achievable rates governed by commutation rank, with deterministic GHZ extraction in the full-rank case. Remarkably, three sources with zero individual and pairwise key capacity jointly yield a perfect qutrit GHZ state.",
+ "comment": "6 pages, 1 figure",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.51143",
+  "pdf": "https://arxiv.org/pdf/2612.51143",
+  "html": "https://arxiv.org/html/2612.51143"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2027-01-01T15:16:26.210Z",
+  "hook": "Three quantum sources with zero individual or pairwise secret-key capacity combine to yield a perfect qutrit GHZ state.",
+  "tldr": [
+   "Connected multipartite secret key distillation from stabilizer quantum codes to zero-sum combinatorics.",
+   "Formulated key capacity criteria and local distillation protocols for pure distance-two quantum MDS codes.",
+   "Proved an exact activation rule based on commutation rank, finding three zero-key states jointly yield a qutrit GHZ state."
+  ],
+  "whyItMatters": "It establishes mathematical foundations for multi-user quantum cryptography, revealing extreme network synergies where completely insecure links unite to create perfectly secure keys.",
+  "eli5": "Imagine three secret channels that are entirely useless alone or in pairs for sending secret codes. If all three work together, their combined noise cancels out completely, handing everyone an unbreakable shared password.",
+  "keyNumbers": [
+   {
+    "value": "3",
+    "label": "sources combined",
+    "context": "Number of zero-capacity quantum sources that jointly yield a perfect qutrit GHZ state."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Conference key distillation",
+    "shortDef": "Extracting a shared, secret cryptographic key among three or more parties using quantum states.",
+    "eli5Def": "Creating a single, perfectly private shared password among a whole group of people using quantum links.",
+    "wikiTitle": "Quantum key distribution"
+   },
+   {
+    "term": "Stabilizer code",
+    "shortDef": "A quantum error-correcting code defined as the simultaneous +1 eigenspace of an abelian Pauli subgroup.",
+    "eli5Def": "A structured way to protect delicate quantum data by checking a set of simple quantum parity rules.",
+    "wikiTitle": "Stabilizer code"
+   },
+   {
+    "term": "GHZ state",
+    "shortDef": "A maximally entangled quantum state involving three or more subsystems.",
+    "eli5Def": "A special team of three or more quantum particles that are all interconnected in the strongest possible way.",
+    "wikiTitle": "Greenberger–Horne–Zeilinger state"
+   },
+   {
+    "term": "Qutrit",
+    "shortDef": "A three-level quantum system, generalizing the two-level qubit.",
+    "eli5Def": "A quantum bit that has three possible basic states instead of just two.",
+    "wikiTitle": "Qutrit"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 60
+ }
+}

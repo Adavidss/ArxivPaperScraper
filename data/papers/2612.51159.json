@@ -1,0 +1,75 @@
+{
+ "id": "2612.51159",
+ "version": 1,
+ "title": "Nonclassicality and noise-induced coherences in coordinate-resolved vibronic motion",
+ "authors": [
+  {
+   "name": "Farhan T. Chowdhury"
+  },
+  {
+   "name": "Amro Dodin"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-31T18:52:53Z",
+ "updated": "2026-12-31T18:52:53Z",
+ "abstract": "Noise-induced coherences (NICs) represent departures from classical kinetics between energy eigenstates, but it remains unclear when they represent nonclassical molecular motion. We address this question through a combined vibronic and phase-space analysis of the two-state, two-mode (2S2M) model of retinal photoisomerization, considering both impulsive Franck--Condon excitation and continuous excitation by incoherent light. A partial Wigner analysis shows that neither of these exciting fields, nor the phonon bath, directly generates electronic coherence, which instead develops through the diabatic coupling. We test this picture by comparing secular and nonsecular Bloch--Redfield (BR) master equations with the mapping approach to surface hopping (MASH), which propagates the nuclei along classical trajectories. Discarding NICs through the secular approximation imposes classical kinetics but unphysically delocalizes the density in coordinate space. Retaining them instead yields early-time densities and quantum yields that closely match MASH, as corroborated by a distance metric between vibronic density operators. The BR nuclear Wigner functions develop regions of negative weight with or without the secular approximation, which MASH does not reproduce, demonstrating that excitation by noise can create and potentially exploit nonclassical states. NICs therefore bring the BR dynamics closer to the semiclassical MASH description, while the nonclassicality of the nuclear state is a separate property. Coherence in the energy eigenbasis should thus not necessarily be equated with quantum behavior, nor its removal with the classical limit of nuclear degrees of freedom.",
+ "comment": "18 pages, 8 figures, plus supplementary material (16 pages, 7 figures)",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.51159",
+  "pdf": "https://arxiv.org/pdf/2612.51159",
+  "html": "https://arxiv.org/html/2612.51159"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": {
+  "url": "https://arxiv.org/html/2612.51159v1/fig1.png"
+ },
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2027-01-01T15:16:26.210Z",
+  "hook": "Quantum coherences induced by noise actually push molecular simulations closer to classical motion, not further away.",
+  "tldr": [
+   "Investigated whether noise-induced coherences represent true nonclassical molecular motion in retinal vision models.",
+   "Compared secular and nonsecular Bloch-Redfield master equations against semiclassical surface hopping (MASH).",
+   "Found noise coherences prevent unphysical coordinate spreading and match semiclassical motion, decoupling from nonclassicality."
+  ],
+  "whyItMatters": "It upends a common assumption in quantum biology by showing that energy-level coherence does not necessarily mean a molecule is behaving quantum-mechanically.",
+  "eli5": "Scientists assumed that quantum interference caused by heat noise meant a molecule was acting like a weird quantum wave. It turns out that this interference actually keeps atoms behaving more like tidy classical billiard balls.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Noise-induced coherences",
+    "shortDef": "Quantum phase alignments between energy states generated via interactions with an environment.",
+    "eli5Def": "Quantum synchrony between energy levels that is sparked by noisy environmental kicks.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Wigner function",
+    "shortDef": "A quasiprobability distribution in phase space whose negative regions indicate nonclassical states.",
+    "eli5Def": "A quantum map of position and speed; if it dips below zero, the system is acting purely quantum.",
+    "wikiTitle": "Wigner quasiprobability distribution"
+   },
+   {
+    "term": "Secular approximation",
+    "shortDef": "A simplification dropping rapidly oscillating cross-terms between different energy eigenstates.",
+    "eli5Def": "A shortcut in quantum physics equations that ignores fast wiggles to make calculations easier.",
+    "wikiTitle": "Master equation"
+   },
+   {
+    "term": "Photoisomerization",
+    "shortDef": "Light-induced structural rearrangement of a molecule between geometric isomers.",
+    "eli5Def": "A molecule absorbing light and instantly snapping into a different physical shape, like in human vision.",
+    "wikiTitle": "Photoisomerization"
+   }
+  ],
+  "difficulty": 4,
+  "readSeconds": 65
+ }
+}

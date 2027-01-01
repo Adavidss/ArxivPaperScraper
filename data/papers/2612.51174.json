@@ -1,0 +1,70 @@
+{
+ "id": "2612.51174",
+ "version": 1,
+ "title": "Data analytics via quantum optimization algorithms",
+ "authors": [
+  {
+   "name": "Arunangshu Debnath"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-31T18:55:55Z",
+ "updated": "2026-12-31T18:55:55Z",
+ "abstract": "In time-resolved measurements, standard practices involve collecting data sequentially over a specified period of time. In addition to features within a single data frame, temporal correlation features across data frames offer critical information. In this article, we demonstrate, using the feedback-based Quantum Approximate Optimization Algorithm, that meaningful inferences beyond visual pattern recognition can be extracted regarding the temporal correlations between such data frames. The analysis is based on finding the maximum independent set of a graph, or, alternatively, the maximum clique of the corresponding complementary graph.",
+ "comment": "Working article",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.51174",
+  "pdf": "https://arxiv.org/pdf/2612.51174",
+  "html": "https://arxiv.org/html/2612.51174"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2027-01-01T15:16:26.210Z",
+  "hook": "QAOA can uncover temporal correlations in sequential measurement frames beyond what visual pattern recognition detects.",
+  "tldr": [
+   "Applied a feedback-based quantum optimization algorithm to temporal data analytics in sequential time-resolved measurements.",
+   "Mapped inter-frame temporal correlations into maximum independent set and maximum clique graph problems.",
+   "Showed feedback-based QAOA extracts meaningful hidden inferences across data frames that visual inspection misses."
+  ],
+  "whyItMatters": "Time-resolved scientific measurements often produce massive streaming data where subtle temporal links between snapshots go unnoticed; quantum optimization offers a path to find non-obvious patterns in time series.",
+  "eli5": "If you flip through photos in a stop-motion movie, your eyes only notice obvious movements. This study turns the hidden links between frames into a connect-the-dots graph and uses a quantum solver to spot patterns human eyes completely miss.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Maximum independent set",
+    "shortDef": "The largest set of vertices in a graph such that no two vertices share an edge.",
+    "eli5Def": "Choosing the biggest possible group of people in a room where no two people know each other.",
+    "wikiTitle": "Independent set (graph theory)"
+   },
+   {
+    "term": "Maximum clique",
+    "shortDef": "The largest subset of vertices in an undirected graph that are all pairwise connected.",
+    "eli5Def": "Finding the largest group of friends where absolutely everyone knows everybody else.",
+    "wikiTitle": "Clique problem"
+   },
+   {
+    "term": "QAOA",
+    "shortDef": "Quantum Approximate Optimization Algorithm, an algorithm for finding near-optimal solutions to graphs.",
+    "eli5Def": "A step-by-step quantum routine tailored to solve complex sorting and grouping puzzles.",
+    "wikiTitle": "Quantum optimization algorithms"
+   },
+   {
+    "term": "Complementary graph",
+    "shortDef": "A graph containing precisely the edges not present in the original graph.",
+    "eli5Def": "The flip side of a network diagram, connecting everyone who was previously unconnected.",
+    "wikiTitle": "Complement graph"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 45
+ }
+}

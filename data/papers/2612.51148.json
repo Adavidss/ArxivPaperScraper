@@ -1,0 +1,79 @@
+{
+ "id": "2612.51148",
+ "version": 1,
+ "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+ "authors": [
+  {
+   "name": "Shouvik Sur"
+  },
+  {
+   "name": "Sayan Mitra"
+  },
+  {
+   "name": "Chandan Setty"
+  }
+ ],
+ "categories": [
+  "cond-mat.str-el",
+  "cs.LG",
+  "physics.comp-ph",
+  "quant-ph"
+ ],
+ "primaryCategory": "cond-mat.str-el",
+ "published": "2026-12-31T18:50:58Z",
+ "updated": "2026-12-31T18:50:58Z",
+ "abstract": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, can generalize to larger system sizes that lie beyond the capacity of present-day computing hardware. We develop a class of convolutional neural network quantum states (NQSs) that map each configuration of an interacting fermion system to its signed amplitude in the many-body wavefunction. As a concrete implementation, we apply this method to the one dimensional $t-t'-U$ Hubbard model, and demonstrate the NQS's capacity for approximating the manybody ground-state wavefunction at larger system sizes to within a few percentage infidelity and energy/site errors. As a method for extrapolating the manybody wavefunction itself, we show that the trained NQS can reliably reproduce observables that were not part of its training, and discuss its relevance to learning the excited states of the Hamiltonian.",
+ "comment": "8 pages; 4 figures",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.51148",
+  "pdf": "https://arxiv.org/pdf/2612.51148",
+  "html": "https://arxiv.org/html/2612.51148"
+ },
+ "source": "foryou",
+ "matchedKeywords": [],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2027-01-01T15:16:26.210Z",
+  "hook": "Neural quantum states trained on small, exact calculations scale up to solve many-body systems beyond hardware limits.",
+  "tldr": [
+   "Tested if neural quantum states trained on small exact diagonalization data can generalize to larger electron systems.",
+   "Built convolutional neural networks mapping interacting fermion configurations to signed wavefunction amplitudes.",
+   "Achieved ground states of the 1D Hubbard model on larger systems within a few percent infidelity and energy error."
+  ],
+  "whyItMatters": "Simulating complex quantum materials often hits a computational brick wall; machine learning lets physicists bypass that wall by learning on small clusters and extrapolating upward.",
+  "eli5": "Solving quantum interactions for many particles at once takes more computer memory than exists on Earth. Researchers taught an AI the exact answers on tiny systems, and the AI accurately guessed the physics of much larger ones.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Exact diagonalization",
+    "shortDef": "Direct numerical calculation of all or lowest eigenvalues and eigenvectors of a Hamiltonian matrix.",
+    "eli5Def": "Calculating the precise, perfect quantum states of small systems by crunching giant math matrices.",
+    "wikiTitle": "Exact diagonalization"
+   },
+   {
+    "term": "Neural quantum state",
+    "shortDef": "A machine-learning ansatz using neural networks to represent many-body quantum wavefunctions.",
+    "eli5Def": "A neural network trained to act as a compact mathematical formula for a quantum particle wave.",
+    "wikiTitle": null
+   },
+   {
+    "term": "Hubbard model",
+    "shortDef": "A fundamental lattice model describing interacting electrons and the insulator-to-metal transition.",
+    "eli5Def": "A simple grid game used by physicists to model how electrons hop and repel each other inside solids.",
+    "wikiTitle": "Hubbard model"
+   },
+   {
+    "term": "Infidelity",
+    "shortDef": "A distance metric measuring how much an approximate quantum state deviates from the true state.",
+    "eli5Def": "A percentage score showing how far off an estimated quantum state is from the exact target.",
+    "wikiTitle": "Fidelity of quantum states"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 55
+ }
+}

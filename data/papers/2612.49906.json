@@ -1,0 +1,94 @@
+{
+ "id": "2612.49906",
+ "version": 1,
+ "title": "Look before you SWAP",
+ "authors": [
+  {
+   "name": "Mayank Goel"
+  },
+  {
+   "name": "Maaz Khan"
+  },
+  {
+   "name": "Subhadip Mitra"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-31T06:41:19Z",
+ "updated": "2026-12-31T06:41:19Z",
+ "abstract": "Quantum algorithms are typically designed under the assumption of all-to-all qubit connectivity, whereas quantum processing units (QPUs) built on superconducting and spin qubits offer only limited qubit connectivity. As a result, running a two-qubit gate between non-adjacent qubits requires SWAP gates. These extra SWAP gates raise the gate count and circuit depth, degrading circuit fidelity. This is called the qubit-routing problem and is known to be NP-hard. In this paper, we introduce MINIONs, a classical qubit-routing compiler built around breaking a circuit into smaller, self-contained units and optimising at that level through recursive circuit splitting. MINIONs takes calibration error into account among physical couplers on QPUs and is aware of commuting gates. Across public benchmark suites and application circuits including Hamiltonian simulation, block encoding, quantum singular value transformation, the quantum approximate optimisation algorithm (QAOA), and quantum arithmetic subroutines, MINIONs achieves on average about $40\\%$ lower SWAP count, about $35\\%$ lower estimated error on IBM QPUs, and about $30\\%$ lower circuit depth than Qiskit's default router SABRE (the strongest baseline overall in our testing), with even wider gains over TKET and MQT QMAP. MINIONs is open-source and available as a drop-in Qiskit add-on package (\\texttt{qiskit-add-swap}).",
+ "comment": "15 figures, 28 tables",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.49906",
+  "pdf": "https://arxiv.org/pdf/2612.49906",
+  "html": "https://arxiv.org/html/2612.49906"
+ },
+ "source": "follow",
+ "matchedKeywords": [
+  "SABRE"
+ ],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2027-01-01T15:16:26.210Z",
+  "hook": "A new qubit-routing compiler cuts SWAP gates by ~40% and IBM hardware error by ~35% over Qiskit's default router.",
+  "tldr": [
+   "Created MINIONs, an open-source qubit router designed to solve the NP-hard routing problem on limited-connectivity quantum hardware.",
+   "Divided quantum circuits recursively into smaller self-contained chunks while accounting for physical coupler errors and gate commutations.",
+   "Outperformed top routers (SABRE, TKET, MQT QMAP) across major benchmarks, reducing SWAP counts by ~40% and circuit depth by ~30%."
+  ],
+  "whyItMatters": "Real quantum chips have strict physical wiring limits, forcing extra shuffle operations that introduce noise. Slashing these extra gates by over a third lets today's noisy quantum computers run deeper, more useful algorithms.",
+  "eli5": "Imagine trying to pass notes in a crowded classroom where students can only reach their immediate neighbors. If two distant people need to exchange a secret, everyone in between has to swap seats. This software plans out the swaps so cleverly that students switch seats 40% less often.",
+  "keyNumbers": [
+   {
+    "value": "~40%",
+    "label": "SWAP count reduction",
+    "context": "Average reduction in SWAP gate count achieved by MINIONs compared to Qiskit's SABRE router."
+   },
+   {
+    "value": "~35%",
+    "label": "Estimated error reduction",
+    "context": "Average drop in estimated error when running circuits compiled by MINIONs on IBM QPUs."
+   },
+   {
+    "value": "~30%",
+    "label": "Circuit depth reduction",
+    "context": "Average circuit depth reduction compared to the strongest baseline router SABRE."
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Qubit routing",
+    "shortDef": "Mapping logical circuit operations onto physical hardware qubits with restricted connectivity.",
+    "eli5Def": "Figuring out which physical computer chip wire should run which piece of your program.",
+    "wikiTitle": null
+   },
+   {
+    "term": "SWAP gate",
+    "shortDef": "A two-qubit quantum operation that exchanges the quantum states of two physical qubits.",
+    "eli5Def": "A command that tells two qubits to trade what they are holding.",
+    "wikiTitle": "Quantum logic gate"
+   },
+   {
+    "term": "Circuit depth",
+    "shortDef": "The number of discrete time steps required to execute a quantum circuit.",
+    "eli5Def": "How many total rounds of instructions a quantum program takes from start to finish.",
+    "wikiTitle": "Quantum circuit"
+   },
+   {
+    "term": "QAOA",
+    "shortDef": "Quantum Approximate Optimization Algorithm, a hybrid quantum-classical combinatorial algorithm.",
+    "eli5Def": "A hybrid quantum recipe designed to find near-optimal solutions to hard logic puzzles.",
+    "wikiTitle": "Quantum optimization algorithms"
+   }
+  ],
+  "difficulty": 3,
+  "readSeconds": 50
+ }
+}

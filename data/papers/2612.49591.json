@@ -1,0 +1,78 @@
+{
+ "id": "2612.49591",
+ "version": 1,
+ "title": "Photonic Quantum Computing: Architectures, Error Correction and Applications",
+ "authors": [
+  {
+   "name": "Songbo Xie"
+  },
+  {
+   "name": "Hrushikesh Pramod Patil"
+  },
+  {
+   "name": "Sabre Kais"
+  }
+ ],
+ "categories": [
+  "quant-ph"
+ ],
+ "primaryCategory": "quant-ph",
+ "published": "2026-12-31T02:18:43Z",
+ "updated": "2026-12-31T02:18:43Z",
+ "abstract": "Photons interact weakly with their environment, making them attractive carriers of quantum information. This chapter begins by explaining how quantum information is encoded in optical modes and manipulated using optical elements. The weak interactions of photons, however, are a double-edged sword: while weak coupling to the environment helps preserve quantum information, weak interactions between photons make deterministic entangling gates difficult to implement. We examine how different architectures for photonic quantum computing address this challenge. Even without a universal quantum computer, photonic systems can be used to investigate quantum computational advantage through boson sampling and Gaussian boson sampling. Beyond such demonstrations, we examine which problems can benefit from quantum computation and which are particularly suited to photonic hardware, with examples from molecular vibrational spectroscopy, quantum dynamics, and variational quantum chemistry. We then examine the sources of error in photonic processors and discuss how quantum error mitigation and correction can address them. Finally, we assess the remaining obstacles to large-scale, fault-tolerant photonic quantum computing and discuss prospects for overcoming them. We also briefly discuss the potential role of artificial intelligence and machine learning in addressing some of the remaining challenges in photonic quantum computing.",
+ "comment": "58 pages, 16 figures. To be submitted as a chapter in a book",
+ "doi": null,
+ "links": {
+  "abs": "https://arxiv.org/abs/2612.49591",
+  "pdf": "https://arxiv.org/pdf/2612.49591",
+  "html": "https://arxiv.org/html/2612.49591"
+ },
+ "source": "follow",
+ "matchedKeywords": [
+  "SABRE"
+ ],
+ "figure": null,
+ "withdrawn": false,
+ "biteStatus": "ok",
+ "bite": {
+  "model": "gemini-flash-latest",
+  "generatedAt": "2027-01-01T15:16:26.210Z",
+  "hook": "Photons preserve quantum data exceptionally well, but getting them to interact remains their double-edged sword.",
+  "tldr": [
+   "Reviewed photonic quantum computing, spanning physical architectures, non-universal advantages, and hardware-specific algorithms.",
+   "Analyzed how weak environmental coupling preserves quantum states while making essential two-photon gates very hard to engineer.",
+   "Outlined path forward for fault tolerance, error correction, and near-term niches like molecular spectroscopy and boson sampling."
+  ],
+  "whyItMatters": "Photonic computers operate at room temperature and connect seamlessly to fiber networks, making them a top contender for scalable quantum computing if their gate challenges are solved.",
+  "eli5": "Light particles make fantastic messengers because they glide right through air and glass without bumping into things or losing their data. The catch is that since they ignore everything, they also ignore each other, making it tricky to force two light beams to do math together.",
+  "keyNumbers": [],
+  "glossary": [
+   {
+    "term": "Boson sampling",
+    "shortDef": "A specialized quantum task involving photons passing through an optical network to sample output distributions.",
+    "eli5Def": "Shooting photons through a maze of mirrors to solve a math problem that standard computers cannot simulate.",
+    "wikiTitle": "Boson sampling"
+   },
+   {
+    "term": "Gaussian boson sampling",
+    "shortDef": "A variant of boson sampling that inputs squeezed light states instead of single photons.",
+    "eli5Def": "A practical way to test quantum speed advantages using special laser light squeezed by quantum mechanics.",
+    "wikiTitle": "Boson sampling"
+   },
+   {
+    "term": "Quantum error mitigation",
+    "shortDef": "Techniques that reduce hardware noise impact without full fault-tolerant quantum error correction.",
+    "eli5Def": "Clever software tricks to clean up noisy quantum results without needing extra physical qubits.",
+    "wikiTitle": "Quantum error correction"
+   },
+   {
+    "term": "Variational quantum chemistry",
+    "shortDef": "Hybrid algorithms calculating molecular ground-state energies and properties on quantum processors.",
+    "eli5Def": "Using a quantum chip to model how atoms and electrons interact in chemical reactions.",
+    "wikiTitle": "Variational quantum eigensolver"
+   }
+  ],
+  "difficulty": 2,
+  "readSeconds": 55
+ }
+}
